@@ -14931,6 +14931,223 @@ IJ_LOOT_NAME_58127 = "Hammer of Earthfury"
 IJ_LOOT_NAME_58128 = "Axe of Raging Winds"
 IJ_LOOT_NAME_58129 = "Claw of Tempered Fire"
 
+-- World boss ritual quests
+IJ_NPC_NAME_15270 = "Huum Wildmane"
+IJ_QUEST_NAME_8331 = "Aurel Goldleaf"
+IJ_QUEST_NAME_8332 = "Dukes of the Council"
+IJ_QUEST_NAME_8333 = "Medallion of Station"
+IJ_QUEST_NAME_8341 = "Lords of the Council"
+IJ_QUEST_NAME_8342 = "Twilight Ring of Lordship"
+IJ_QUEST_NAME_8343 = "Goldleaf's Discovery"
+IJ_QUEST_OBJECTIVE_COUNCIL_GOLDLEAF = "Speak with Aurel Goldleaf at Cenarion Hold in Silithus."
+IJ_QUEST_OBJECTIVE_COUNCIL_MEDALLION = "Bring 3 Abyssal Crests and 1 Large Brilliant Shard to Aurel Goldleaf at Cenarion Hold."
+IJ_QUEST_OBJECTIVE_COUNCIL_RING = "Bring 3 Abyssal Signets and 5 Large Brilliant Shards to Aurel Goldleaf at Cenarion Hold."
+IJ_LOOT_NAME_20422 = "Twilight Cultist Medallion of Station"
+IJ_LOOT_NAME_20451 = "Twilight Cultist Ring of Lordship"
+IJ_QUEST_NAME_41923 = "Stone of Dreams, Ashenvale"
+IJ_QUEST_NAME_41924 = "Stone of Dreams, Feralas"
+IJ_QUEST_NAME_41925 = "Stone of Dreams, Duskwood"
+IJ_QUEST_NAME_41926 = "Stone of Dreams, Hinterlands"
+IJ_QUEST_NAME_41927 = "Lord Blackwald II's Riding Whistle"
+IJ_QUEST_NAME_41928 = "Crypt Lord's Beckoning"
+IJ_QUEST_NAME_41929 = "Bursting Mana Shard"
+
+-- Additional world boss abilities
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51232 = "Volley of Ice"
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51232 = "Deals Frost damage to nearby players and greatly slows them."
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51233 = "Crustaceous Claws"
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51233 =
+    "Sweeps through nearby players. The attack deals more damage for each player hit."
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51234 = "Frenzied Tides"
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51234 = "Summons an Abyssal Oracle and an Abyssal Tidehunter."
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51235 = "Frostbitten Chasm"
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51235 =
+    "Opens an icy fissure under a player. After 3 seconds it deals Frost damage and freezes players still inside."
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51237 = "Rage of the Depths"
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51237 =
+    "At around 30% health, increases attack speed and periodically deals Frost damage to nearby players."
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_summoning =
+    "Bring the Bursting Mana Shard from Moam and 3 Nexus Crystals to the Almanac of the Nether in Shadowbreak Ravine, Desolace."
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_29155 = "Drain Life"
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_29155 = "Drains health from the current target to heal Concavius."
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_15269 = "Blackout"
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_15269 = "Stuns a random player."
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_17483 = "Shadow Bolt"
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_17483 =
+    "Hits a player with Shadow damage, then deals additional Shadow damage over time."
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_16429 = "Piercing Shadow"
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_16429 = "Reduces a player's Shadow resistance."
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_22709 = "Void Bolt"
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_22709 =
+    "Fires a bolt that deals Shadow damage to the current target before Shadowform."
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_26049 = "Mana Burn"
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_26049 =
+    "Pulls nearby players other than the current target to Concavius. About 10 seconds later, burns the mana of nearby players and damages them based on mana lost."
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_16592 = "Shadowform"
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_16592 =
+    "At around 30% health, Concavius gains Shadow damage, takes less melee damage, and begins using additional abilities."
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_2148 = "Periodic Shadow Storm"
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_2148 = "Periodically triggers Shadow Storm during Shadowform."
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_30138 = "Shadow Shock"
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_30138 = "Deals Shadow damage to nearby players."
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_22687 = "Veil of Shadow"
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_22687 = "Reduces the healing received by the current target."
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_21341 = "Shadow Bolt Volley"
+IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_21341 =
+    "Can release a volley that deals Shadow damage to nearby players after killing a target."
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_summoning =
+    "Bring Lord Blackwald II's Riding Whistle and 10 Essences of Undeath to Hanvar the Righteous at Morgan's Plot in Deadwind Pass."
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_6016 = "Pierce Armor"
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_6016 =
+    "Heavy hits against the Reaver can trigger a major armor reduction on its current target."
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_6264 = "Nimble Reflexes"
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_6264 = "Greatly increases the caster's chance to parry."
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_20684 = "Cleave"
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_20684 = "Strikes the current target and up to three nearby players."
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_26613 = "Unbalancing Strike"
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_26613 =
+    "About every 10% of health lost, strikes the current target and reduces their Defense for 6 seconds."
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_80937 = "Forlorn Spirits"
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_80937 = "Summons four spirits around the Reaver or around a player."
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_81266 = "Lurking Shadow"
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_81266 =
+    "Summons a shadow at a player's location. It immediately attacks that player."
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_16791 = "Furious Anger"
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_16791 =
+    "At around 15% health, increases Physical damage and attack speed and activates Deterrence."
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_19263 = "Deterrence"
+IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_19263 = "Temporarily increases dodge and parry chance."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_26229 = "Summon Player"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_26229 = "Pulls the current target back into melee range if they move too far away."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_57002 = "Defensive Storm"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_57002 = "Raises a storm that periodically triggers Harsh Winds."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_defenseportals = "Defense Portals"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_defenseportals =
+    "Opens portals that periodically spawn Uldum Constructs. Interact with a portal to close it."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_defensesentries = "Defense Sentries"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_defensesentries =
+    "At around 70% health, summons sentries that cast Rain of Fire. At around 50%, they switch to Blizzard and Frost Breath."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_24669 = "Rain of Fire"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_24669 = "Burns players in the affected area over time."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_21367 = "Blizzard"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_21367 = "Deals periodic Frost damage in a targeted area."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_22479 = "Frost Breath"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_22479 =
+    "After Blizzard, the sentry deals Frost damage and slows movement and melee attacks in front of it."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_suppressiondevices = "Debilitating Devices"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_suppressiondevices =
+    "At around 50% health, devices begin applying Piercing Cold. Interact with a device to disable it briefly."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_57003 = "Piercing Cold"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_57003 = "Deals Frost damage over time and slows nearby players."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_manualintervention = "Manual Intervention"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_manualintervention =
+    "At around 30% health, Ostarius removes his storm and existing defenses, then uses Stomp, Earthquake, Sonic Burst, and Chain Lightning."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_27993 = "Stomp"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_27993 =
+    "After roughly every 10% of health lost in this phase, stomps nearby players, damaging and slowing them. An Earthquake follows."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_19798 = "Earthquake"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_19798 = "Deals Physical damage to nearby players after Stomp."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_23918 = "Sonic Burst"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_23918 = "Damages and silences nearby players."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_28293 = "Chain Lightning"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_28293 = "Targets a player at range with lightning that jumps to nearby players."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_reactivatedefenses = "Reactivated Defenses"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_reactivatedefenses =
+    "At around 15% health, Ostarius summons sentries and debilitating devices again."
+IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_summoning =
+    "Bring the Crypt Lord's Beckoning from Anub'Rekhan and 10 Hallowed Crosses to Tirion Fordring in the Eastern Plaguelands."
+IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_summoning =
+    "Offer the Wail of Ysera and 10 Bright Dream Shards at the Stone of Dreams in the Hinterlands."
+IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_summoning =
+    "Offer the Wail of Ysera and 10 Bright Dream Shards at the Stone of Dreams in Ashenvale."
+IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_summoning =
+    "Offer the Wail of Ysera and 10 Bright Dream Shards at the Stone of Dreams in Duskwood."
+IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_summoning =
+    "Offer the Wail of Ysera and 10 Bright Dream Shards at the Stone of Dreams in Feralas."
+
+IJ_NPC_NAME_STONE_OF_DREAMS = "Stone of Dreams"
+IJ_NPC_NAME_2020306 = "Almanac of the Nether"
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_59965 = "Abyssal Oracle"
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_59965 = "Reduces nearby players' Frost resistance and heals wounded allies."
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51240 = "Curse of Tides"
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51240 = "Reduces the Frost resistance of nearby players for 3 minutes."
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51241 = "Tidal Stream"
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51241 =
+    "Heals a wounded ally and jumps to up to two nearby allies, healing less with each jump."
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_59966 = "Abyssal Tidehunter"
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_59966 = "Roots nearby players and throws a spear that causes bleeding."
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51238 = "Harrowing Nets"
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51238 = "Roots nearby players for 6 seconds."
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51239 = "Barbed Coral Spear"
+IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51239 =
+    "Deals Physical damage to a player, then deals additional damage every 3 seconds for 12 seconds."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_80938 = "Gate Construct"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_80938 =
+    "Emerges from a Defense Portal. Uses Mortality Scan and follows it with Conflagration."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_57005 = "Mortality Scan"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_57005 = "Encages and stuns the construct's current target for 11 seconds."
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_16805 = "Conflagration"
+IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_16805 =
+    "After Mortality Scan, sets the current target aflame. The target panics and takes Fire damage while scorching nearby players."
+
+-- Abyssal High Council
+IJ_NPC_NAME_180466 = "Greater Wind Stone"
+IJ_QUEST_NAME_ABYSSAL_COUNCIL_SUMMONING = "Abyssal High Council"
+IJ_QUEST_OBJECTIVE_ABYSSAL_COUNCIL_SUMMONING =
+    "Wear the Twilight Cultist Cowl, Mantle, and Robe, along with the Twilight Cultist Medallion of Station and Ring of Lordship. The cultists in Silithus drop the outfit. Aurel Goldleaf in Cenarion Hold exchanges 3 Abyssal Crests and 1 Large Brilliant Shard for the medallion, and 3 Abyssal Signets and 5 Large Brilliant Shards for the ring. Summon Templars at Lesser Wind Stones for Crests and Dukes at Wind Stones for Signets.\n\nActivate any Greater Wind Stone to summon one of the four council members at random. The Scepter of Beckoning is optional. Bring the matching scepter to choose which member to summon.\n\nStone summons Baron Kazum. Thunder summons High Marshal Whirlaxis. Fire summons Prince Skaldrenox. Water summons Lord Skwol.\n\nEach lord drops an Abyssal Scepter that you can turn in to Bor Wildmane at Cenarion Hold."
+IJ_DB_RAID_WORLD_BOSS_NAME_15205 = "Baron Kazum"
+IJ_DB_RAID_WORLD_BOSS_STORY_15205 =
+    "Baron Kazum represents earth on the Abyssal High Council, whose elemental lords answer the summons of the highest-ranking Twilight cultists in Silithus."
+IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_EFFECT_summoning =
+    "Equip the Twilight Trappings, the Medallion of Station, and the Ring of Lordship. Activate any Greater Wind Stone in Silithus to summon one of the four council members at random. To summon this boss specifically, bring a Scepter of Beckoning: Stone and choose the matching dialogue option."
+IJ_DB_RAID_WORLD_BOSS_NAME_15204 = "High Marshal Whirlaxis"
+IJ_DB_RAID_WORLD_BOSS_STORY_15204 =
+    "High Marshal Whirlaxis represents air on the Abyssal High Council, whose elemental lords answer the summons of the highest-ranking Twilight cultists in Silithus."
+IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_EFFECT_summoning =
+    "Equip the Twilight Trappings, the Medallion of Station, and the Ring of Lordship. Activate any Greater Wind Stone in Silithus to summon one of the four council members at random. To summon this boss specifically, bring a Scepter of Beckoning: Thunder and choose the matching dialogue option."
+IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_NAME_25020 = "Lightning Shield"
+IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_EFFECT_25020 = "Surrounds Whirlaxis with a dispellable shield that can deal Nature damage to melee and ranged attackers."
+IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_NAME_23103 = "Enveloping Winds"
+IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_EFFECT_23103 = "Traps players in cyclones for up to 10 seconds. Damage breaks the effect, and it can be dispelled."
+IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_NAME_25060 = "Updraft"
+IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_EFFECT_25060 = "Knocks back players in a cone in front of Whirlaxis."
+IJ_DB_RAID_WORLD_BOSS_NAME_15203 = "Prince Skaldrenox"
+IJ_DB_RAID_WORLD_BOSS_STORY_15203 =
+    "Prince Skaldrenox represents fire on the Abyssal High Council, whose elemental lords answer the summons of the highest-ranking Twilight cultists in Silithus."
+IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_EFFECT_summoning =
+    "Equip the Twilight Trappings, the Medallion of Station, and the Ring of Lordship. Activate any Greater Wind Stone in Silithus to summon one of the four council members at random. To summon this boss specifically, bring a Scepter of Beckoning: Fire and choose the matching dialogue option."
+IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_NAME_15284 = "Cleave"
+IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_EFFECT_15284 = "Deals Physical damage to the target and up to two nearby players."
+IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_NAME_25049 = "Blast Wave"
+IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_EFFECT_25049 = "Deals Fire damage to nearby players and slows their movement."
+IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_NAME_25050 = "Mark of Flames"
+IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_EFFECT_25050 = "Marks a player, increasing the Fire damage they take."
+IJ_DB_RAID_WORLD_BOSS_NAME_15305 = "Lord Skwol"
+IJ_DB_RAID_WORLD_BOSS_STORY_15305 =
+    "Lord Skwol represents water on the Abyssal High Council, whose elemental lords answer the summons of the highest-ranking Twilight cultists in Silithus."
+IJ_DB_RAID_WORLD_BOSS_15305_ABILITY_EFFECT_summoning =
+    "Equip the Twilight Trappings, the Medallion of Station, and the Ring of Lordship. Activate any Greater Wind Stone in Silithus to summon one of the four council members at random. To summon this boss specifically, bring a Scepter of Beckoning: Water and choose the matching dialogue option."
+IJ_LOOT_NAME_20680 = "Abyssal Mail Pauldrons"
+IJ_LOOT_NAME_20681 = "Abyssal Leather Bracers"
+IJ_LOOT_NAME_20682 = "Elemental Focus Band"
+IJ_LOOT_NAME_20683 = "Abyssal Plate Epaulets"
+IJ_LOOT_NAME_20684 = "Abyssal Mail Armguards"
+IJ_LOOT_NAME_20685 = "Wavefront Necklace"
+IJ_LOOT_NAME_20686 = "Abyssal Cloth Amice"
+IJ_LOOT_NAME_20687 = "Abyssal Plate Vambraces"
+IJ_LOOT_NAME_20688 = "Earthen Guard"
+IJ_LOOT_NAME_20689 = "Abyssal Leather Shoulders"
+IJ_LOOT_NAME_20690 = "Abyssal Cloth Wristbands"
+IJ_LOOT_NAME_20691 = "Windshear Cape"
+IJ_LOOT_NAME_83554 = "Abyssal Flame"
+IJ_LOOT_NAME_83555 = "Abyssal Slate"
+IJ_LOOT_NAME_83556 = "Abyssal Wind"
+IJ_LOOT_NAME_83557 = "Abyssal Wave"
+IJ_LOOT_NAME_83562 = "Skaldrenox's Rage"
+IJ_LOOT_NAME_83563 = "Pearl of the Tides"
+IJ_LOOT_NAME_83564 = "Tempest's Rage"
+IJ_LOOT_NAME_83565 = "Blackstone Crown"
+
 -- Encounter mechanics follow-up
 IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52148 = "Spawn of Incindis"
 IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52148 = "Two small adds hatch, one from each small egg. Pick them up when they hatch."
@@ -14951,3 +15168,13 @@ IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_15527 =
 IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25685 = "Stone Form: Energize"
 IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25685 =
     "In a prolonged fight, Moam turns to stone, stops attacking, and regenerates mana. Keep draining his mana and handle the Mana Fiends."
+IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_NAME_25056 = "Stomp"
+IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_EFFECT_25056 = "Deals Physical damage to nearby players, knocks them back, and briefly stuns them."
+IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_NAME_19129 = "Massive Tremor"
+IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_EFFECT_19129 = "Deals damage to nearby players and interrupts spells they are casting."
+IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_NAME_17547 = "Mortal Strike"
+IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_EFFECT_17547 = "Deals Physical damage to the target and reduces the healing they receive."
+IJ_DB_RAID_WORLD_BOSS_15305_ABILITY_NAME_25051 = "Sunder Armor"
+IJ_DB_RAID_WORLD_BOSS_15305_ABILITY_EFFECT_25051 = "Reduces the target's armor. The effect stacks up to five times."
+IJ_DB_RAID_WORLD_BOSS_15305_ABILITY_NAME_25053 = "Venom Spit"
+IJ_DB_RAID_WORLD_BOSS_15305_ABILITY_EFFECT_25053 = "Poisons nearby players, dealing Nature damage immediately and over time."

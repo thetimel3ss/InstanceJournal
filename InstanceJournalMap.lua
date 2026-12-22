@@ -301,6 +301,226 @@ function IJ_ShowInstanceLinksIcon(instance)
     end
 end
 
+local function IJ_OpenBossFromMap(instance, boss)
+    if not IJ_InstanceJournalFrame:IsShown() then
+        IJ_InstanceJournalFrame:Show()
+    end
+
+    IJ_ShowRaids = instance.Type == IJLib.InstanceType.Raid
+    PanelTemplates_SetTab(IJ_InstanceJournalFrame, IJ_ShowRaids and 2 or 1)
+
+    if IJ_ActiveInfoTab == 3 then
+        IJ_ActiveInfoTab = 1
+    end
+
+    IJ_ShowEncounter(instance)
+    IJ_ShowBoss(boss)
+
+    if WorldMapFrame:IsShown() then
+        ToggleWorldMap()
+    end
+end
+
+local bossMapMenu
+
+local function IJ_HideBossMapMenu(menu)
+    menu:SetScript("OnUpdate", nil)
+    menu.anchorPin = nil
+    menu:Hide()
+end
+
+local function IJ_PositionBossMapPortraits(menu, progress)
+    local remaining = 1 - progress
+    local offset = 26 * (1 - remaining * remaining * remaining)
+
+    menu.progress = progress
+    menu:SetAlpha(progress)
+
+    for index, button in ipairs(menu.buttons) do
+        local column = math.mod(index - 1, 2)
+        local row = math.floor((index - 1) / 2)
+
+        button:ClearAllPoints()
+        button:SetPoint("CENTER", menu, "CENTER", (2 * column - 1) * offset, (1 - 2 * row) * offset)
+    end
+end
+
+local function IJ_AnimateBossMapMenu(menu, targetProgress)
+    local duration = 0.24
+    menu.targetProgress = targetProgress
+
+    for _, button in ipairs(menu.buttons) do
+        button:EnableMouse(false)
+    end
+
+    menu:SetScript("OnUpdate", function()
+        local progress = this.progress
+        local step = arg1 / duration
+
+        if targetProgress > progress then
+            progress = math.min(targetProgress, progress + step)
+        else
+            progress = math.max(targetProgress, progress - step)
+        end
+
+        IJ_PositionBossMapPortraits(this, progress)
+
+        if progress == targetProgress then
+            if targetProgress == 0 then
+                IJ_HideBossMapMenu(this)
+            else
+                this:SetScript("OnUpdate", nil)
+
+                for _, button in ipairs(this.buttons) do
+                    button:EnableMouse(true)
+                end
+            end
+        end
+    end)
+end
+
+local function IJ_ToggleBossMapMenu(pin)
+    GameTooltip:Hide()
+
+    if not bossMapMenu then
+        local menu = CreateFrame("Frame", "IJ_BossMapMenu", IJ_WorldMapFrame)
+        menu:SetFrameLevel(WorldMapButton:GetFrameLevel() + 9)
+        menu:EnableMouse(false)
+        menu:Hide()
+        menu.buttons = {}
+        bossMapMenu = menu
+    end
+
+    local menu = bossMapMenu
+
+    if menu:IsShown() and menu.anchorPin == pin then
+        IJ_AnimateBossMapMenu(menu, menu.targetProgress == 0 and 1 or 0)
+        return
+    end
+
+    local portraitSize = 32
+
+    for index, boss in ipairs(pin.bosses) do
+        local button = menu.buttons[index]
+
+        if not button then
+            button = CreateFrame("Button", nil, menu)
+            button:SetWidth(portraitSize)
+            button:SetHeight(portraitSize)
+            button:SetHighlightTexture(IJLib.MediaPath .. "ui\\portrait-highlight", "ADD")
+
+            local portrait = button:CreateTexture(nil, "ARTWORK")
+            portrait:SetAllPoints()
+            button.portrait = portrait
+
+            button:SetScript("OnEnter", function()
+                GameTooltip:SetOwner(this, "ANCHOR_RIGHT")
+                GameTooltip:SetText(this.boss.Name)
+                GameTooltip:Show()
+            end)
+            button:SetScript("OnLeave", function()
+                GameTooltip:Hide()
+            end)
+            button:SetScript("OnClick", function()
+                local selected = this
+                GameTooltip:Hide()
+                IJ_HideBossMapMenu(menu)
+                IJ_OpenBossFromMap(selected.instance, selected.boss)
+            end)
+
+            menu.buttons[index] = button
+        end
+
+        button.instance = pin.instance
+        button.boss = boss
+        button.portrait:SetTexture(boss.Portrait)
+        button:Show()
+    end
+
+    for index = table.getn(pin.bosses) + 1, table.getn(menu.buttons) do
+        menu.buttons[index]:Hide()
+    end
+
+    menu:ClearAllPoints()
+    menu:SetAllPoints(pin)
+    menu.anchorPin = pin
+    IJ_PositionBossMapPortraits(menu, 0)
+    menu:Show()
+    IJ_AnimateBossMapMenu(menu, 1)
+end
+
+local function IJ_ShowBossMapGroups(instance, currentContinentId, currentZoneId)
+    local groupedBosses = {}
+    local bossesById = {}
+
+    for _, boss in ipairs(instance.Bosses) do
+        bossesById[boss.Id] = boss
+    end
+
+    for groupIndex, group in ipairs(instance.BossMapGroups) do
+        local bosses = {}
+
+        for _, bossId in ipairs(group.BossIds) do
+            local boss = bossesById[bossId]
+
+            if boss then
+                groupedBosses[boss] = true
+                table.insert(bosses, boss)
+            end
+        end
+
+        for index, point in ipairs(group.Locations) do
+            if bosses[1] and tostring(currentContinentId) == tostring(point.MapContinentId)
+                    and tostring(currentZoneId) == tostring(point.MapZoneId) then
+                local pinName = "IJ_BossGroupPin_" .. instance.MapId .. "_" .. groupIndex .. "_" .. index
+                local pin = getglobal(pinName)
+
+                if not pin then
+                    pin = CreateFrame("Button", pinName, IJ_WorldMapFrame)
+                    pin:SetWidth(32)
+                    pin:SetHeight(32)
+
+                    local icon = pin:CreateTexture(nil, "ARTWORK")
+                    icon:SetAllPoints()
+                    pin.icon = icon
+                    pin:SetHighlightTexture(IJLib.MediaPath .. "ui\\portrait-highlight", "ADD")
+
+                    pin:SetScript("OnEnter", function()
+                        GameTooltip:SetOwner(this, "ANCHOR_RIGHT")
+                        GameTooltip:SetText(this.group.Name)
+                        GameTooltip:Show()
+                    end)
+                    pin:SetScript("OnLeave", function()
+                        GameTooltip:Hide()
+                    end)
+                    pin:SetScript("OnClick", function()
+                        IJ_ToggleBossMapMenu(this)
+                    end)
+                    pin:SetScript("OnHide", function()
+                        if bossMapMenu and bossMapMenu.anchorPin == this then
+                            IJ_HideBossMapMenu(bossMapMenu)
+                        end
+                    end)
+
+                    table.insert(IJ_CreatedMapPins, pin)
+                end
+
+                pin.group = group
+                pin.instance = instance
+                pin.bosses = bosses
+                local x = point.MapCoordinateX / 100 * WorldMapButton:GetWidth()
+                local y = point.MapCoordinateY / 100 * WorldMapButton:GetHeight()
+                pin.icon:SetTexture(group.Texture)
+                pin:ClearAllPoints()
+                pin:SetPoint("CENTER", WorldMapButton, "TOPLEFT", x, -y)
+                pin:Show()
+            end
+        end
+    end
+
+    return groupedBosses
+end
+
 function IJ_ShowBossesIconFromInstance(instance)
     if not instance or not instance.Bosses or not WorldMapButton then
         return
@@ -317,6 +537,7 @@ function IJ_ShowBossesIconFromInstance(instance)
     end
 
     local scale = instance.IconScale or 1.0
+    local groupedBosses = instance.BossMapGroups and IJ_ShowBossMapGroups(instance, currentContinentId, currentZoneId)
 
     for _, boss in pairs(instance.Bosses) do
         local showBoss = false
@@ -335,7 +556,7 @@ function IJ_ShowBossesIconFromInstance(instance)
             end
         end
 
-        if showBoss then
+        if showBoss and not (groupedBosses and groupedBosses[boss]) then
             local x = (boss.MapCoordinateX or 0) / 100 * WorldMapButton:GetWidth()
             local y = (boss.MapCoordinateY or 0) / 100 * WorldMapButton:GetHeight()
             local pinName = "IJ_BossPin_" .. instance.MapId .. "_" .. boss.Id
@@ -399,28 +620,7 @@ function IJ_ShowBossesIconFromInstance(instance)
                 end)
 
                 bossPin:SetScript("OnClick", function()
-                    if not IJ_InstanceJournalFrame:IsShown() then
-                        IJ_InstanceJournalFrame:Show()
-                    end
-
-                    if this.instance.Type == IJLib.InstanceType.Raid then
-                        IJ_ShowRaids = true
-                        PanelTemplates_SetTab(IJ_InstanceJournalFrame, 2)
-                    else
-                        IJ_ShowRaids = false
-                        PanelTemplates_SetTab(IJ_InstanceJournalFrame, 1)
-                    end
-
-                    if IJ_ActiveInfoTab == 3 then
-                        IJ_ActiveInfoTab = 1
-                    end
-
-                    IJ_ShowEncounter(this.instance)
-                    IJ_ShowBoss(this.boss)
-
-                    if WorldMapFrame:IsShown() then
-                        ToggleWorldMap()
-                    end
+                    IJ_OpenBossFromMap(this.instance, this.boss)
                 end)
 
                 table.insert(IJ_CreatedMapPins, bossPin)

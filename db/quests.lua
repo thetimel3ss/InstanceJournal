@@ -13061,6 +13061,7 @@ Q[41935] = {
     StartingPoints = {{IJDB.I[42178]}},
     EndingPoints = {NPC[15481]},
     RequiredFaction = {IF.Alliance, IF.Horde},
+    Repeatable = true,
     RewardExperience = 2300
 }
 
@@ -13073,6 +13074,7 @@ Q[41936] = {
     StartingPoints = {{IJDB.I[42180]}},
     EndingPoints = {NPC[14463]},
     RequiredFaction = {IF.Alliance, IF.Horde},
+    Repeatable = true,
     RewardExperience = 2300
 }
 
@@ -13084,7 +13086,8 @@ Q[41345] = {
     Level = 58,
     StartingPoints = {NPC[2020105]},
     EndingPoints = {NPC[2020105]},
-    RequiredFaction = {IF.Alliance, IF.Horde}
+    RequiredFaction = {IF.Alliance, IF.Horde},
+    Repeatable = true
 }
 
 Q[41346] = {
@@ -13097,6 +13100,168 @@ Q[41346] = {
     EndingPoints = {NPC[2020106]},
     RequiredFaction = {IF.Alliance, IF.Horde},
     RewardItems = {{IJDB.I[56085]}}
+}
+
+Q[8331] = {
+    Id = "8331",
+    Name = IJ_QUEST_NAME_8331,
+    Objective = IJ_QUEST_OBJECTIVE_COUNCIL_GOLDLEAF,
+    RequiredLevel = 60,
+    Level = 60,
+    StartingPoints = {NPC[15270]},
+    EndingPoints = {NPC[15282]},
+    RewardExperience = 650,
+    RewardReputations = {{Name = IR.CenarionCircle, Amount = 25}}
+}
+
+Q[8332] = {
+    Id = "8332",
+    Name = IJ_QUEST_NAME_8332,
+    Objective = IJ_QUEST_OBJECTIVE_COUNCIL_MEDALLION,
+    RequiredLevel = 60,
+    Level = 60,
+    StartingPoints = {NPC[15282]},
+    EndingPoints = {NPC[15282]},
+    RewardExperience = 6600,
+    RewardItems = {{IJDB.I[20422]}},
+    RewardReputations = {{Name = IR.CenarionCircle, Amount = 75}},
+    RequiredQuests = {Q[8331]}
+}
+
+Q[8333] = {
+    Id = "8333",
+    Name = IJ_QUEST_NAME_8333,
+    Objective = IJ_QUEST_OBJECTIVE_COUNCIL_MEDALLION,
+    RequiredLevel = 60,
+    Level = 60,
+    StartingPoints = {NPC[15282]},
+    EndingPoints = {NPC[15282]},
+    Repeatable = true,
+    RewardExperience = 6600,
+    RewardItems = {{IJDB.I[20422]}},
+    RequiredQuests = {Q[8332]}
+}
+
+Q[8343] = {
+    Id = "8343",
+    Name = IJ_QUEST_NAME_8343,
+    Objective = IJ_QUEST_OBJECTIVE_COUNCIL_GOLDLEAF,
+    RequiredLevel = 60,
+    Level = 60,
+    StartingPoints = {NPC[15270]},
+    EndingPoints = {NPC[15282]},
+    RewardExperience = 650
+}
+
+Q[8341] = {
+    Id = "8341",
+    Name = IJ_QUEST_NAME_8341,
+    Objective = IJ_QUEST_OBJECTIVE_COUNCIL_RING,
+    RequiredLevel = 60,
+    Level = 60,
+    StartingPoints = {NPC[15282]},
+    EndingPoints = {NPC[15282]},
+    RewardExperience = 6600,
+    RewardItems = {{IJDB.I[20451]}},
+    RequiredQuests = {Q[8343]}
+}
+
+Q[8342] = {
+    Id = "8342",
+    Name = IJ_QUEST_NAME_8342,
+    Objective = IJ_QUEST_OBJECTIVE_COUNCIL_RING,
+    RequiredLevel = 60,
+    Level = 60,
+    StartingPoints = {NPC[15282]},
+    EndingPoints = {NPC[15282]},
+    Repeatable = true,
+    RewardItems = {{IJDB.I[20451]}},
+    RequiredQuests = {Q[8341]}
+}
+
+-- Use the ritual quest's location, which can differ from the boss's map marker.
+Q[41923] = {
+    Id = "41923",
+    Name = IJ_QUEST_NAME_41923,
+    Objective = IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_summoning,
+    RequiredLevel = 60,
+    Level = 60,
+    StartingPoints = {NPC[2020302]},
+    EndingPoints = {NPC[2020302]},
+    Repeatable = true,
+    RewardExperience = 2300
+}
+
+Q[41924] = {
+    Id = "41924",
+    Name = IJ_QUEST_NAME_41924,
+    Objective = IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_summoning,
+    RequiredLevel = 60,
+    Level = 60,
+    StartingPoints = {NPC[2020303]},
+    EndingPoints = {NPC[2020303]},
+    Repeatable = true,
+    RewardExperience = 2300
+}
+
+Q[41925] = {
+    Id = "41925",
+    Name = IJ_QUEST_NAME_41925,
+    Objective = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_summoning,
+    RequiredLevel = 60,
+    Level = 60,
+    StartingPoints = {NPC[2020304]},
+    EndingPoints = {NPC[2020304]},
+    Repeatable = true,
+    RewardExperience = 2300
+}
+
+Q[41926] = {
+    Id = "41926",
+    Name = IJ_QUEST_NAME_41926,
+    Objective = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_summoning,
+    RequiredLevel = 60,
+    Level = 60,
+    StartingPoints = {NPC[2020305]},
+    EndingPoints = {NPC[2020305]},
+    Repeatable = true,
+    RewardExperience = 2300
+}
+
+Q[41927] = {
+    Id = "41927",
+    Name = IJ_QUEST_NAME_41927,
+    Objective = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_summoning,
+    RequiredLevel = 60,
+    Level = 60,
+    StartingPoints = {{IJDB.I[42166]}},
+    EndingPoints = {NPC[61568]},
+    Repeatable = true,
+    RewardExperience = 2300
+}
+
+Q[41928] = {
+    Id = "41928",
+    Name = IJ_QUEST_NAME_41928,
+    Objective = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_summoning,
+    RequiredLevel = 60,
+    Level = 60,
+    StartingPoints = {{IJDB.I[42167]}},
+    EndingPoints = {NPC[1855]},
+    Repeatable = true,
+    RewardExperience = 2300
+}
+
+Q[41929] = {
+    Id = "41929",
+    Name = IJ_QUEST_NAME_41929,
+    Objective = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_summoning,
+    RequiredLevel = 60,
+    Level = 60,
+    StartingPoints = {{IJDB.I[42169]}},
+    EndingPoints = {NPC[2020306]},
+    Repeatable = true,
+    RewardExperience = 2300
 }
 
 -- Synthetic quests group world boss summoning quests in the journal.
@@ -13138,6 +13303,86 @@ Q["clackora_summoning"] = {
     Level = 58,
     EndingPoints = Q[41345].EndingPoints,
     RequiredQuests = {Q[41346], Q[41345]}
+}
+
+Q["concavius_summoning"] = {
+    Id = "concavius_summoning",
+    Name = IJ_DB_RAID_WORLD_BOSS_NAME_92213,
+    Objective = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_summoning,
+    RequiredLevel = 60,
+    Level = 60,
+    EndingPoints = Q[41929].EndingPoints,
+    RequiredQuests = {Q[41929]}
+}
+
+Q["dark_reaver_summoning"] = {
+    Id = "dark_reaver_summoning",
+    Name = IJ_DB_RAID_WORLD_BOSS_NAME_80936,
+    Objective = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_summoning,
+    RequiredLevel = 60,
+    Level = 60,
+    EndingPoints = Q[41927].EndingPoints,
+    RequiredQuests = {Q[41927]}
+}
+
+Q["nerubian_overseer_summoning"] = {
+    Id = "nerubian_overseer_summoning",
+    Name = IJ_DB_RAID_WORLD_BOSS_NAME_16184,
+    Objective = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_summoning,
+    RequiredLevel = 60,
+    Level = 60,
+    EndingPoints = Q[41928].EndingPoints,
+    RequiredQuests = {Q[41928]}
+}
+
+Q["emeriss_summoning"] = {
+    Id = "emeriss_summoning",
+    Name = IJ_DB_RAID_WORLD_BOSS_NAME_14889,
+    Objective = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_summoning,
+    RequiredLevel = 60,
+    Level = 60,
+    EndingPoints = Q[41926].EndingPoints,
+    RequiredQuests = {Q[41926]}
+}
+
+Q["lethon_summoning"] = {
+    Id = "lethon_summoning",
+    Name = IJ_DB_RAID_WORLD_BOSS_NAME_14888,
+    Objective = IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_summoning,
+    RequiredLevel = 60,
+    Level = 60,
+    EndingPoints = Q[41923].EndingPoints,
+    RequiredQuests = {Q[41923]}
+}
+
+Q["taerar_summoning"] = {
+    Id = "taerar_summoning",
+    Name = IJ_DB_RAID_WORLD_BOSS_NAME_14890,
+    Objective = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_summoning,
+    RequiredLevel = 60,
+    Level = 60,
+    EndingPoints = Q[41925].EndingPoints,
+    RequiredQuests = {Q[41925]}
+}
+
+Q["ysondre_summoning"] = {
+    Id = "ysondre_summoning",
+    Name = IJ_DB_RAID_WORLD_BOSS_NAME_14887,
+    Objective = IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_summoning,
+    RequiredLevel = 60,
+    Level = 60,
+    EndingPoints = Q[41924].EndingPoints,
+    RequiredQuests = {Q[41924]}
+}
+
+Q["abyssal_council_summoning"] = {
+    Id = "abyssal_council_summoning",
+    Name = IJ_QUEST_NAME_ABYSSAL_COUNCIL_SUMMONING,
+    Objective = IJ_QUEST_OBJECTIVE_ABYSSAL_COUNCIL_SUMMONING,
+    RequiredLevel = 60,
+    Level = 60,
+    EndingPoints = {NPC[180466], NPC[180539], NPC[180559]},
+    RequiredQuests = {Q[8333], Q[8342]}
 }
 
 IJDB.Q = Q

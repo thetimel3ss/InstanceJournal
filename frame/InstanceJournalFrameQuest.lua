@@ -137,7 +137,7 @@ local function IJ_NameHasDuplicatesInInstance(name, instance)
 end
 
 local function GetPlayerQuestStatus(quest, instance)
-    if quest.Id and IJ_CompletedQuestIds and IJ_CompletedQuestIds[quest.Id] then
+    if not quest.Repeatable and quest.Id and IJ_CompletedQuestIds and IJ_CompletedQuestIds[quest.Id] then
         return "COMPLETE"
     end
 
@@ -474,104 +474,126 @@ local function UpdateMoneyFrame(money, anchorFrame, x, y)
     mf:Show()
 end
 
-local function IJ_PingMapCoordinates(x, y, pingType, mapContinent, mapZone, targetName)
+local questMapPings = {}
+
+local function IJ_GetQuestMapPing(index, size)
+    if questMapPings[index] then
+        return questMapPings[index]
+    end
+
+    local suffix = index == 1 and "" or index
+    local marker = CreateFrame("Frame", "IJ_QuestMapPing" .. suffix, WorldMapButton)
+    marker:SetFrameLevel(WorldMapButton:GetFrameLevel() + 5)
+    marker:EnableMouse(false)
+
+    local icon = marker:CreateTexture(nil, "OVERLAY")
+    icon:SetAllPoints()
+    marker.icon = icon
+
+    local hitbox = CreateFrame("Frame", "IJ_QuestMapPingHitbox" .. suffix, WorldMapButton)
+    hitbox:SetWidth(size)
+    hitbox:SetHeight(size)
+    hitbox:SetFrameLevel(WorldMapButton:GetFrameLevel() + 6)
+    hitbox:EnableMouse(true)
+    hitbox:SetScript("OnEnter", function()
+        if this.targetName then
+            GameTooltip:SetOwner(this, "ANCHOR_RIGHT")
+            GameTooltip:SetText(this.targetName)
+            GameTooltip:Show()
+        end
+    end)
+    hitbox:SetScript("OnLeave", function()
+        GameTooltip:Hide()
+    end)
+
+    marker.hitbox = hitbox
+    questMapPings[index] = marker
+
+    return marker
+end
+
+local function IJ_PingMapLocations(locations, pingType)
     if not WorldMapButton then
         return
     end
 
-    local pingFrame = getglobal("IJ_QuestMapPing")
+    local first = locations[1]
+    local mapContinent = first.MapContinentId
+    local mapZone = first.MapZoneId or 1
 
-    if not pingFrame then
-        pingFrame = CreateFrame("Frame", "IJ_QuestMapPing", WorldMapButton)
-        pingFrame:SetWidth(16)
-        pingFrame:SetHeight(16)
-        pingFrame:SetFrameLevel(WorldMapButton:GetFrameLevel() + 5)
-        pingFrame:EnableMouse(false)
-
-        local icon = pingFrame:CreateTexture(nil, "OVERLAY")
-        icon:SetAllPoints()
-        pingFrame.icon = icon
+    if not WorldMapFrame:IsShown() then
+        WorldMapFrame:Show()
     end
 
-    local hitbox = getglobal("IJ_QuestMapPingHitbox")
+    SetMapZoom(mapContinent, mapZone)
 
-    if not hitbox then
-        hitbox = CreateFrame("Frame", "IJ_QuestMapPingHitbox", WorldMapButton)
-        hitbox:SetWidth(16)
-        hitbox:SetHeight(16)
-        hitbox:SetFrameLevel(WorldMapButton:GetFrameLevel() + 6)
-        hitbox:EnableMouse(true)
-
-        hitbox:SetScript("OnEnter", function()
-            if this.targetName then
-                GameTooltip:SetOwner(this, "ANCHOR_RIGHT")
-                GameTooltip:SetText(this.targetName)
-                GameTooltip:Show()
-            end
-        end)
-
-        hitbox:SetScript("OnLeave", function()
-            GameTooltip:Hide()
-        end)
-    end
-
-    if pingType == "start" then
-        pingFrame.icon:SetTexture("Interface\\GossipFrame\\AvailableQuestIcon")
-    else
-        pingFrame.icon:SetTexture("Interface\\GossipFrame\\ActiveQuestIcon")
-    end
-
-    local wX = (x / 100) * WorldMapButton:GetWidth()
-    local wY = (y / 100) * WorldMapButton:GetHeight()
-
+    local BASE_SIZE = 16
+    local pingFrame = IJ_GetQuestMapPing(1, BASE_SIZE)
     pingFrame:SetScript("OnUpdate", nil)
 
     if pingFrame.hiddenPins then
         local sameMap = pingFrame.mapContinent == mapContinent and pingFrame.mapZone == mapZone
 
-        if sameMap then
-            for idx in pairs(pingFrame.hiddenPins) do
-                local pin = getglobal("pfMapPin" .. idx)
+        for idx in pairs(pingFrame.hiddenPins) do
+            local pin = getglobal("pfMapPin" .. idx)
 
-                if pin then
-                    pin:SetAlpha(1.0)
+            if pin then
+                pin:SetAlpha(1.0)
+
+                if sameMap then
                     pin:Show()
                 end
             end
-        else
-            for idx in pairs(pingFrame.hiddenPins) do
-                local pin = getglobal("pfMapPin" .. idx)
-
-                if pin then
-                    pin:SetAlpha(1.0)
-                end
-            end
         end
-
-        pingFrame.hiddenPins = {}
     end
 
-    pingFrame:ClearAllPoints()
-    pingFrame:SetPoint("CENTER", WorldMapButton, "TOPLEFT", wX, -wY)
+    local activePings = {}
+    local iconPath = "Interface\\GossipFrame\\ActiveQuestIcon"
 
-    hitbox:ClearAllPoints()
-    hitbox:SetPoint("CENTER", WorldMapButton, "TOPLEFT", wX, -wY)
-    hitbox.targetName = targetName
+    if pingType == "start" then
+        iconPath = "Interface\\GossipFrame\\AvailableQuestIcon"
+    end
 
-    pingFrame.mapContinent = mapContinent or GetCurrentMapContinent()
-    pingFrame.mapZone = mapZone or GetCurrentMapZone()
+    for _, point in ipairs(locations) do
+        if point.MapContinentId == mapContinent and (point.MapZoneId or 1) == mapZone
+                and point.MapCoordinateX and point.MapCoordinateY then
+            local marker = IJ_GetQuestMapPing(table.getn(activePings) + 1, BASE_SIZE)
+            local x = (point.MapCoordinateX / 100) * WorldMapButton:GetWidth()
+            local y = (point.MapCoordinateY / 100) * WorldMapButton:GetHeight()
 
-    pingFrame:SetWidth(16)
-    pingFrame:SetHeight(16)
-    pingFrame:Show()
-    pingFrame.icon:SetAlpha(0)
-    pingFrame.icon:Show()
-    pingFrame.visible = true
+            marker:SetWidth(BASE_SIZE)
+            marker:SetHeight(BASE_SIZE)
+            marker:ClearAllPoints()
+            marker:SetPoint("CENTER", WorldMapButton, "TOPLEFT", x, -y)
+            marker.icon:SetTexture(iconPath)
+            marker.icon:SetAlpha(0)
+            marker.icon:Show()
+            marker:Show()
 
-    hitbox:Show()
+            local hitbox = marker.hitbox
+            hitbox:ClearAllPoints()
+            hitbox:SetPoint("CENTER", WorldMapButton, "TOPLEFT", x, -y)
+            hitbox.targetName = point.Name
+            hitbox:Show()
+
+            table.insert(activePings, marker)
+        end
+    end
+
+    for index = table.getn(activePings) + 1, table.getn(questMapPings) do
+        questMapPings[index]:Hide()
+        questMapPings[index].hitbox:Hide()
+    end
+
+    if not activePings[1] then
+        pingFrame.hiddenPins = {}
+        return
+    end
+
+    pingFrame.mapContinent = mapContinent
+    pingFrame.mapZone = mapZone
 
     -- Hide pfQuest map pins for the duration of the flash so IJ_QuestMapPing is visible
-    local BASE_SIZE = 16
     local FADE_OUT_DURATION = 0.35
     local BLINK_DURATION = 3.0
     local FADE_IN_DURATION = 0.35
@@ -607,11 +629,10 @@ local function IJ_PingMapCoordinates(x, y, pingType, mapContinent, mapZone, targ
     end
 
     local function shutdownPing()
-        pingFrame:SetWidth(BASE_SIZE)
-        pingFrame:SetHeight(BASE_SIZE)
-        pingFrame.icon:SetAlpha(0)
-        pingFrame:Hide()
-        hitbox:Hide()
+        for _, marker in ipairs(activePings) do
+            marker:Hide()
+            marker.hitbox:Hide()
+        end
         pingFrame:SetScript("OnUpdate", nil)
     end
 
@@ -666,7 +687,9 @@ local function IJ_PingMapCoordinates(x, y, pingType, mapContinent, mapZone, targ
                 end
             end
 
-            pingFrame.icon:SetAlpha(t)
+            for _, marker in ipairs(activePings) do
+                marker.icon:SetAlpha(t)
+            end
 
             if t >= 1.0 then
                 for idx in pairs(pingFrame.hiddenPins) do
@@ -686,17 +709,16 @@ local function IJ_PingMapCoordinates(x, y, pingType, mapContinent, mapZone, targ
             local pulse = 1.0 + 0.65 * math.sin(this.phaseTimer * math.pi * 5)
             local newSize = BASE_SIZE * pulse
 
-            this:SetWidth(newSize)
-            this:SetHeight(newSize)
-
-            if not this.visible then
-                this.icon:Show()
-                this.visible = true
+            for _, marker in ipairs(activePings) do
+                marker:SetWidth(newSize)
+                marker:SetHeight(newSize)
             end
 
             if this.phaseTimer >= BLINK_DURATION then
-                this:SetWidth(BASE_SIZE)
-                this:SetHeight(BASE_SIZE)
+                for _, marker in ipairs(activePings) do
+                    marker:SetWidth(BASE_SIZE)
+                    marker:SetHeight(BASE_SIZE)
+                end
 
                 for idx in pairs(pingFrame.hiddenPins) do
                     local pin = getglobal("pfMapPin" .. idx)
@@ -722,7 +744,9 @@ local function IJ_PingMapCoordinates(x, y, pingType, mapContinent, mapZone, targ
                 end
             end
 
-            pingFrame.icon:SetAlpha(1.0 - t)
+            for _, marker in ipairs(activePings) do
+                marker.icon:SetAlpha(1.0 - t)
+            end
 
             if t >= 1.0 then
                 restoreHiddenPins()
@@ -862,7 +886,7 @@ function IJ_PopulateQuestList(instance)
 
             btn:SetScript("OnClick", function()
                 if arg1 == "RightButton" and IsControlKeyDown() then
-                    if not (IJ_CompletedQuestIds and IJ_CompletedQuestIds[this.quest.Id]) then
+                    if not this.quest.Repeatable and not (IJ_CompletedQuestIds and IJ_CompletedQuestIds[this.quest.Id]) then
                         StaticPopup_Show("IJ_CONFIRM_QUEST_COMPLETE", this.quest.Name, nil, this.quest.Id)
                     end
 
@@ -1006,7 +1030,7 @@ function IJ_PopulateQuestList(instance)
             statusText = IJ_GUI_MISSINGPREREQUISITES
         else
             btn.statusIcon:SetTexture("Interface\\GossipFrame\\AvailableQuestIcon")
-            statusText = IJ_GUI_AVAILABLE
+            statusText = quest.Repeatable and IJ_GUI_REPEATABLE or IJ_GUI_AVAILABLE
         end
 
         btn.iconHover.statusText = statusText
@@ -1189,12 +1213,7 @@ function IJ_ShowQuestInfo(quest)
             startBtn.mapData = sp
 
             startBtn:SetScript("OnClick", function()
-                if not WorldMapFrame:IsShown() then
-                    WorldMapFrame:Show()
-                end
-
-                SetMapZoom(this.mapData.MapContinentId, this.mapData.MapZoneId and this.mapData.MapZoneId or 1)
-                IJ_PingMapCoordinates(this.mapData.MapCoordinateX, this.mapData.MapCoordinateY, "start", this.mapData.MapContinentId, this.mapData.MapZoneId and this.mapData.MapZoneId or 1, this.mapData.Name)
+                IJ_PingMapLocations({this.mapData}, "start")
             end)
 
             startBtn:Show()
@@ -1295,15 +1314,10 @@ function IJ_ShowQuestInfo(quest)
         end
 
         endBtn:SetText(IJ_GUI_SHOWEND)
-        endBtn.mapData = quest.EndingPoints[1]
+        endBtn.mapData = quest.EndingPoints
 
         endBtn:SetScript("OnClick", function()
-            if not WorldMapFrame:IsShown() then
-                WorldMapFrame:Show()
-            end
-
-            SetMapZoom(this.mapData.MapContinentId, this.mapData.MapZoneId and this.mapData.MapZoneId or 1)
-            IJ_PingMapCoordinates(this.mapData.MapCoordinateX, this.mapData.MapCoordinateY, "end", this.mapData.MapContinentId, this.mapData.MapZoneId and this.mapData.MapZoneId or 1, this.mapData.Name)
+            IJ_PingMapLocations(this.mapData, "end")
         end)
 
         endBtn:Show()

@@ -4,6 +4,11 @@ All changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+
+- Added the four `Abyssal High Council` encounters and a shared summoning guide with the medallion and ring quests
+- Added encounter abilities for `Cla'ckora`, `Concavius`, `Dark Reaver of Karazhan`, and `Ostarius`, and summoning guides with map markers for additional world bosses
+
 ## [1.4.12] - 2026-12-10
 
 ### Added

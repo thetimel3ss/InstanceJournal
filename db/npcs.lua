@@ -1000,4 +1000,24 @@ NPC[2020105] = {Id = "2020105", MapContinentId = IMI.Kalimdor, MapZoneId = IZI.A
 -- The marker points to the cave entrance on Tel'Abim.
 NPC[2020106] = {Id = "2020106", MapContinentId = IMI.Kalimdor, MapZoneId = IZI.TelAbim, MapCoordinateX = 56.0, MapCoordinateY = 43.0, Name = IJ_NPC_NAME_2020106}
 
+NPC[2020302] = {Id = "2020302", MapContinentId = IMI.Kalimdor, MapZoneId = IZI.Ashenvale, MapCoordinateX = 93.6, MapCoordinateY = 38.4, Name = IJ_NPC_NAME_STONE_OF_DREAMS}
+
+NPC[2020303] = {Id = "2020303", MapContinentId = IMI.Kalimdor, MapZoneId = IZI.Feralas, MapCoordinateX = 51.1, MapCoordinateY = 11.8, Name = IJ_NPC_NAME_STONE_OF_DREAMS}
+
+NPC[2020304] = {Id = "2020304", MapContinentId = IMI.EasternKingdoms, MapZoneId = IZI.Duskwood, MapCoordinateX = 46.1, MapCoordinateY = 38.9, Name = IJ_NPC_NAME_STONE_OF_DREAMS}
+
+NPC[2020305] = {Id = "2020305", MapContinentId = IMI.EasternKingdoms, MapZoneId = IZI.TheHinterlands, MapCoordinateX = 63.8, MapCoordinateY = 27.4, Name = IJ_NPC_NAME_STONE_OF_DREAMS}
+
+NPC[2020306] = {Id = "2020306", MapContinentId = IMI.Kalimdor, MapZoneId = IZI.Desolace, MapCoordinateX = 82.4, MapCoordinateY = 80.9, Name = IJ_NPC_NAME_2020306}
+
+NPC[15270] = {Id = "15270", MapContinentId = IMI.Kalimdor, MapZoneId = IZI.Silithus, MapCoordinateX = 48.6, MapCoordinateY = 37.9, Name = IJ_NPC_NAME_15270}
+
+NPC[15282] = {Id = "15282", MapContinentId = IMI.Kalimdor, MapZoneId = IZI.Silithus, MapCoordinateX = 52.0, MapCoordinateY = 38.1, Name = IJ_QUEST_NAME_8331}
+
+NPC[180466] = {Id = "180466", MapContinentId = IMI.Kalimdor, MapZoneId = IZI.Silithus, MapCoordinateX = 18.6, MapCoordinateY = 83.5, Name = IJ_NPC_NAME_180466}
+
+NPC[180539] = {Id = "180539", MapContinentId = IMI.Kalimdor, MapZoneId = IZI.Silithus, MapCoordinateX = 39.6, MapCoordinateY = 45.1, Name = IJ_NPC_NAME_180466}
+
+NPC[180559] = {Id = "180559", MapContinentId = IMI.Kalimdor, MapZoneId = IZI.Silithus, MapCoordinateX = 25.6, MapCoordinateY = 34.0, Name = IJ_NPC_NAME_180466}
+
 IJDB.NPC = NPC

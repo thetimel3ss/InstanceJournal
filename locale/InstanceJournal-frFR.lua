@@ -9533,6 +9533,229 @@ if GetLocale() == "frFR" then
     IJ_QUEST_NAME_2041 = "Parler à Shoni"
     IJ_QUEST_OBJECTIVE_2041 = "Parlez à Shoni le Shilent à Hurlevent."
 
+    -- World boss ritual quests
+    IJ_NPC_NAME_15270 = "Huum Crinsauvage"
+    IJ_QUEST_NAME_8331 = "Aurel Feuilledor"
+    IJ_QUEST_NAME_8332 = "Les ducs du Conseil"
+    IJ_QUEST_NAME_8333 = "Médaillon de statut"
+    IJ_QUEST_NAME_8341 = "Les seigneurs du Conseil"
+    IJ_QUEST_NAME_8342 = "Anneau de seigneurie du Crépuscule"
+    IJ_QUEST_NAME_8343 = "La découverte de Feuilledor"
+    IJ_QUEST_OBJECTIVE_COUNCIL_GOLDLEAF = "Parlez à Aurel Feuilledor au Fort cénarien, en Silithus."
+    IJ_QUEST_OBJECTIVE_COUNCIL_MEDALLION = "Apportez 3 blasons abyssaux et 1 grand éclat brillant à Aurel Feuilledor au Fort cénarien."
+    IJ_QUEST_OBJECTIVE_COUNCIL_RING = "Apportez 3 chevalières abyssales et 5 grands éclats brillants à Aurel Feuilledor au Fort cénarien."
+    IJ_LOOT_NAME_20422 = "Médaillon de statut de sectateur du Crépuscule"
+    IJ_LOOT_NAME_20451 = "Anneau de seigneurie de sectateur du Crépuscule"
+    IJ_QUEST_NAME_41923 = "Pierre des rêves, Orneval"
+    IJ_QUEST_NAME_41924 = "Pierre des rêves, Féralas"
+    IJ_QUEST_NAME_41925 = "Pierre des rêves, Bois de la Pénombre"
+    IJ_QUEST_NAME_41926 = "Pierre des rêves, Les Hinterlands"
+    IJ_QUEST_NAME_41927 = "Sifflet de monte du seigneur Blackwald II"
+    IJ_QUEST_NAME_41928 = "Appel du seigneur des cryptes"
+    IJ_QUEST_NAME_41929 = "Éclat de mana débordant"
+
+    -- Additional world boss abilities
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51232 = "Salve de glace"
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51232 =
+        "Inflige des dégâts de Givre aux joueurs proches et les ralentit fortement."
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51233 = "Griffes de crustacé"
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51233 =
+        "Balaie les joueurs proches. Les dégâts augmentent pour chaque joueur touché."
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51234 = "Marées frénétiques"
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51234 = "Invoque un Oracle abyssal et un Chasseur des marées abyssal."
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51235 = "Gouffre glacial"
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51235 =
+        "Ouvre une fissure glacée sous un joueur. Après 3 secondes, elle inflige des dégâts de Givre et gèle les joueurs encore à l’intérieur."
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51237 = "Rage des profondeurs"
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51237 =
+        "Vers 30% de points de vie, augmente sa vitesse d’attaque et inflige périodiquement des dégâts de Givre aux joueurs proches."
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_summoning =
+        "Apportez l’Éclat de mana explosif de Moam et 3 cristaux de nexus à l’Almanach du Néant dans le ravin de Brèche-de-l’Ombre, en Désolace."
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_29155 = "Drain de vie"
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_29155 = "Draine la vie de la cible actuelle pour soigner Concavius."
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_15269 = "Aveuglement"
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_15269 = "Étourdit un joueur au hasard."
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_17483 = "Trait de l’ombre"
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_17483 =
+        "Inflige des dégâts d’Ombre à un joueur, puis des dégâts supplémentaires sur la durée."
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_16429 = "Ombre perçante"
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_16429 = "Réduit la résistance à l’Ombre d’un joueur."
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_22709 = "Trait du Vide"
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_22709 =
+        "Avant la Forme d’Ombre, lance un trait qui inflige des dégâts d’Ombre à la cible actuelle."
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_26049 = "Brûlure de mana"
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_26049 =
+        "Attire les joueurs proches, sauf sa cible actuelle. Environ 10 secondes plus tard, brûle leur mana et leur inflige des dégâts selon le mana perdu."
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_16592 = "Forme d’Ombre"
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_16592 =
+        "Vers 30% de points de vie, Concavius inflige davantage de dégâts d’Ombre, subit moins de dégâts en mêlée et utilise de nouvelles capacités."
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_2148 = "Tempête d’Ombre périodique"
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_2148 = "Déclenche périodiquement Tempête d’Ombre pendant la Forme d’Ombre."
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_30138 = "Horion d’Ombre"
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_30138 = "Inflige des dégâts d’Ombre aux joueurs proches."
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_22687 = "Voile d’Ombre"
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_22687 = "Réduit les soins reçus par la cible actuelle."
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_21341 = "Salve de Traits de l’ombre"
+    IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_21341 =
+        "Peut lancer une salve qui inflige des dégâts d’Ombre aux joueurs proches après avoir tué une cible."
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_summoning =
+        "Apportez le Sifflet de monte du seigneur Blackwald II et 10 essences de non-mort à Hanvar le Vertueux à la Tombe de Morgan, au Défilé de Deuillevent."
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_6016 = "Perce-armure"
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_6016 =
+        "Les coups puissants portés au Saccageur peuvent fortement réduire l’armure de sa cible actuelle."
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_6264 = "Réflexes vifs"
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_6264 = "Augmente fortement les chances de parade du lanceur."
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_20684 = "Enchaînement"
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_20684 = "Frappe la cible actuelle et jusqu’à trois joueurs proches."
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_26613 = "Frappe déséquilibrante"
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_26613 =
+        "Tous les 10% de points de vie perdus environ, frappe la cible actuelle et réduit sa Défense pendant 6 secondes."
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_80937 = "Esprits désolés"
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_80937 = "Invoque quatre esprits autour du Saccageur ou d’un joueur."
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_81266 = "Ombre en maraude"
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_81266 =
+        "Invoque une ombre à l’emplacement d’un joueur. Elle l’attaque aussitôt."
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_16791 = "Colère furieuse"
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_16791 =
+        "Vers 15% de points de vie, augmente les dégâts physiques et la vitesse d’attaque et active Dissuasion."
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_19263 = "Dissuasion"
+    IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_19263 = "Augmente temporairement les chances d’esquive et de parade."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_26229 = "Invocation d’un joueur"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_26229 = "Ramène sa cible actuelle à portée de mêlée si elle s’éloigne trop."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_57002 = "Tempête défensive"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_57002 = "Soulève une tempête qui déclenche périodiquement des Vents violents."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_defenseportals = "Portails de défense"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_defenseportals =
+        "Ouvre des portails qui font apparaître régulièrement des assemblages d’Uldum. Interagissez avec un portail pour le fermer."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_defensesentries = "Sentinelles de défense"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_defensesentries =
+        "Vers 70% de points de vie, invoque des sentinelles qui lancent Pluie de feu. Vers 50%, elles passent à Blizzard et Souffle de givre."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_24669 = "Pluie de feu"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_24669 = "Brûle les joueurs dans la zone affectée sur la durée."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_21367 = "Blizzard"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_21367 = "Inflige des dégâts de Givre périodiques dans la zone ciblée."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_22479 = "Souffle de givre"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_22479 =
+        "Après Blizzard, la sentinelle inflige des dégâts de Givre devant elle et ralentit les déplacements et les attaques en mêlée."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_suppressiondevices = "Dispositifs débilitants"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_suppressiondevices =
+        "Vers 50% de points de vie, les dispositifs appliquent Froid perçant. Interagissez avec un dispositif pour le désactiver brièvement."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_57003 = "Froid perçant"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_57003 =
+        "Inflige des dégâts de Givre sur la durée et ralentit les joueurs proches."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_manualintervention = "Intervention manuelle"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_manualintervention =
+        "Vers 30% de points de vie, Ostarius dissipe sa tempête et retire ses défenses, puis utilise Piétinement, Tremblement de terre, Explosion sonique et Chaîne d’éclairs."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_27993 = "Piétinement"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_27993 =
+        "Tous les 10% de points de vie perdus environ pendant cette phase, frappe et ralentit les joueurs proches. Un Tremblement de terre suit."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_19798 = "Tremblement de terre"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_19798 = "Inflige des dégâts physiques aux joueurs proches après Piétinement."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_23918 = "Explosion sonique"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_23918 = "Inflige des dégâts aux joueurs proches et les réduit au silence."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_28293 = "Chaîne d’éclairs"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_28293 =
+        "Frappe un joueur à distance avec un éclair qui rebondit sur les joueurs proches."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_reactivatedefenses = "Défenses réactivées"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_reactivatedefenses =
+        "Vers 15% de points de vie, Ostarius invoque à nouveau des sentinelles et des dispositifs débilitants."
+    IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_summoning =
+        "Apportez l’Appel du seigneur des cryptes d’Anub’Rekhan et 10 croix sanctifiées à Tirion Fordring dans les Maleterres de l’Est."
+    IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_summoning =
+        "Offrez la Complainte d’Ysera et 10 Éclats de rêve brillants à la Pierre des rêves des Hinterlands."
+    IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_summoning =
+        "Offrez la Complainte d’Ysera et 10 Éclats de rêve brillants à la Pierre des rêves d’Orneval."
+    IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_summoning =
+        "Offrez la Complainte d’Ysera et 10 Éclats de rêve brillants à la Pierre des rêves du Bois de la Pénombre."
+    IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_summoning =
+        "Offrez la Complainte d’Ysera et 10 Éclats de rêve brillants à la Pierre des rêves de Féralas."
+
+    IJ_NPC_NAME_STONE_OF_DREAMS = "Pierre des rêves"
+    IJ_NPC_NAME_2020306 = "Almanach du Néant"
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_59965 = "Oracle abyssal"
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_59965 =
+        "Réduit la résistance au Givre des joueurs proches et soigne les alliés blessés."
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51240 = "Malédiction des marées"
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51240 = "Réduit la résistance au Givre des joueurs proches pendant 3 minutes."
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51241 = "Courant de marée"
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51241 =
+        "Soigne un allié blessé et rebondit sur jusqu’à deux alliés proches, avec des soins réduits à chaque rebond."
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_59966 = "Chasseur des marées abyssal"
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_59966 =
+        "Immobilise les joueurs proches et lance une lance qui provoque un saignement."
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51238 = "Filets accablants"
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51238 = "Immobilise les joueurs proches pendant 6 secondes."
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51239 = "Lance de corail barbelée"
+    IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51239 =
+        "Inflige des dégâts physiques à un joueur, puis des dégâts supplémentaires toutes les 3 secondes pendant 12 secondes."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_80938 = "Assemblage de la porte"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_80938 =
+        "Sort d’un portail de défense. Utilise Analyse de mortalité, puis Déflagration."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_57005 = "Analyse de mortalité"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_57005 =
+        "Enferme et étourdit la cible actuelle de l’assemblage pendant 11 secondes."
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_16805 = "Déflagration"
+    IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_16805 =
+        "Après Analyse de mortalité, embrase la cible actuelle. La cible panique, subit des dégâts de Feu et brûle les joueurs autour d’elle."
+
+    -- Abyssal High Council
+    IJ_NPC_NAME_180466 = "Pierre des vents supérieure"
+    IJ_QUEST_NAME_ABYSSAL_COUNCIL_SUMMONING = "Haut Conseil abyssal"
+    IJ_QUEST_OBJECTIVE_ABYSSAL_COUNCIL_SUMMONING =
+        "Équipez la capuche, le mantelet et la robe du sectateur du Crépuscule, ainsi que le Médaillon de statut et l’Anneau de seigneurie du culte. Les sectateurs de Silithus laissent tomber les vêtements. Au Fort cénarien, Aurel Goldleaf échange 3 écussons abyssaux et 1 grand éclat brillant contre le médaillon, puis 3 chevalières abyssales et 5 grands éclats brillants contre l’anneau. Invoquez des templiers aux pierres des vents inférieures pour les écussons et des ducs aux pierres des vents pour les chevalières.\n\nActivez n’importe quelle pierre des vents supérieure pour invoquer au hasard l’un des quatre membres du Conseil. Le sceptre d’invocation est facultatif. Apportez le sceptre correspondant pour choisir le membre à invoquer.\n\nPierre invoque le baron Kazum. Tonnerre invoque le grand maréchal Whirlaxis. Feu invoque le prince Skaldrenox. Eau invoque le seigneur Skwol.\n\nChaque seigneur laisse tomber un Sceptre abyssal à remettre à Bor Wildmane au Fort cénarien."
+    IJ_DB_RAID_WORLD_BOSS_NAME_15205 = "Baron Kazum"
+    IJ_DB_RAID_WORLD_BOSS_STORY_15205 =
+        "Baron Kazum représente l’élément de type terre au Haut Conseil abyssal, dont les seigneurs élémentaires répondent à l’appel des plus hauts dignitaires du Crépuscule à Silithus."
+    IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_EFFECT_summoning =
+        "Équipez la tenue du Crépuscule, le Médaillon de statut et l’Anneau de seigneurie. Activez n’importe quelle pierre des vents supérieure à Silithus pour invoquer au hasard l’un des quatre membres du Conseil. Pour invoquer précisément ce boss, apportez un Sceptre d’invocation : Pierre et choisissez l’option de dialogue correspondante."
+    IJ_DB_RAID_WORLD_BOSS_NAME_15204 = "Grand maréchal Whirlaxis"
+    IJ_DB_RAID_WORLD_BOSS_STORY_15204 =
+        "Grand maréchal Whirlaxis représente l’élément de type air au Haut Conseil abyssal, dont les seigneurs élémentaires répondent à l’appel des plus hauts dignitaires du Crépuscule à Silithus."
+    IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_EFFECT_summoning =
+        "Équipez la tenue du Crépuscule, le Médaillon de statut et l’Anneau de seigneurie. Activez n’importe quelle pierre des vents supérieure à Silithus pour invoquer au hasard l’un des quatre membres du Conseil. Pour invoquer précisément ce boss, apportez un Sceptre d’invocation : Tonnerre et choisissez l’option de dialogue correspondante."
+    IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_NAME_25020 = "Bouclier de foudre"
+    IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_EFFECT_25020 = "Entoure Whirlaxis d’un bouclier dissipable qui peut infliger des dégâts de Nature aux attaquants en mêlée et à distance."
+    IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_NAME_23103 = "Vents enveloppants"
+    IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_EFFECT_23103 = "Emprisonne les joueurs dans des cyclones pendant 10 secondes au maximum. Subir des dégâts met fin à cet effet, qui peut aussi être dissipé."
+    IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_NAME_25060 = "Courant ascendant"
+    IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_EFFECT_25060 = "Repousse les joueurs dans un cône devant Whirlaxis."
+    IJ_DB_RAID_WORLD_BOSS_NAME_15203 = "Prince Skaldrenox"
+    IJ_DB_RAID_WORLD_BOSS_STORY_15203 =
+        "Prince Skaldrenox représente l’élément de type feu au Haut Conseil abyssal, dont les seigneurs élémentaires répondent à l’appel des plus hauts dignitaires du Crépuscule à Silithus."
+    IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_EFFECT_summoning =
+        "Équipez la tenue du Crépuscule, le Médaillon de statut et l’Anneau de seigneurie. Activez n’importe quelle pierre des vents supérieure à Silithus pour invoquer au hasard l’un des quatre membres du Conseil. Pour invoquer précisément ce boss, apportez un Sceptre d’invocation : Feu et choisissez l’option de dialogue correspondante."
+    IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_NAME_15284 = "Enchaînement"
+    IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_EFFECT_15284 = "Inflige des dégâts physiques à la cible et à deux joueurs proches au maximum."
+    IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_NAME_25049 = "Vague explosive"
+    IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_EFFECT_25049 = "Inflige des dégâts de Feu aux joueurs proches et ralentit leurs déplacements."
+    IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_NAME_25050 = "Marque des flammes"
+    IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_EFFECT_25050 = "Marque un joueur et augmente les dégâts de Feu qu’il subit."
+    IJ_DB_RAID_WORLD_BOSS_NAME_15305 = "Seigneur Skwol"
+    IJ_DB_RAID_WORLD_BOSS_STORY_15305 =
+        "Seigneur Skwol représente l’élément de type eau au Haut Conseil abyssal, dont les seigneurs élémentaires répondent à l’appel des plus hauts dignitaires du Crépuscule à Silithus."
+    IJ_DB_RAID_WORLD_BOSS_15305_ABILITY_EFFECT_summoning =
+        "Équipez la tenue du Crépuscule, le Médaillon de statut et l’Anneau de seigneurie. Activez n’importe quelle pierre des vents supérieure à Silithus pour invoquer au hasard l’un des quatre membres du Conseil. Pour invoquer précisément ce boss, apportez un Sceptre d’invocation : Eau et choisissez l’option de dialogue correspondante."
+    IJ_LOOT_NAME_20680 = "Espauliers abyssaux en mailles"
+    IJ_LOOT_NAME_20681 = "Brassards abyssaux en cuir"
+    IJ_LOOT_NAME_20682 = "Bague de focalisation élémentaire"
+    IJ_LOOT_NAME_20683 = "Épaulettes abyssales en plaques"
+    IJ_LOOT_NAME_20684 = "Garde-bras abyssaux en mailles"
+    IJ_LOOT_NAME_20685 = "Collier du front de vague"
+    IJ_LOOT_NAME_20686 = "Amict abyssal en tissu"
+    IJ_LOOT_NAME_20687 = "Avant-bras abyssaux en plaques"
+    IJ_LOOT_NAME_20688 = "Garde terrestre"
+    IJ_LOOT_NAME_20689 = "Épaulières abyssales en cuir"
+    IJ_LOOT_NAME_20690 = "Protège-poignets abyssaux en tissu"
+    IJ_LOOT_NAME_20691 = "Cape coupe-vent"
+    IJ_LOOT_NAME_83554 = "Flamme abyssale"
+    IJ_LOOT_NAME_83555 = "Ardoise abyssale"
+    IJ_LOOT_NAME_83556 = "Vent abyssal"
+    IJ_LOOT_NAME_83557 = "Vague abyssale"
+    IJ_LOOT_NAME_83562 = "Rage de Skaldrenox"
+    IJ_LOOT_NAME_83563 = "Perle des marées"
+    IJ_LOOT_NAME_83564 = "Rage de la tempête"
+    IJ_LOOT_NAME_83565 = "Couronne de pierre noire"
+
     -- Encounter mechanics follow-up
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_NAME_52148 = "Rejeton d’Incindis"
     IJ_DB_RAID_MC_BOSS_52145_ABILITY_EFFECT_52148 = "Deux petites créatures éclosent, une de chaque petit œuf. Récupérez-les dès l’éclosion."
@@ -9554,6 +9777,16 @@ if GetLocale() == "frFR" then
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_NAME_25685 = "Forme de pierre : Énergisation"
     IJ_DB_RAID_AQ20_BOSS_15340_ABILITY_EFFECT_25685 =
         "Quand le combat se prolonge, Moam se change en pierre, cesse d’attaquer et régénère son mana. Continuez à drainer son mana et gérez les démons."
+    IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_NAME_25056 = "Piétinement"
+    IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_EFFECT_25056 = "Inflige des dégâts physiques aux joueurs proches, les repousse et les étourdit brièvement."
+    IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_NAME_19129 = "Secousse massive"
+    IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_EFFECT_19129 = "Inflige des dégâts aux joueurs proches et interrompt leurs incantations."
+    IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_NAME_17547 = "Frappe mortelle"
+    IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_EFFECT_17547 = "Inflige des dégâts physiques à la cible et réduit les soins qu’elle reçoit."
+    IJ_DB_RAID_WORLD_BOSS_15305_ABILITY_NAME_25051 = "Fracasser armure"
+    IJ_DB_RAID_WORLD_BOSS_15305_ABILITY_EFFECT_25051 = "Réduit l’armure de la cible. L’effet se cumule jusqu’à cinq fois."
+    IJ_DB_RAID_WORLD_BOSS_15305_ABILITY_NAME_25053 = "Crachat venimeux"
+    IJ_DB_RAID_WORLD_BOSS_15305_ABILITY_EFFECT_25053 = "Empoisonne les joueurs proches et inflige des dégâts de Nature immédiats et périodiques."
 
     IJ_DB_DUNGEON_BFD_BOSS_62530_ABILITY_EFFECT_5484 =
         "À 50% de ses points de vie, Velthelaxx terrorise les joueurs proches et les fait fuir."

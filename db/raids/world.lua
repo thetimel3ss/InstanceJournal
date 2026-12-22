@@ -103,7 +103,7 @@ WORLD.Bosses = {
             [12] = {IJDB.I[83544], DropChance = 40}
         }
     },
-    [2] = { -- NOTE: Missing abilities
+    [2] = {
         Id = "59963",
         Portrait = IMP .. IMPR .. instanceMediaAcronym .. "clackora" .. IMPP,
         Frame = IMP .. IMPR .. instanceMediaAcronym .. "clackora" .. IMPF,
@@ -120,6 +120,81 @@ WORLD.Bosses = {
                 Icon = "INV_Misc_Idol_03",
                 Name = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_clackorasummoning,
                 Effect = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_clackorasummoning
+            },
+            [2] = {
+                Id = "51232",
+                Icon = "Spell_Frost_FrostBolt02",
+                Name = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51232,
+                Effect = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51232
+            },
+            [3] = {
+                Id = "51233",
+                Icon = "Ability_Warrior_SavageBlow",
+                Name = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51233,
+                Effect = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51233
+            },
+            [4] = {
+                Id = "51234",
+                Icon = "Spell_Shadow_DarkSummoning",
+                Name = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51234,
+                Effect = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51234,
+                SubAbilities = {
+                    [1] = {
+                        Id = "59965",
+                        Icon = "Spell_Nature_HealingWaveGreater",
+                        Name = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_59965,
+                        Effect = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_59965,
+                        SubAbilities = {
+                            [1] = {
+                                Id = "51240",
+                                Icon = "Spell_Frost_SummonWaterElemental",
+                                Name = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51240,
+                                Effect = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51240,
+                                Flags = {IMAF.Curse}
+                            },
+                            [2] = {
+                                Id = "51241",
+                                Icon = "Spell_Nature_HealingWaveGreater",
+                                Name = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51241,
+                                Effect = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51241
+                            }
+                        }
+                    },
+                    [2] = {
+                        Id = "59966",
+                        Icon = "Ability_Gouge",
+                        Name = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_59966,
+                        Effect = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_59966,
+                        SubAbilities = {
+                            [1] = {
+                                Id = "51238",
+                                Icon = "Ability_Ensnare",
+                                Name = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51238,
+                                Effect = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51238
+                            },
+                            [2] = {
+                                Id = "51239",
+                                Icon = "Ability_Gouge",
+                                Name = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51239,
+                                Effect = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51239
+                            }
+                        }
+                    }
+                }
+            },
+            [5] = {
+                Id = "51235",
+                Icon = "Spell_Frost_IceStorm",
+                Name = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51235,
+                Effect = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51235,
+                Flags = {IMAF.Important}
+            },
+            [6] = {
+                Id = "51237",
+                Icon = "Spell_Shadow_UnholyStrength",
+                Name = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_NAME_51237,
+                Effect = IJ_DB_RAID_WORLD_BOSS_59963_ABILITY_EFFECT_51237,
+                Flags = {IMAF.Important}
             }
         },
         Loot = {
@@ -137,7 +212,7 @@ WORLD.Bosses = {
             [12] = {IJDB.I[92020], DropChance = 5}
         }
     },
-    [3] = { -- NOTE: Missing abilities
+    [3] = {
         Id = "92213",
         Portrait = IMP .. IMPR .. instanceMediaAcronym .. "concavius" .. IMPP,
         Frame = IMP .. IMPR .. instanceMediaAcronym .. "concavius" .. IMPF,
@@ -147,6 +222,86 @@ WORLD.Bosses = {
         MapCoordinateY = 79.9,
         MapId = IMI.Kalimdor,
         MapZoneId = IZI.Desolace,
+        Abilities = {
+            [1] = {
+                -- Summoning is documented by RavenCraft quest 41929.
+                Id = "92213summoning",
+                Icon = "inv_misc_qirajicrystal_05",
+                Name = IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning,
+                Effect = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_summoning
+            },
+            [2] = {
+                Id = "29155",
+                Icon = "Spell_Shadow_LifeDrain02",
+                Name = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_29155,
+                Effect = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_29155
+            },
+            [3] = {
+                Id = "15269",
+                Icon = "Spell_Shadow_GatherShadows",
+                Name = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_15269,
+                Effect = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_15269
+            },
+            [4] = {
+                Id = "17483",
+                Icon = "Spell_Shadow_DeathCoil",
+                Name = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_17483,
+                Effect = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_17483
+            },
+            [5] = {
+                Id = "16429",
+                Icon = "Spell_Shadow_ChillTouch",
+                Name = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_16429,
+                Effect = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_16429
+            },
+            [6] = {
+                Id = "22709",
+                Icon = "Spell_Shadow_ShadowBolt",
+                Name = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_22709,
+                Effect = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_22709
+            },
+            [7] = {
+                Id = "26049",
+                Icon = "Spell_Shadow_ManaBurn",
+                Name = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_26049,
+                Effect = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_26049,
+                Flags = {IMAF.Important}
+            },
+            [8] = {
+                Id = "16592",
+                Icon = "Spell_Shadow_SummonVoidWalker",
+                Name = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_16592,
+                Effect = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_16592,
+                Flags = {IMAF.Important},
+                SubAbilities = {
+                    [1] = {
+                        Id = "2148",
+                        Icon = "Spell_Shadow_Haunting",
+                        Name = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_2148,
+                        Effect = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_2148
+                    },
+                    [2] = {
+                        Id = "30138",
+                        Icon = "Spell_Shadow_ShadowBolt",
+                        Name = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_30138,
+                        Effect = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_30138
+                    },
+                    [3] = {
+                        Id = "22687",
+                        Icon = "Spell_Shadow_GatherShadows",
+                        Name = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_22687,
+                        Effect = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_22687,
+                        Flags = {IMAF.Tank}
+                    }
+                }
+            },
+            [9] = {
+                Id = "21341",
+                Icon = "Spell_Shadow_ShadowBolt",
+                Name = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_NAME_21341,
+                Effect = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_21341
+            }
+        },
         Loot = {
             [1] = {IJDB.I[83233], DropChance = 16.67},
             [2] = {IJDB.I[83234], DropChance = 16.67},
@@ -157,7 +312,7 @@ WORLD.Bosses = {
             [7] = {IJDB.I[83236], DropChance = 100}
         }
     },
-    [4] = { -- NOTE: Missing abilities
+    [4] = {
         Id = "80936",
         Portrait = IMP .. IMPR .. instanceMediaAcronym .. "reaver" .. IMPP,
         Frame = IMP .. IMPR .. instanceMediaAcronym .. "reaver" .. IMPF,
@@ -167,6 +322,69 @@ WORLD.Bosses = {
         MapCoordinateY = 75.8,
         MapId = IMI.EasternKingdoms,
         MapZoneId = IZI.DeadwindPass,
+        Abilities = {
+            [1] = {
+                -- Summoning is documented by RavenCraft quest 41927.
+                Id = "80936summoning",
+                Icon = "Ability_Hunter_BeastCall",
+                Name = IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning,
+                Effect = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_summoning
+            },
+            [2] = {
+                Id = "6016",
+                Icon = "Spell_Shadow_VampiricAura",
+                Name = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_6016,
+                Effect = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_6016,
+                Flags = {IMAF.Tank}
+            },
+            [3] = {
+                Id = "6264",
+                Icon = "Ability_MeleeDamage",
+                Name = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_6264,
+                Effect = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_6264
+            },
+            [4] = {
+                Id = "20684",
+                Icon = "Ability_Warrior_Cleave",
+                Name = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_20684,
+                Effect = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_20684,
+                Flags = {IMAF.Tank}
+            },
+            [5] = {
+                Id = "26613",
+                Icon = "Ability_Warrior_DecisiveStrike",
+                Name = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_26613,
+                Effect = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_26613,
+                Flags = {IMAF.Tank}
+            },
+            [6] = {
+                Id = "80937",
+                Icon = "Spell_Shadow_RaiseDead",
+                Name = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_80937,
+                Effect = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_80937
+            },
+            [7] = {
+                Id = "81266",
+                Icon = "Spell_Shadow_SummonVoidWalker",
+                Name = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_81266,
+                Effect = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_81266
+            },
+            [8] = {
+                Id = "16791",
+                Icon = "Spell_Shadow_UnholyFrenzy",
+                Name = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_16791,
+                Effect = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_16791,
+                Flags = {IMAF.Important},
+                SubAbilities = {
+                    [1] = {
+                        Id = "19263",
+                        Icon = "Ability_Whirlwind",
+                        Name = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_NAME_19263,
+                        Effect = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_19263
+                    }
+                }
+            }
+        },
         Loot = {
             [1] = {IJDB.I[51769], DropChance = 3.85},
             [2] = {IJDB.I[51770], DropChance = 3.85},
@@ -317,26 +535,33 @@ WORLD.Bosses = {
         MapZoneId = IZI.EasternPlaguelands,
         Abilities = {
             [1] = {
+                -- Summoning is documented by RavenCraft quest 41928.
+                Id = "16184summoning",
+                Icon = "INV_Misc_MonsterSpiderCarapace_01",
+                Name = IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning,
+                Effect = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_summoning
+            },
+            [2] = {
                 Id = "20603",
                 Icon = "Spell_Shadow_ShadowBolt",
                 Name = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_20603,
                 Effect = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_20603
             },
-            [2] = {
+            [3] = {
                 Id = "24111",
                 Icon = "Spell_Nature_CorrosiveBreath",
                 Name = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_24111,
                 Effect = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_24111,
                 Flags = {IMAF.Tank, IMAF.Poison}
             },
-            [3] = {
+            [4] = {
                 Id = "25053",
                 Icon = "Spell_Nature_CorrosiveBreath",
                 Name = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_25053,
                 Effect = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_25053,
                 Flags = {IMAF.Poison}
             },
-            [4] = {
+            [5] = {
                 Id = "29484",
                 Icon = "Spell_Nature_Web",
                 Name = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_29484,
@@ -351,7 +576,7 @@ WORLD.Bosses = {
                     }
                 }
             },
-            [5] = {
+            [6] = {
                 Id = "28407",
                 Icon = "Spell_Shadow_ShadowBolt",
                 Name = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_NAME_28407,
@@ -376,7 +601,7 @@ WORLD.Bosses = {
             [14] = {IJDB.I[22388], DropChance = 5}
         }
     },
-    [8] = { -- NOTE: Missing abilities
+    [8] = {
         Id = "80935",
         Portrait = IMP .. IMPR .. instanceMediaAcronym .. "ostarius" .. IMPP,
         Frame = IMP .. IMPR .. instanceMediaAcronym .. "ostarius" .. IMPF,
@@ -392,6 +617,129 @@ WORLD.Bosses = {
                 Icon = "INV_Misc_PocketWatch_03",
                 Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_summoning,
                 Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_summoning
+            },
+            [2] = {
+                Id = "26229",
+                Icon = "Spell_Arcane_Blink",
+                Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_26229,
+                Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_26229,
+                Flags = {IMAF.Tank}
+            },
+            [3] = {
+                Id = "57002",
+                Icon = "Spell_Nature_EarthBind",
+                Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_57002,
+                Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_57002
+            },
+            [4] = {
+                Id = "defenseportals",
+                Icon = "Spell_Arcane_PortalIronForge",
+                Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_defenseportals,
+                Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_defenseportals,
+                SubAbilities = {
+                    [1] = {
+                        Id = "80938",
+                        Icon = "Ability_ThunderBolt",
+                        Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_80938,
+                        Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_80938,
+                        SubAbilities = {
+                            [1] = {
+                                Id = "57005",
+                                Icon = "Ability_ThunderBolt",
+                                Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_57005,
+                                Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_57005
+                            },
+                            [2] = {
+                                Id = "16805",
+                                Icon = "Spell_Fire_Incinerate",
+                                Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_16805,
+                                Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_16805
+                            }
+                        }
+                    }
+                }
+            },
+            [5] = {
+                Id = "defensesentries",
+                Icon = "Spell_Nature_EarthBindTotem",
+                Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_defensesentries,
+                Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_defensesentries,
+                SubAbilities = {
+                    [1] = {
+                        Id = "24669",
+                        Icon = "Spell_Shadow_RainOfFire",
+                        Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_24669,
+                        Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_24669
+                    },
+                    [2] = {
+                        Id = "21367",
+                        Icon = "Spell_Frost_IceStorm",
+                        Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_21367,
+                        Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_21367
+                    },
+                    [3] = {
+                        Id = "22479",
+                        Icon = "Spell_Frost_FrostNova",
+                        Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_22479,
+                        Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_22479
+                    }
+                }
+            },
+            [6] = {
+                Id = "suppressiondevices",
+                Icon = "INV_Gizmo_02",
+                Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_suppressiondevices,
+                Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_suppressiondevices,
+                Flags = {IMAF.Important},
+                SubAbilities = {
+                    [1] = {
+                        Id = "57003",
+                        Icon = "Spell_Frost_Glacier",
+                        Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_57003,
+                        Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_57003
+                    }
+                }
+            },
+            [7] = {
+                Id = "manualintervention",
+                Icon = "INV_Misc_Gear_01",
+                Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_manualintervention,
+                Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_manualintervention,
+                SubAbilities = {
+                    [1] = {
+                        Id = "27993",
+                        Icon = "Ability_WarStomp",
+                        Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_27993,
+                        Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_27993,
+                        SubAbilities = {
+                            [1] = {
+                                Id = "19798",
+                                Icon = "Spell_Nature_Earthquake",
+                                Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_19798,
+                                Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_19798
+                            }
+                        }
+                    },
+                    [2] = {
+                        Id = "23918",
+                        Icon = "Spell_Shadow_Teleport",
+                        Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_23918,
+                        Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_23918
+                    },
+                    [3] = {
+                        Id = "28293",
+                        Icon = "Spell_Nature_ChainLightning",
+                        Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_28293,
+                        Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_28293
+                    }
+                }
+            },
+            [8] = {
+                Id = "reactivatedefenses",
+                Icon = "Spell_Nature_ElementalAbsorption",
+                Name = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_NAME_reactivatedefenses,
+                Effect = IJ_DB_RAID_WORLD_BOSS_80935_ABILITY_EFFECT_reactivatedefenses,
+                Flags = {IMAF.Important}
             }
         },
         Loot = {
@@ -421,48 +769,55 @@ WORLD.Bosses = {
         MapZoneId = IZI.Duskwood,
         Abilities = {
             [1] = {
+                -- The Stone of Dreams ritual is documented on Capybara and RavenCraft.
+                Id = "14889summoning",
+                Icon = "INV_Misc_Gem_Pearl_03",
+                Name = IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning,
+                Effect = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_summoning
+            },
+            [2] = {
                 Id = "24818",
                 Icon = "Spell_Shadow_LifeDrain02",
                 Name = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24818,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24818,
                 Flags = {IMAF.Tank}
             },
-            [2] = {
+            [3] = {
                 Id = "15847",
                 Icon = "INV_Misc_MonsterScales_05",
                 Name = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_15847,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_15847,
                 Flags = {IMAF.Important}
             },
-            [3] = {
+            [4] = {
                 Id = "24813",
                 Icon = "Spell_Nature_AbolishMagic",
                 Name = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24813,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24813,
                 Flags = {IMAF.Important}
             },
-            [4] = {
+            [5] = {
                 Id = "25040",
                 Icon = "Spell_Nature_SpiritArmor",
                 Name = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_25040,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_25040,
                 Flags = {IMAF.Important}
             },
-            [5] = {
+            [6] = {
                 Id = "24928",
                 Icon = "Spell_Holy_HarmUndeadAura",
                 Name = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24928,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24928,
                 Flags = {IMAF.Important}
             },
-            [6] = {
+            [7] = {
                 Id = "24910",
                 Icon = "Ability_Creature_Cursed_03",
                 Name = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24910,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_24910,
                 Flags = {IMAF.Heal, IMAF.Important}
             },
-            [7] = {
+            [8] = {
                 Id = "24904",
                 Icon = "Spell_Nature_NatureTouchDecay",
                 Name = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_NAME_24904,
@@ -502,41 +857,48 @@ WORLD.Bosses = {
         MapZoneId = IZI.TheHinterlands,
         Abilities = {
             [1] = {
+                -- The Stone of Dreams ritual is documented on Capybara and RavenCraft.
+                Id = "14888summoning",
+                Icon = "INV_Misc_Gem_Pearl_03",
+                Name = IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning,
+                Effect = IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_summoning
+            },
+            [2] = {
                 Id = "24818",
                 Icon = "Spell_Shadow_LifeDrain02",
                 Name = IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24818,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24818,
                 Flags = {IMAF.Tank}
             },
-            [2] = {
+            [3] = {
                 Id = "15847",
                 Icon = "INV_Misc_MonsterScales_05",
                 Name = IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_15847,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_15847,
                 Flags = {IMAF.Important}
             },
-            [3] = {
+            [4] = {
                 Id = "24813",
                 Icon = "Spell_Nature_AbolishMagic",
                 Name = IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24813,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24813,
                 Flags = {IMAF.Important}
             },
-            [4] = {
+            [5] = {
                 Id = "25040",
                 Icon = "Spell_Nature_SpiritArmor",
                 Name = IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_25040,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_25040,
                 Flags = {IMAF.Important}
             },
-            [5] = {
+            [6] = {
                 Id = "24834",
                 Icon = "Spell_Shadow_ShadowBolt",
                 Name = IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24834,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_24834,
                 Flags = {IMAF.Important}
             },
-            [6] = {
+            [7] = {
                 Id = "24811",
                 Icon = "Spell_Shadow_SummonInfernal",
                 Name = IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_NAME_24811,
@@ -585,48 +947,55 @@ WORLD.Bosses = {
         MapZoneId = IZI.Ashenvale,
         Abilities = {
             [1] = {
+                -- The Stone of Dreams ritual is documented on Capybara and RavenCraft.
+                Id = "14890summoning",
+                Icon = "INV_Misc_Gem_Pearl_03",
+                Name = IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning,
+                Effect = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_summoning
+            },
+            [2] = {
                 Id = "24818",
                 Icon = "Spell_Shadow_LifeDrain02",
                 Name = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24818,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24818,
                 Flags = {IMAF.Tank}
             },
-            [2] = {
+            [3] = {
                 Id = "15847",
                 Icon = "INV_Misc_MonsterScales_05",
                 Name = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_15847,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_15847,
                 Flags = {IMAF.Important}
             },
-            [3] = {
+            [4] = {
                 Id = "24813",
                 Icon = "Spell_Nature_AbolishMagic",
                 Name = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24813,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24813,
                 Flags = {IMAF.Important}
             },
-            [4] = {
+            [5] = {
                 Id = "25040",
                 Icon = "Spell_Nature_SpiritArmor",
                 Name = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_25040,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_25040,
                 Flags = {IMAF.Important}
             },
-            [5] = {
+            [6] = {
                 Id = "24857",
                 Icon = "Spell_Shadow_DeathPact",
                 Name = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24857,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_24857,
                 Flags = {IMAF.Tank}
             },
-            [6] = {
+            [7] = {
                 Id = "22686",
                 Icon = "Spell_Shadow_Charm",
                 Name = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_22686,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_22686,
                 Flags = {IMAF.Tank, IMAF.Important}
             },
-            [7] = {
+            [8] = {
                 Id = "24841",
                 Icon = "Spell_Fire_SealOfFire",
                 Name = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_NAME_24841,
@@ -680,41 +1049,48 @@ WORLD.Bosses = {
         MapZoneId = IZI.Feralas,
         Abilities = {
             [1] = {
+                -- The Stone of Dreams ritual is documented on Capybara and RavenCraft.
+                Id = "14887summoning",
+                Icon = "INV_Misc_Gem_Pearl_03",
+                Name = IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning,
+                Effect = IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_summoning
+            },
+            [2] = {
                 Id = "24818",
                 Icon = "Spell_Shadow_LifeDrain02",
                 Name = IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24818,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24818,
                 Flags = {IMAF.Tank}
             },
-            [2] = {
+            [3] = {
                 Id = "15847",
                 Icon = "INV_Misc_MonsterScales_05",
                 Name = IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_15847,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_15847,
                 Flags = {IMAF.Important}
             },
-            [3] = {
+            [4] = {
                 Id = "24813",
                 Icon = "Spell_Nature_AbolishMagic",
                 Name = IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24813,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24813,
                 Flags = {IMAF.Important}
             },
-            [4] = {
+            [5] = {
                 Id = "25040",
                 Icon = "Spell_Nature_SpiritArmor",
                 Name = IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_25040,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_25040,
                 Flags = {IMAF.Important}
             },
-            [5] = {
+            [6] = {
                 Id = "24819",
                 Icon = "Spell_Nature_ChainLightning",
                 Name = IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24819,
                 Effect = IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_24819,
                 Flags = {IMAF.Important}
             },
-            [6] = {
+            [7] = {
                 Id = "24795",
                 Icon = "Spell_Nature_ForceOfNature",
                 Name = IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_NAME_24795,
@@ -763,14 +1139,197 @@ WORLD.Bosses = {
             [17] = {IJDB.I[20618], DropChance = 11},
             [18] = {IJDB.I[20619], DropChance = 11}
         }
+    },
+    [13] = {
+        Id = "15205",
+        Portrait = IMP .. IMPR .. instanceMediaAcronym .. "kazum" .. IMPP,
+        Frame = IMP .. IMPR .. instanceMediaAcronym .. "kazum" .. IMPF,
+        Name = IJ_DB_RAID_WORLD_BOSS_NAME_15205,
+        Story = IJ_DB_RAID_WORLD_BOSS_STORY_15205,
+        IsSummoned = true,
+        Abilities = {
+            [1] = {
+                Id = "kazumsummoning",
+                Icon = "Spell_Nature_Earthquake",
+                Name = IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning,
+                Effect = IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_EFFECT_summoning
+            },
+            [2] = {
+                Id = "25056",
+                Icon = "Ability_BullRush",
+                Name = IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_NAME_25056,
+                Effect = IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_EFFECT_25056
+            },
+            [3] = {
+                Id = "19129",
+                Icon = "Ability_Smash",
+                Name = IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_NAME_19129,
+                Effect = IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_EFFECT_19129
+            },
+            [4] = {
+                Id = "17547",
+                Icon = "Ability_Warrior_SavageBlow",
+                Name = IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_NAME_17547,
+                Effect = IJ_DB_RAID_WORLD_BOSS_15205_ABILITY_EFFECT_17547,
+                Flags = {IMAF.Tank}
+            }
+        },
+        Loot = {
+            [1] = {IJDB.I[20688], DropChance = 50},
+            [2] = {IJDB.I[83565], DropChance = 50},
+            [3] = {IJDB.I[20686], DropChance = 50},
+            [4] = {IJDB.I[20687], DropChance = 50},
+            [5] = {IJDB.I[83555], DropChance = 40}
+        }
+    },
+    [14] = {
+        Id = "15204",
+        Portrait = IMP .. IMPR .. instanceMediaAcronym .. "whirlaxis" .. IMPP,
+        Frame = IMP .. IMPR .. instanceMediaAcronym .. "whirlaxis" .. IMPF,
+        Name = IJ_DB_RAID_WORLD_BOSS_NAME_15204,
+        Story = IJ_DB_RAID_WORLD_BOSS_STORY_15204,
+        IsSummoned = true,
+        Abilities = {
+            [1] = {
+                Id = "whirlaxissummoning",
+                Icon = "Spell_Nature_Cyclone",
+                Name = IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning,
+                Effect = IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_EFFECT_summoning
+            },
+            [2] = {
+                Id = "25020",
+                Icon = "Spell_Nature_LightningShield",
+                Name = IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_NAME_25020,
+                Effect = IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_EFFECT_25020,
+                Flags = {IMAF.Magic}
+            },
+            [3] = {
+                Id = "23103",
+                Icon = "Spell_Nature_Cyclone",
+                Name = IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_NAME_23103,
+                Effect = IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_EFFECT_23103,
+                Flags = {IMAF.Magic}
+            },
+            [4] = {
+                Id = "25060",
+                Icon = "Spell_Nature_EarthBind",
+                Name = IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_NAME_25060,
+                Effect = IJ_DB_RAID_WORLD_BOSS_15204_ABILITY_EFFECT_25060,
+                Flags = {IMAF.Tank}
+            }
+        },
+        Loot = {
+            [1] = {IJDB.I[20691], DropChance = 50},
+            [2] = {IJDB.I[83564], DropChance = 50},
+            [3] = {IJDB.I[20689], DropChance = 50},
+            [4] = {IJDB.I[20690], DropChance = 50},
+            [5] = {IJDB.I[83556], DropChance = 40}
+        }
+    },
+    [15] = {
+        Id = "15203",
+        Portrait = IMP .. IMPR .. instanceMediaAcronym .. "skaldrenox" .. IMPP,
+        Frame = IMP .. IMPR .. instanceMediaAcronym .. "skaldrenox" .. IMPF,
+        Name = IJ_DB_RAID_WORLD_BOSS_NAME_15203,
+        Story = IJ_DB_RAID_WORLD_BOSS_STORY_15203,
+        IsSummoned = true,
+        Abilities = {
+            [1] = {
+                Id = "skaldrenoxsummoning",
+                Icon = "Spell_Fire_Fireball",
+                Name = IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning,
+                Effect = IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_EFFECT_summoning
+            },
+            [2] = {
+                Id = "15284",
+                Icon = "Ability_Warrior_Cleave",
+                Name = IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_NAME_15284,
+                Effect = IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_EFFECT_15284,
+                Flags = {IMAF.Tank}
+            },
+            [3] = {
+                Id = "25049",
+                Icon = "Spell_Holy_Excorcism_02",
+                Name = IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_NAME_25049,
+                Effect = IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_EFFECT_25049
+            },
+            [4] = {
+                Id = "25050",
+                Icon = "Spell_Fire_Fireball",
+                Name = IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_NAME_25050,
+                Effect = IJ_DB_RAID_WORLD_BOSS_15203_ABILITY_EFFECT_25050
+            }
+        },
+        Loot = {
+            [1] = {IJDB.I[20682], DropChance = 50},
+            [2] = {IJDB.I[83562], DropChance = 50},
+            [3] = {IJDB.I[20680], DropChance = 50},
+            [4] = {IJDB.I[20681], DropChance = 50},
+            [5] = {IJDB.I[83554], DropChance = 40}
+        }
+    },
+    [16] = {
+        Id = "15305",
+        Portrait = IMP .. IMPR .. instanceMediaAcronym .. "skwol" .. IMPP,
+        Frame = IMP .. IMPR .. instanceMediaAcronym .. "skwol" .. IMPF,
+        Name = IJ_DB_RAID_WORLD_BOSS_NAME_15305,
+        Story = IJ_DB_RAID_WORLD_BOSS_STORY_15305,
+        IsSummoned = true,
+        Abilities = {
+            [1] = {
+                Id = "skwolsummoning",
+                Icon = "Spell_Frost_SummonWaterElemental",
+                Name = IJ_DB_RAID_WORLD_BOSS_6109_ABILITY_NAME_summoning,
+                Effect = IJ_DB_RAID_WORLD_BOSS_15305_ABILITY_EFFECT_summoning
+            },
+            [2] = {
+                Id = "25051",
+                Icon = "Ability_Warrior_Sunder",
+                Name = IJ_DB_RAID_WORLD_BOSS_15305_ABILITY_NAME_25051,
+                Effect = IJ_DB_RAID_WORLD_BOSS_15305_ABILITY_EFFECT_25051,
+                Flags = {IMAF.Tank}
+            },
+            [3] = {
+                Id = "25053",
+                Icon = "Spell_Nature_CorrosiveBreath",
+                Name = IJ_DB_RAID_WORLD_BOSS_15305_ABILITY_NAME_25053,
+                Effect = IJ_DB_RAID_WORLD_BOSS_15305_ABILITY_EFFECT_25053,
+                Flags = {IMAF.Poison}
+            }
+        },
+        Loot = {
+            [1] = {IJDB.I[20685], DropChance = 50},
+            [2] = {IJDB.I[83563], DropChance = 50},
+            [3] = {IJDB.I[20683], DropChance = 50},
+            -- This item can drop from either of two independent rolls (50% and 40%).
+            [4] = {IJDB.I[20684], DropChance = 70},
+            [5] = {IJDB.I[83557], DropChance = 40}
+        }
     }
 }
 
 WORLD.Quests = {
-    IJDB.Q["ostarius_summoning"],
     IJDB.Q["azuregos_summoning"],
+    IJDB.Q["clackora_summoning"],
+    IJDB.Q["concavius_summoning"],
+    IJDB.Q["dark_reaver_summoning"],
     IJDB.Q["kazzak_summoning"],
-    IJDB.Q["clackora_summoning"]
+    IJDB.Q["nerubian_overseer_summoning"],
+    IJDB.Q["ostarius_summoning"],
+    IJDB.Q["emeriss_summoning"],
+    IJDB.Q["lethon_summoning"],
+    IJDB.Q["taerar_summoning"],
+    IJDB.Q["ysondre_summoning"],
+    IJDB.Q["abyssal_council_summoning"]
+}
+
+WORLD.BossMapGroups = {
+    {
+        Name = IJDB.Q["abyssal_council_summoning"].Name,
+        Texture = IMP .. IMPR .. instanceMediaAcronym .. "abyssal-council-map",
+        Locations = IJDB.Q["abyssal_council_summoning"].EndingPoints,
+        BossIds = {"15205", "15204", "15203", "15305"}
+    }
 }
 
 IJDB.R.WORLD = WORLD
