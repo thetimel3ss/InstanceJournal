@@ -4,6 +4,8 @@ All changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [1.4.13] - 2026-12-24
+
 ### Added
 
 - Added the four `Abyssal High Council` encounters and a shared summoning guide with the medallion and ring quests
