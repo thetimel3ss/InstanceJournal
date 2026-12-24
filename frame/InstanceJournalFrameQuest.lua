@@ -1005,7 +1005,7 @@ function IJ_PopulateQuestList(instance)
 
         if status == "AVAILABLE" and quest.RequiredQuests then
             for _, reqQuest in ipairs(quest.RequiredQuests) do
-                if reqQuest.Id and (not IJ_CompletedQuestIds or not IJ_CompletedQuestIds[reqQuest.Id]) then
+                if reqQuest.Id and IJ_IsQuestEligible(reqQuest) and not (IJ_CompletedQuestIds and IJ_CompletedQuestIds[reqQuest.Id]) then
                     isLocked = true
 
                     break

@@ -56,6 +56,7 @@ function SetItemRef(link, text, button)
                 PanelTemplates_SetTab(IJ_InstanceJournalFrame, isRaid and 2 or 1)
 
                 IJ_ShowEncounter(foundInstance)
+                IJ_ActiveInfoTab = 1
                 IJ_ShowBoss(foundBoss)
 
                 local function ExpandPath(abilities, targetId)

@@ -11,6 +11,11 @@ All changes to this project will be documented in this file.
 - Added an `Other Drops` entry for dungeon and raid loot, with drop chances by creature or object
 - Added loot from creatures and objects outside boss encounters across the dungeon roster
 
+### Fixed
+
+- Fixed ability links to open the Overview tab and added link support for three ability groups in `Dire Maul East`
+- Fixed the `Ostarius` guide to check quest prerequisites for the player's faction
+
 ## [1.4.12] - 2026-12-10
 
 ### Added

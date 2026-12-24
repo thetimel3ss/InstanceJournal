@@ -70,6 +70,7 @@ DME.Bosses = {
                 Effect = IJ_DB_DUNGEON_DME_BOSS_14354_ABILITY_EFFECT_22735
             },
             [5] = {
+                Id = "wildspawnimps",
                 Icon = "Spell_Shadow_SummonImp",
                 Name = IJ_DB_DUNGEON_DME_BOSS_14354_ABILITY_NAME_IMPS,
                 Effect = IJ_DB_DUNGEON_DME_BOSS_14354_ABILITY_EFFECT_IMPS,
@@ -265,6 +266,7 @@ DME.Bosses = {
                 Effect = IJ_DB_DUNGEON_DME_BOSS_14327_ABILITY_EFFECT_22709
             },
             [6] = {
+                Id = "pimgib",
                 Icon = "Spell_Shadow_SummonImp",
                 Name = IJ_DB_DUNGEON_DME_BOSS_14327_ABILITY_NAME_PIMGIB,
                 Effect = IJ_DB_DUNGEON_DME_BOSS_14327_ABILITY_EFFECT_PIMGIB,
@@ -377,6 +379,7 @@ DME.Bosses = {
                 Effect = IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_22691
             },
             [10] = {
+                Id = "alzzinsminions",
                 Icon = "Spell_Shadow_SummonFelGuard",
                 Name = IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_NAME_MINIONS,
                 Effect = IJ_DB_DUNGEON_DME_BOSS_11492_ABILITY_EFFECT_MINIONS,
