@@ -236,4 +236,43 @@ ES.Bosses = {
 }
 ES.Quests = {IJDB.Q[40905], IJDB.Q[40963], IJDB.Q[41038]}
 
+ES.LootSources = {
+    [60742] = IJ_LOOT_CREATURE_60742,
+    [60743] = IJ_LOOT_CREATURE_60743,
+    [60744] = IJ_LOOT_CREATURE_60744,
+    [60745] = IJ_LOOT_CREATURE_60745,
+    [60746] = IJ_LOOT_CREATURE_60746,
+    [61212] = IJ_LOOT_CREATURE_61212,
+}
+
+local epicLootSources = {
+    {60742, 0.125},
+    {Chance = 0.5, Mobs = {60743, 60745, 60746}},
+    {60744, 1.25},
+}
+
+ES.Loot = {
+    {IJDB.I[84502], Source = IJ_GUI_TRASH_MOBS, Sources = epicLootSources},
+    {IJDB.I[84505], Source = IJ_GUI_TRASH_MOBS, Sources = epicLootSources},
+    {IJDB.I[84506], Source = IJ_GUI_TRASH_MOBS, Sources = epicLootSources},
+    {IJDB.I[84504], Source = IJ_GUI_TRASH_MOBS, Sources = epicLootSources},
+    {IJDB.I[84501], Source = IJ_GUI_TRASH_MOBS, Sources = epicLootSources},
+    {IJDB.I[84500], Source = IJ_GUI_TRASH_MOBS, Sources = epicLootSources},
+    {IJDB.I[84509], Source = IJ_GUI_TRASH_MOBS, Sources = epicLootSources},
+    {IJDB.I[84503], Source = IJ_GUI_TRASH_MOBS, Sources = epicLootSources},
+    {IJDB.I[61198], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 20, Mobs = {60742, 60743, 60744, 60745, 60746, 61212}},
+    }},
+    {IJDB.I[20381], Source = IJ_GUI_TRASH_MOBS .. ", " .. string.format(IJ_GUI_LOOT_SKINNING, IJ_GUI_TRASH_MOBS), Sources = {
+        {Chance = 4.5, Mobs = {60742, 60743, 60744, 60745, 60746, 61212}},
+        {Chance = 9.6, Mobs = {60742, 60743, 60744, 60745, 60746, 61212}, Skinning = true},
+    }},
+    {IJDB.I[61197], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.35, Mobs = {60742, 60743, 60744, 60745, 60746, 61212}},
+    }},
+    {IJDB.I[54001], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.08, Mobs = {60742, 60743, 60744, 60745, 60746, 61212}},
+    }},
+}
+
 IJDB.R.ES = ES

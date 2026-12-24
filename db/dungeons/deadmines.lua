@@ -371,4 +371,30 @@ DEADMINES.Bosses = {
 }
 DEADMINES.Quests = {IJDB.Q[214], IJDB.Q[55005], IJDB.Q[168], IJDB.Q[167], IJDB.Q[2040], IJDB.Q[166], IJDB.Q[1654], IJDB.Q[373], IJDB.Q[40396], IJDB.Q[40478], IJDB.Q[41392], IJDB.Q[39998]}
 
+DEADMINES.LootSources = {
+    [622] = IJ_LOOT_CREATURE_622,
+    [634] = IJ_LOOT_CREATURE_634,
+    [641] = IJ_LOOT_CREATURE_641,
+    [657] = IJ_LOOT_CREATURE_657,
+    [1731] = IJ_LOOT_CREATURE_1731,
+    [3947] = IJ_LOOT_CREATURE_3947,
+    [4416] = IJ_LOOT_CREATURE_4416,
+    [4417] = IJ_LOOT_CREATURE_4417,
+}
+
+local sharedLootSources = {
+    [80802] = {{622, 0.8}, {641, 0.5}, {1731, 1}, {3947, 2.5}},
+    [10401] = {{Chance = 1.75, Mobs = {634, 4417}}},
+}
+
+DEADMINES.Loot = {
+    {IJDB.I[8492], Sources = {{657, 3.52}}},
+    {IJDB.I[80802], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[80802]},
+    {IJDB.I[80803], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[80802]},
+    {IJDB.I[1943], Sources = {{3947, 4}}},
+    {IJDB.I[10401], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[10401]},
+    {IJDB.I[10400], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[10401]},
+    {IJDB.I[10402], Sources = {{4416, 1.2}}},
+}
+
 IJDB.DG.DEADMINES = DEADMINES

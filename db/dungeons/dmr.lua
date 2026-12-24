@@ -411,4 +411,56 @@ DMR.Bosses = {
 }
 DMR.Quests = {IJDB.Q[41774], IJDB.Q[41750], IJDB.Q[41749], IJDB.Q[41751], IJDB.Q[41785], IJDB.Q[41883], IJDB.Q[41657], IJDB.Q[41756], IJDB.Q[41757], IJDB.Q[41752], IJDB.Q[41753]}
 
+DMR.LootSources = {
+    [62035] = IJ_LOOT_CREATURE_62035,
+    [62036] = IJ_LOOT_CREATURE_62036,
+    [62039] = IJ_LOOT_CREATURE_62039,
+    [62040] = IJ_LOOT_CREATURE_62040,
+    [62045] = IJ_LOOT_CREATURE_62045,
+    [62046] = IJ_LOOT_CREATURE_62046,
+    [62047] = IJ_LOOT_CREATURE_62047,
+    [62048] = IJ_LOOT_CREATURE_62048,
+    [62051] = IJ_LOOT_CREATURE_62051,
+    [62052] = IJ_LOOT_CREATURE_62052,
+    [62053] = IJ_LOOT_CREATURE_62053,
+    [62054] = IJ_LOOT_CREATURE_62054,
+    [62073] = IJ_LOOT_CREATURE_62073,
+    [62074] = IJ_LOOT_CREATURE_62074,
+    [62075] = IJ_LOOT_CREATURE_62075,
+    [62076] = IJ_LOOT_CREATURE_62076,
+    [62077] = IJ_LOOT_CREATURE_62077,
+    [62078] = IJ_LOOT_CREATURE_62078,
+    [62263] = IJ_LOOT_CREATURE_62263,
+    [62264] = IJ_LOOT_CREATURE_62264,
+    [62453] = IJ_LOOT_CREATURE_62453,
+}
+
+local sharedLootSources = {
+    [58103] = {
+        {Chance = 0.0125, Mobs = {
+            62035, 62036, 62039, 62040, 62045, 62046, 62047, 62048, 62051, 62052, 62053, 62054,
+            62073, 62074, 62075, 62076, 62077, 62078, 62263, 62264, 62453,
+        }},
+    },
+    [58111] = {
+        {Chance = 1.35, Mobs = {62036, 62039, 62040, 62045, 62046, 62047, 62048, 62051, 62263, 62264}},
+    },
+}
+
+DMR.Loot = {
+    {IJDB.I[58103], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58103]},
+    {IJDB.I[58106], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58103]},
+    {IJDB.I[58107], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58103]},
+    {IJDB.I[58102], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58103]},
+    {IJDB.I[58104], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58103]},
+    {IJDB.I[58108], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58103]},
+    {IJDB.I[58109], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58103]},
+    {IJDB.I[58110], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58103]},
+    {IJDB.I[58105], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58103]},
+    {IJDB.I[58111], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58111]},
+    {IJDB.I[58115], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58111]},
+    {IJDB.I[58114], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58111]},
+    {IJDB.I[58113], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58111]},
+}
+
 IJDB.DG.DMR = DMR

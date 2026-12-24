@@ -735,6 +735,16 @@ function IJLib:Search(query)
         return text and string.find(string.lower(text), query, 1, true)
     end
 
+    local function searchLoot(loot, instance, boss)
+        for _, lootEntry in ipairs(loot or {}) do
+            local item = lootEntry[1]
+
+            if item and checkMatch(item.Name) then
+                table.insert(results, {type = "Item", name = item.Name, item = item, instance = instance, boss = boss})
+            end
+        end
+    end
+
     local function searchDB(dbType)
         if not dbType then
             return
@@ -745,21 +755,15 @@ function IJLib:Search(query)
                 table.insert(results, {type = "Instance", name = inst.Name, instance = inst})
             end
 
+            searchLoot(inst.Loot, inst)
+
             if inst.Bosses then
                 for _, boss in ipairs(inst.Bosses) do
                     if checkMatch(boss.Name) then
                         table.insert(results, {type = "Boss", name = boss.Name, instance = inst, boss = boss})
                     end
 
-                    if boss.Loot then
-                        for _, lootEntry in ipairs(boss.Loot) do
-                            local item = lootEntry[1]
-
-                            if item and checkMatch(item.Name) then
-                                table.insert(results, {type = "Item", name = item.Name, item = item, instance = inst, boss = boss})
-                            end
-                        end
-                    end
+                    searchLoot(boss.Loot, inst, boss)
 
                     if boss.Abilities then
                         local function searchAbilities(abs)

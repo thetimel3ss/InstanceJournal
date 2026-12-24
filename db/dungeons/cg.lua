@@ -260,4 +260,55 @@ CG.Bosses = {
 }
 CG.Quests = {IJDB.Q[40089], IJDB.Q[40090], IJDB.Q[40091], IJDB.Q[40147], IJDB.Q[40326]}
 
+CG.LootSources = {
+    [92100] = IJ_LOOT_CREATURE_92100,
+    [92101] = IJ_LOOT_CREATURE_92101,
+    [92102] = IJ_LOOT_CREATURE_92102,
+    [92103] = IJ_LOOT_CREATURE_92103,
+    [92104] = IJ_LOOT_CREATURE_92104,
+    [92105] = IJ_LOOT_CREATURE_92105,
+    [92106] = IJ_LOOT_CREATURE_92106,
+    [92112] = IJ_LOOT_CREATURE_92112,
+    [92114] = IJ_LOOT_CREATURE_92114,
+    [92115] = IJ_LOOT_CREATURE_92115,
+    [92116] = IJ_LOOT_CREATURE_92116,
+    [92117] = IJ_LOOT_CREATURE_92117,
+    [92118] = IJ_LOOT_CREATURE_92118,
+    [92119] = IJ_LOOT_CREATURE_92119,
+    [92120] = IJ_LOOT_CREATURE_92120,
+    [92121] = IJ_LOOT_CREATURE_92121,
+    [92122] = IJ_LOOT_CREATURE_92122,
+    [92123] = IJ_LOOT_CREATURE_92123,
+    [92124] = IJ_LOOT_CREATURE_92124,
+    [92125] = IJ_LOOT_CREATURE_92125,
+    [92126] = IJ_LOOT_CREATURE_92126,
+    [92127] = IJ_LOOT_CREATURE_92127,
+}
+
+local sharedLootSources = {
+    [83203] = {
+        {Chance = 0.01, Mobs = {
+            92100, 92101, 92102, 92103, 92104, 92105, 92106, 92112, 92114, 92115, 92116, 92117,
+            92118, 92119, 92120, 92121, 92122, 92123, 92124, 92125, 92126, 92127,
+        }},
+    },
+    [83204] = {
+        {Chance = 0.2, Mobs = {
+            92100, 92101, 92102, 92103, 92104, 92105, 92106, 92112, 92114, 92115, 92116, 92117,
+            92118, 92119, 92120, 92121, 92122, 92123, 92124, 92125, 92126, 92127,
+        }},
+    },
+}
+
+CG.Loot = {
+    {IJDB.I[83203], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[83203]},
+    {IJDB.I[83204], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[83204]},
+    {IJDB.I[83207], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[83203]},
+    {IJDB.I[83201], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[83204]},
+    {IJDB.I[83206], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[83203]},
+    {IJDB.I[83202], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[83204]},
+    {IJDB.I[83200], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[83203]},
+    {IJDB.I[83205], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[83204]},
+}
+
 IJDB.DG.CG = CG

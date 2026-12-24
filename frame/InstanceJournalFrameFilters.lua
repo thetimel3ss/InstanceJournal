@@ -43,7 +43,7 @@ function IJ_ClassFilter_OnClick()
 
     if IJ_ActiveInfoTab == 2 then
         if IJ_IsInstanceTabActive and IJ_SelectedInstance then
-            IJ_PopulateLoot(IJ_SelectedInstance, true)
+            IJ_PopulateLoot(IJ_SelectedInstance, true, IJ_DungeonLootOnly)
         elseif IJ_CurrentBoss then
             IJ_PopulateLoot(IJ_CurrentBoss, false)
         end
@@ -89,7 +89,7 @@ function IJ_SlotFilter_OnClick()
 
     if IJ_ActiveInfoTab == 2 then
         if IJ_IsInstanceTabActive and IJ_SelectedInstance then
-            IJ_PopulateLoot(IJ_SelectedInstance, true)
+            IJ_PopulateLoot(IJ_SelectedInstance, true, IJ_DungeonLootOnly)
         elseif IJ_CurrentBoss then
             IJ_PopulateLoot(IJ_CurrentBoss, false)
         end
@@ -225,7 +225,7 @@ function IJ_UpdateNavBars()
         IJ_InstanceNavBar.body:SetWidth(bodyWidth)
         IJ_InstanceNavBar:SetWidth(bodyWidth + 26)
 
-        if IJ_IsInstanceTabActive then
+        if IJ_IsInstanceTabActive and not IJ_DungeonLootOnly then
             IJ_InstanceNavBar.sel:Show()
             IJ_InstanceNavBar:Disable()
             IJ_InstanceNavBar.hl:Hide()

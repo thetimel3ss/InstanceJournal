@@ -968,4 +968,53 @@ KARA40.Bosses = {
 }
 KARA40.Quests = {IJDB.Q[41369], IJDB.Q[41370], IJDB.Q[41343], IJDB.Q[41373], IJDB.Q[41353], IJDB.Q[41375], IJDB.Q[41087], IJDB.Q[41384], IJDB.Q[41394]}
 
+KARA40.LootSources = {
+    [59988] = IJ_LOOT_CREATURE_59988,
+    [61940] = IJ_LOOT_CREATURE_61940,
+    [61942] = IJ_LOOT_CREATURE_61942,
+    [61943] = IJ_LOOT_CREATURE_61943,
+    [61944] = IJ_LOOT_CREATURE_61944,
+    [61945] = IJ_LOOT_CREATURE_61945,
+    [61947] = IJ_LOOT_CREATURE_61947,
+    [61948] = IJ_LOOT_CREATURE_61948,
+    [61949] = IJ_LOOT_CREATURE_61949,
+    [61950] = IJ_LOOT_CREATURE_61950,
+    [61952] = IJ_LOOT_CREATURE_61952,
+    [61953] = IJ_LOOT_CREATURE_61953,
+    [61954] = IJ_LOOT_CREATURE_61954,
+    [61955] = IJ_LOOT_CREATURE_61955,
+    [61956] = IJ_LOOT_CREATURE_61956,
+    [61957] = IJ_LOOT_CREATURE_61957,
+    [62015] = IJ_LOOT_CREATURE_62015,
+    [62016] = IJ_LOOT_CREATURE_62016,
+    [62017] = IJ_LOOT_CREATURE_62017,
+    [62019] = IJ_LOOT_CREATURE_62019,
+    [62020] = IJ_LOOT_CREATURE_62020,
+    [62021] = IJ_LOOT_CREATURE_62021,
+    [62022] = IJ_LOOT_CREATURE_62022,
+    [62025] = IJ_LOOT_CREATURE_62025,
+}
+
+local epicTrashLootSources = {
+    {Chance = 0.025, Mobs = {59988, 62022}},
+    {Chance = 0.25, Mobs = {61940, 61945, 61949, 62015, 62016, 62019}},
+    {Chance = 0.1, Mobs = {
+        61942, 61943, 61944, 61947, 61948, 61950, 61952, 61953, 61954, 61955, 61956, 61957,
+        62017, 62020, 62021, 62025,
+    }},
+}
+
+KARA40.Loot = {
+    {IJDB.I[55275], Source = IJ_GUI_TRASH_MOBS, Sources = epicTrashLootSources},
+    {IJDB.I[55277], Source = IJ_GUI_TRASH_MOBS, Sources = epicTrashLootSources},
+    {IJDB.I[55278], Source = IJ_GUI_TRASH_MOBS, Sources = epicTrashLootSources},
+    {IJDB.I[55280], Source = IJ_GUI_TRASH_MOBS, Sources = epicTrashLootSources},
+    {IJDB.I[55281], Source = IJ_GUI_TRASH_MOBS, Sources = epicTrashLootSources},
+    {IJDB.I[55282], Source = IJ_GUI_TRASH_MOBS, Sources = epicTrashLootSources},
+    {IJDB.I[55283], Source = IJ_GUI_TRASH_MOBS, Sources = epicTrashLootSources},
+    {IJDB.I[55284], Source = IJ_GUI_TRASH_MOBS, Sources = epicTrashLootSources},
+    {IJDB.I[55286], Source = IJ_GUI_TRASH_MOBS, Sources = epicTrashLootSources},
+    {IJDB.I[55508], Source = IJ_GUI_TRASH_MOBS, Sources = epicTrashLootSources},
+}
+
 IJDB.R.KARA40 = KARA40

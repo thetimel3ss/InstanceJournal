@@ -124,6 +124,9 @@ function IJ_HandleSearchResultClick(result)
 
         IJ_SelectedQuestId = result.quest.Id
         IJ_UpdateInfoTabs()
+    elseif result.type == "Item" and not result.boss then
+        IJ_ShowEncounter(result.instance)
+        IJ_ShowDungeonLoot()
     elseif result.type == "Boss" or result.type == "Ability" or result.type == "Item" then
         IJ_ShowEncounter(result.instance)
         IJ_ShowBoss(result.boss)
@@ -249,7 +252,8 @@ function IJ_ShowAllSearchResults(results, query)
         if res.type == "Item" then
             color = res.item.Quality and res.item.Quality.Hex or color
             iconPath = res.item.Icon and ("Interface\\Icons\\" .. res.item.Icon) or iconPath
-            descText = IJ_GUI_LOOTFROM .. res.boss.Name .. " (" .. res.instance.Name .. ")"
+            local sourceName = res.boss and (IJ_GUI_LOOTFROM .. res.boss.Name) or IJ_GUI_DUNGEON_LOOT
+            descText = sourceName .. " (" .. res.instance.Name .. ")"
         elseif res.type == "Boss" then
             color = IJLib.Colors.Orange.Hex
             iconPath = res.boss.Portrait or iconPath

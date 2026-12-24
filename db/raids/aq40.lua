@@ -874,4 +874,154 @@ AQ40.Bosses = {
 }
 AQ40.Quests = {IJDB.Q[8801], IJDB.Q[8784]}
 
+AQ40.LootSources = {
+    [15229] = IJ_LOOT_CREATURE_15229,
+    [15230] = IJ_LOOT_CREATURE_15230,
+    [15233] = IJ_LOOT_CREATURE_15233,
+    [15235] = IJ_LOOT_CREATURE_15235,
+    [15236] = IJ_LOOT_CREATURE_15236,
+    [15240] = IJ_LOOT_CREATURE_15240,
+    [15246] = IJ_LOOT_CREATURE_15246,
+    [15247] = IJ_LOOT_CREATURE_15247,
+    [15249] = IJ_LOOT_CREATURE_15249,
+    [15250] = IJ_LOOT_CREATURE_15250,
+    [15252] = IJ_LOOT_CREATURE_15252,
+    [15262] = IJ_LOOT_CREATURE_15262,
+    [15264] = IJ_LOOT_CREATURE_15264,
+    [15277] = IJ_LOOT_CREATURE_15277,
+    [15311] = IJ_LOOT_CREATURE_15311,
+    [15312] = IJ_LOOT_CREATURE_15312,
+    [180690] = IJ_LOOT_OBJECT_180690,
+}
+
+local idolLootSources = {
+    {Chance = 1, Mobs = {
+        15229, 15230, 15233, 15235, 15236, 15240, 15246, 15247, 15249, 15250, 15252, 15262,
+        15264, 15277, 15311, 15312,
+    }},
+    {180690, 25},
+}
+
+local scarabLootSources = {
+    {Chance = 2, Mobs = {
+        15229, 15230, 15233, 15235, 15236, 15240, 15246, 15247, 15249, 15250, 15252, 15262,
+        15264, 15277, 15311, 15312,
+    }},
+}
+
+AQ40.Loot = {
+    {IJDB.I[21838], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {15229, 0.23}, {15230, 0.13}, {15233, 0.2009}, {15235, 0.18}, {15236, 0.571}, {15247, 0.2299},
+        {15249, 0.24}, {15250, 0.0767}, {15262, 0.2183}, {15264, 0.1236},
+    }},
+    {IJDB.I[21888], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {15229, 0.1},
+        {15230, 0.19},
+        {15233, 0.2},
+        {15235, 0.31},
+        {Chance = 0.07, Mobs = {15236, 15249}},
+        {15247, 0.17},
+        {15250, 0.09},
+        {15262, 0.05},
+        {15264, 0.13},
+    }},
+    {IJDB.I[21890], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {15240, 0.7624}, {15246, 0.311}, {15252, 0.3632}, {15277, 0.1145}, {15311, 1.758},
+        {15312, 0.3279},
+    }},
+    {IJDB.I[21889], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {15240, 0.7624}, {15246, 0.311}, {15252, 0.3632}, {15277, 0.1145}, {15311, 1.7578},
+        {15312, 0.3279},
+    }},
+    {IJDB.I[21856], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {15229, 0.18},
+        {15230, 0.28},
+        {15233, 0.25},
+        {15235, 0.08},
+        {15236, 0.26},
+        {15247, 0.06},
+        {15249, 0.2},
+        {15250, 0.09},
+        {Chance = 0.1, Mobs = {15262, 15264}},
+    }},
+    {IJDB.I[21837], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {15229, 0.21},
+        {15230, 0.32},
+        {15233, 0.27},
+        {Chance = 0.2, Mobs = {15235, 15236, 15249, 15264}},
+        {15247, 0.15},
+        {15250, 0.19},
+        {15262, 0.12},
+    }},
+    {IJDB.I[21836], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {15229, 0.19}, {15230, 0.29}, {15233, 0.17}, {15235, 0.34}, {15236, 0.2}, {15247, 0.24},
+        {15249, 0.31}, {15250, 0.09}, {15262, 0.08}, {15264, 0.16},
+    }},
+    {IJDB.I[21891], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {15240, 0.5083}, {15246, 0.6998}, {15252, 0.3632}, {15277, 0.1145}, {15311, 0.25},
+        {15312, 0.8197},
+    }},
+    {IJDB.I[21218], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {15246, 13.9},
+        {Chance = 11.3, Mobs = {15247, 15252}},
+        {Chance = 11.2, Mobs = {15249, 15277}},
+        {15250, 13},
+        {15262, 8.65},
+        {15264, 9.89},
+        {15311, 10},
+        {15312, 10.7},
+    }},
+    {IJDB.I[21324], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 17.5, Mobs = {15246, 15250}},
+        {15247, 12.8},
+        {Chance = 12.7, Mobs = {15249, 15252}},
+        {15262, 10.6},
+        {15264, 10.9},
+        {15277, 12.55},
+        {15311, 11.3},
+        {15312, 14.7},
+    }},
+    {IJDB.I[21323], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {15246, 16.5}, {15247, 12.3}, {15249, 14.3}, {15250, 14.5}, {15252, 12.7}, {15262, 9.52},
+        {15264, 10.7}, {15277, 11.8}, {15311, 9.15}, {15312, 11.3},
+    }},
+    {IJDB.I[21321], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {15246, 1.89},
+        {15247, 1.59},
+        {15249, 1.68},
+        {15250, 1.26},
+        {15252, 1.13},
+        {Chance = 1.22, Mobs = {15262, 15312}},
+        {15264, 1.31},
+        {15277, 1.43},
+        {15311, 1.38},
+    }},
+    {IJDB.I[20876], Source = IJ_GUI_TRASH_MOBS .. ", " .. IJ_LOOT_OBJECT_180690, Sources = idolLootSources},
+    {IJDB.I[20879], Source = IJ_GUI_TRASH_MOBS .. ", " .. IJ_LOOT_OBJECT_180690, Sources = idolLootSources},
+    {IJDB.I[20875], Source = IJ_GUI_TRASH_MOBS .. ", " .. IJ_LOOT_OBJECT_180690, Sources = idolLootSources},
+    {IJDB.I[20878], Source = IJ_GUI_TRASH_MOBS .. ", " .. IJ_LOOT_OBJECT_180690, Sources = idolLootSources},
+    {IJDB.I[20881], Source = IJ_GUI_TRASH_MOBS .. ", " .. IJ_LOOT_OBJECT_180690, Sources = idolLootSources},
+    {IJDB.I[20877], Source = IJ_GUI_TRASH_MOBS .. ", " .. IJ_LOOT_OBJECT_180690, Sources = idolLootSources},
+    {IJDB.I[20874], Source = IJ_GUI_TRASH_MOBS .. ", " .. IJ_LOOT_OBJECT_180690, Sources = idolLootSources},
+    {IJDB.I[20882], Source = IJ_GUI_TRASH_MOBS .. ", " .. IJ_LOOT_OBJECT_180690, Sources = idolLootSources},
+    {IJDB.I[21762], Note = IJ_NOTES_LARGE_SCARAB_COFFER_SOURCE, Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {15246, 5.9876}, {15247, 6.2069}, {15249, 6.506}, {15250, 7.8281}, {15252, 11.0169},
+        {15262, 6.9869}, {15264, 6.8809}, {15277, 8.362}, {15311, 10.5469}, {15312, 5.9016},
+    }},
+    {IJDB.I[21156], Source = IJ_GUI_TRASH_MOBS .. ", " .. IJ_LOOT_OBJECT_180690, Sources = {
+        {15233, 0.11}, {15235, 0.12}, {15236, 0.16}, {15240, 0.02}, {15246, 0.1}, {15247, 0.2},
+        {15249, 0.07}, {15252, 0.03}, {15311, 0.17}, {15312, 0.15}, {180690, 100},
+    }},
+    {IJDB.I[20864], Source = IJ_GUI_TRASH_MOBS, Sources = scarabLootSources},
+    {IJDB.I[20861], Source = IJ_GUI_TRASH_MOBS, Sources = scarabLootSources},
+    {IJDB.I[20863], Source = IJ_GUI_TRASH_MOBS, Sources = scarabLootSources},
+    {IJDB.I[20862], Source = IJ_GUI_TRASH_MOBS, Sources = scarabLootSources},
+    {IJDB.I[20859], Source = IJ_GUI_TRASH_MOBS, Sources = scarabLootSources},
+    {IJDB.I[20865], Source = IJ_GUI_TRASH_MOBS, Sources = scarabLootSources},
+    {IJDB.I[20860], Source = IJ_GUI_TRASH_MOBS, Sources = scarabLootSources},
+    {IJDB.I[20858], Source = IJ_GUI_TRASH_MOBS, Sources = scarabLootSources},
+    {IJDB.I[22203], Source = IJ_GUI_TRASH_MOBS, Sources = {{15262, 0.05}, {15264, 0.11}, {15277, 0.2291}, {15311, 0.41}}},
+    {IJDB.I[22202], Source = IJ_GUI_TRASH_MOBS, Sources = {{15262, 0.81}, {15264, 2.2}, {15277, 0.51}, {15311, 0.41}}},
+}
+
 IJDB.R.AQ40 = AQ40

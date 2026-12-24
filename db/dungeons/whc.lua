@@ -288,4 +288,64 @@ WHC.Bosses = {
 }
 WHC.Quests = {IJDB.Q[41982], IJDB.Q[41977], IJDB.Q[41976], IJDB.Q[41939], IJDB.Q[41978]}
 
+WHC.LootSources = {
+    [62757] = IJ_LOOT_CREATURE_62757,
+    [62759] = IJ_LOOT_CREATURE_62759,
+    [62760] = IJ_LOOT_CREATURE_62760,
+    [62761] = IJ_LOOT_CREATURE_62761,
+    [62762] = IJ_LOOT_CREATURE_62762,
+    [62763] = IJ_LOOT_CREATURE_62763,
+    [62764] = IJ_LOOT_CREATURE_62764,
+    [62765] = IJ_LOOT_CREATURE_62765,
+    [62766] = IJ_LOOT_CREATURE_62766,
+    [62767] = IJ_LOOT_CREATURE_62767,
+    [62768] = IJ_LOOT_CREATURE_62768,
+    [62769] = IJ_LOOT_CREATURE_62769,
+    [62770] = IJ_LOOT_CREATURE_62770,
+    [62772] = IJ_LOOT_CREATURE_62772,
+    [62773] = IJ_LOOT_CREATURE_62773,
+    [62774] = IJ_LOOT_CREATURE_62774,
+    [62777] = IJ_LOOT_CREATURE_62777,
+    [62865] = IJ_LOOT_CREATURE_62865,
+    [62985] = IJ_LOOT_CREATURE_62985,
+}
+
+local sharedLootSources = {
+    [33034] = {
+        {Chance = 0.0125, Mobs = {
+            62757, 62759, 62761, 62762, 62763, 62764, 62765, 62766, 62767, 62768, 62769, 62770,
+            62772, 62773, 62774, 62777,
+        }},
+    },
+    [33092] = {
+        {Chance = 0.0125, Mobs = {
+            62757, 62759, 62761, 62762, 62763, 62764, 62765, 62766, 62767, 62768, 62769, 62770,
+            62772, 62773, 62774, 62777,
+        }},
+        {62760, 0.01},
+        {Chance = 0.0625, Mobs = {62865, 62985}},
+    },
+    [33179] = {
+        {Chance = 0.0125, Mobs = {
+            62757, 62759, 62761, 62762, 62763, 62764, 62765, 62766, 62767, 62768, 62769, 62770,
+            62772, 62773, 62774, 62777,
+        }},
+        {62760, 0.005},
+        {Chance = 0.0625, Mobs = {62865, 62985}},
+    },
+}
+
+WHC.Loot = {
+    {IJDB.I[33034], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[33034]},
+    {IJDB.I[33039], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[33034]},
+    {IJDB.I[33092], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[33092]},
+    {IJDB.I[33179], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[33179]},
+    {IJDB.I[33180], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[33179]},
+    {IJDB.I[33181], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[33179]},
+    {IJDB.I[33182], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[33179]},
+    {IJDB.I[33183], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[33179]},
+    {IJDB.I[33184], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[33092]},
+    {IJDB.I[33185], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[33179]},
+}
+
 IJDB.DG.WHC = WHC

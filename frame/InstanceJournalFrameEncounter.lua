@@ -215,6 +215,81 @@ function IJ_PopulateInstanceInfo(instance)
     end
 end
 
+local function IJ_CreateEncounterRow(name, parent)
+    local button = CreateFrame("Button", name, parent)
+    button:SetWidth(IJ_BOSS_LIST_W - 40)
+    button:SetHeight(IJ_BOSS_BTN_H)
+
+    button:SetNormalTexture(IJLib.MediaPath .. "ui\\boss-bar")
+    if button:GetNormalTexture() then
+        button:GetNormalTexture():SetDrawLayer("BACKGROUND")
+        button:GetNormalTexture():SetTexCoord(0, 0.6484, 0, 1)
+    end
+
+    button:SetPushedTexture(IJLib.MediaPath .. "ui\\boss-bar-dw")
+    if button:GetPushedTexture() then
+        button:GetPushedTexture():SetDrawLayer("BORDER")
+        button:GetPushedTexture():SetTexCoord(0, 0.6484, 0, 1)
+    end
+
+    local highlight = button:CreateTexture(nil, "BORDER")
+    highlight:SetTexture(IJLib.MediaPath .. "ui\\boss-bar-hl")
+    highlight:SetTexCoord(0, 0.6484, 0, 1)
+    highlight:SetBlendMode("ADD")
+    highlight:SetAllPoints(button)
+    highlight:Hide()
+    button.customHighlight = highlight
+
+    button:SetScript("OnEnter", function()
+        this.customHighlight:Show()
+    end)
+
+    button:SetScript("OnLeave", function()
+        if not this.isSelected then
+            this.customHighlight:Hide()
+        end
+    end)
+
+    return button
+end
+
+function IJ_ShowDungeonLoot()
+    IJ_IsInstanceTabActive = true
+    IJ_ActiveInfoTab = 2
+    IJ_DungeonLootOnly = true
+    IJ_UpdateInfoTabs()
+end
+
+local function IJ_AddDungeonLootButton(child, yOffset)
+    if not IJ_DungeonLootButton then
+        local button = IJ_CreateEncounterRow("IJ_DungeonLootButton", child)
+
+        local chest = button:CreateTexture(nil, "OVERLAY")
+        chest:SetTexture(IJLib.MediaPath .. "ui\\dungeon-loot-frame")
+        chest:SetWidth(64)
+        chest:SetHeight(64)
+        chest:SetPoint("LEFT", 8, 0)
+
+        local label = button:CreateFontString(nil, "OVERLAY", "IJ_GameFontNormalSemiLarge")
+        label:SetPoint("LEFT", chest, "RIGHT", 10, 0)
+        label:SetText(IJ_GUI_DUNGEON_LOOT)
+        label:SetTextColor(0.9, 0.78, 0.67)
+
+        button:SetScript("OnClick", function()
+            PlaySound("igAbiliityPageTurn")
+            IJ_ShowDungeonLoot()
+        end)
+
+        IJ_DungeonLootButton = button
+    end
+
+    IJ_DungeonLootButton:ClearAllPoints()
+    IJ_DungeonLootButton:SetPoint("TOPLEFT", 8, -yOffset)
+    IJ_DungeonLootButton:Show()
+
+    return yOffset + IJ_DungeonLootButton:GetHeight() + 10
+end
+
 function IJ_PopulateBossList(instance)
     local child = IJ_BossListChild
 
@@ -233,31 +308,7 @@ function IJ_PopulateBossList(instance)
         local btn = IJ_BossButtons[i]
 
         if not btn then
-            btn = CreateFrame("Button", "IJ_BossBtn" .. i, child)
-            btn:SetWidth(IJ_BOSS_LIST_W - 40)
-            btn:SetHeight(IJ_BOSS_BTN_H)
-
-            btn:SetNormalTexture(IJLib.MediaPath .. "ui\\boss-bar")
-
-            if btn:GetNormalTexture() then
-                btn:GetNormalTexture():SetDrawLayer("BACKGROUND")
-                btn:GetNormalTexture():SetTexCoord(0, 0.6484, 0, 1)
-            end
-
-            btn:SetPushedTexture(IJLib.MediaPath .. "ui\\boss-bar-dw")
-
-            if btn:GetPushedTexture() then
-                btn:GetPushedTexture():SetDrawLayer("BORDER")
-                btn:GetPushedTexture():SetTexCoord(0, 0.6484, 0, 1)
-            end
-
-            local hl = btn:CreateTexture(nil, "BORDER")
-            hl:SetTexture(IJLib.MediaPath .. "ui\\boss-bar-hl")
-            hl:SetTexCoord(0, 0.6484, 0, 1)
-            hl:SetBlendMode("ADD")
-            hl:SetAllPoints(btn)
-            hl:Hide()
-            btn.customHighlight = hl
+            btn = IJ_CreateEncounterRow("IJ_BossBtn" .. i, child)
 
             local bossFrame = btn:CreateTexture(nil, "OVERLAY")
             bossFrame:SetWidth(64)
@@ -271,16 +322,6 @@ function IJ_PopulateBossList(instance)
             nameT:SetJustifyH("LEFT")
             nameT:SetTextColor(0.9, 0.78, 0.67)
             btn.nameText = nameT
-
-            btn:SetScript("OnEnter", function()
-                this.customHighlight:Show()
-            end)
-
-            btn:SetScript("OnLeave", function()
-                if not this.isBossSelected then
-                    this.customHighlight:Hide()
-                end
-            end)
 
             btn:SetScript("OnClick", function()
                 PlaySound("igAbiliityPageTurn")
@@ -310,6 +351,12 @@ function IJ_PopulateBossList(instance)
         btn:Show()
 
         yOffset = yOffset + IJ_BOSS_BTN_H + 10
+    end
+
+    if instance.Loot and instance.Loot[1] then
+        yOffset = IJ_AddDungeonLootButton(child, yOffset)
+    elseif IJ_DungeonLootButton then
+        IJ_DungeonLootButton:Hide()
     end
 
     child:SetHeight(math.max(IJ_CONTENT_H, yOffset))
@@ -361,12 +408,12 @@ function IJ_ShowBoss(boss)
         end
 
         if btn.boss == boss then
-            btn.isBossSelected = true
+            btn.isSelected = true
             btn.customHighlight:Show()
 
             selectedIndex = i
         else
-            btn.isBossSelected = false
+            btn.isSelected = false
             btn.customHighlight:Hide()
         end
     end
@@ -403,6 +450,7 @@ function IJ_ShowEncounter(instance)
         IJ_ActiveInfoTab = 1
     end
 
+    IJ_DungeonLootOnly = false
     IJ_SelectedInstance = instance
 
     if IJ_SearchResultsPanel then

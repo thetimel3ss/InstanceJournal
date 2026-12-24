@@ -146,4 +146,43 @@ HQ.Bosses = {
 }
 HQ.Quests = {IJDB.Q[40458], IJDB.Q[40468], IJDB.Q[40463], IJDB.Q[41361], IJDB.Q[40490], IJDB.Q[40489], IJDB.Q[41142], IJDB.Q[40539], IJDB.Q[40504]}
 
+HQ.LootSources = {
+    [60717] = IJ_LOOT_CREATURE_60717,
+    [60718] = IJ_LOOT_CREATURE_60718,
+    [60719] = IJ_LOOT_CREATURE_60719,
+    [60720] = IJ_LOOT_CREATURE_60720,
+    [60721] = IJ_LOOT_CREATURE_60721,
+    [60722] = IJ_LOOT_CREATURE_60722,
+    [60723] = IJ_LOOT_CREATURE_60723,
+    [60724] = IJ_LOOT_CREATURE_60724,
+    [60725] = IJ_LOOT_CREATURE_60725,
+    [60726] = IJ_LOOT_CREATURE_60726,
+}
+
+local sharedLootSources = {
+    [84010] = {
+        {Chance = 0.085, Mobs = {60717, 60718, 60719, 60720, 60721, 60722, 60723, 60724, 60725}},
+    },
+}
+
+HQ.Loot = {
+    {IJDB.I[84010], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[84010]},
+    {IJDB.I[84011], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[84010]},
+    {IJDB.I[84012], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {60717, 60718, 60719, 60720, 60721, 60722, 60723, 60724, 60725}},
+    }},
+    {IJDB.I[84013], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[84010]},
+    {IJDB.I[84014], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[84010]},
+    {IJDB.I[84015], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[84010]},
+    {IJDB.I[60616], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.005, Mobs = {60717, 60718, 60719, 60720, 60721, 60722, 60723, 60724, 60725}},
+    }},
+    {IJDB.I[60582], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.005, Mobs = {60717, 60718, 60719, 60720, 60721, 60722, 60723, 60724, 60725, 60726}},
+    }},
+    {IJDB.I[60612], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.0025, Mobs = {60717, 60718, 60719, 60720, 60721, 60722, 60723, 60724, 60725}},
+    }},
+}
+
 IJDB.DG.HQ = HQ

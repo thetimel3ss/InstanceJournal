@@ -155,4 +155,109 @@ SMLIB.Bosses = {
 }
 SMLIB.Quests = {IJDB.Q[1113], IJDB.Q[1048], IJDB.Q[1053], IJDB.Q[1050], IJDB.Q[1049], IJDB.Q[1160], IJDB.Q[1951]}
 
+SMLIB.LootSources = {
+    [4287] = IJ_LOOT_CREATURE_4287,
+    [4288] = IJ_LOOT_CREATURE_4288,
+    [4291] = IJ_LOOT_CREATURE_4291,
+    [4296] = IJ_LOOT_CREATURE_4296,
+    [4299] = IJ_LOOT_CREATURE_4299,
+    [4304] = IJ_LOOT_CREATURE_4304,
+    [4540] = IJ_LOOT_CREATURE_4540,
+}
+
+local sharedLootSources = {
+    [7755] = {{Chance = 0.02, Mobs = {4288, 4291, 4299, 4540}}},
+    [7760] = {{Chance = 0.02, Mobs = {4299, 4540}}},
+    [10332] = {{Chance = 0.02, Mobs = {4287, 4288, 4291, 4296, 4299, 4304, 4540}}},
+}
+
+SMLIB.Loot = {
+    {IJDB.I[5819], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4287, 4291, 4296, 4299}},
+        {4288, 0.0237},
+        {4304, 0.008},
+        {4540, 0.0131},
+    }},
+    {IJDB.I[80790], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.01, Mobs = {4287, 4288, 4540}},
+        {Chance = 0.02, Mobs = {4291, 4299}},
+        {4296, 0.025},
+        {4304, 0.005},
+    }},
+    {IJDB.I[7755], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[7755]},
+    {IJDB.I[7727], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {4287, 0.0134},
+        {4288, 0.0158},
+        {4291, 0.0276},
+        {4296, 0.0271},
+        {4299, 0.014},
+        {4304, 0.12},
+        {4540, 0.02},
+    }},
+    {IJDB.I[7728], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {4287, 0.0175},
+        {4288, 0.0079},
+        {4291, 0.02},
+        {4296, 0.0135},
+        {4299, 0.018},
+        {4304, 0.008},
+        {4540, 0.0107},
+    }},
+    {IJDB.I[80791], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.005, Mobs = {4287, 4288, 4304}},
+        {Chance = 0.01, Mobs = {4291, 4540}},
+        {4299, 0.03},
+    }},
+    {IJDB.I[7759], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[7755]},
+    {IJDB.I[7760], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[7760]},
+    {IJDB.I[7754], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4287, 4291, 4540}},
+        {4288, 0.0158},
+        {4296, 0.04},
+        {4299, 0.0144},
+        {4304, 0.016},
+    }},
+    {IJDB.I[10332], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[10332]},
+    {IJDB.I[1992], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[7755]},
+    {IJDB.I[2262], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {4287, 0.0255},
+        {4288, 0.0474},
+        {4291, 0.0414},
+        {4296, 0.0338},
+        {4299, 0.0216},
+        {4304, 0.04},
+        {4540, 0.02},
+    }},
+    {IJDB.I[7787], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {4287, 0.0148},
+        {Chance = 0.02, Mobs = {4288, 4291, 4299, 4540}},
+        {4296, 0.04},
+        {4304, 0.048},
+    }},
+    {IJDB.I[7729], Source = IJ_GUI_TRASH_MOBS, Sources = {{Chance = 0.02, Mobs = {4287, 4291, 4296, 4299, 4304, 4540}}, {4288, 0.04}}},
+    {IJDB.I[7761], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[10332]},
+    {IJDB.I[7752], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[10332]},
+    {IJDB.I[8226], Source = IJ_GUI_TRASH_MOBS, Sources = {{Chance = 0.02, Mobs = {4287, 4288, 4291, 4296, 4304, 4540}}, {4299, 0.012}}},
+    {IJDB.I[7786], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4287, 4288, 4296, 4299, 4540}},
+        {Chance = 0.04, Mobs = {4291, 4304}},
+    }},
+    {IJDB.I[5756], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[10332]},
+    {IJDB.I[7736], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[7760]},
+    {IJDB.I[8225], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[10332]},
+    {IJDB.I[7753], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4287, 4288, 4291, 4296, 4540}},
+        {4299, 0.011},
+        {4304, 0.04},
+    }},
+    {IJDB.I[7730], Source = IJ_GUI_TRASH_MOBS, Sources = {{Chance = 0.02, Mobs = {4287, 4288, 4291, 4296, 4299, 4540}}, {4304, 0.04}}},
+    {IJDB.I[7758], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[7760]},
+    {IJDB.I[7757], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[10332]},
+    {IJDB.I[80794], Sources = {{4540, 0.025}}},
+    {IJDB.I[80799], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.005, Mobs = {4287, 4288, 4291, 4304, 4540}},
+        {Chance = 0.02, Mobs = {4296, 4299}},
+    }},
+}
+
 IJDB.DG.SMLIB = SMLIB

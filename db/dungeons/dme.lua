@@ -499,4 +499,84 @@ DME.Bosses = {
 }
 DME.Quests = {IJDB.Q[7441], IJDB.Q[7488], IJDB.Q[7489], IJDB.Q[5526], IJDB.Q[8967], IJDB.Q[8990], IJDB.Q[7581], IJDB.Q[7463], IJDB.Q[41016], IJDB.Q[41376]}
 
+DME.LootSources = {
+    [11441] = IJ_LOOT_CREATURE_11441,
+    [11444] = IJ_LOOT_CREATURE_11444,
+    [11448] = IJ_LOOT_CREATURE_11448,
+    [11450] = IJ_LOOT_CREATURE_11450,
+    [11451] = IJ_LOOT_CREATURE_11451,
+    [11452] = IJ_LOOT_CREATURE_11452,
+    [11453] = IJ_LOOT_CREATURE_11453,
+    [11454] = IJ_LOOT_CREATURE_11454,
+    [11455] = IJ_LOOT_CREATURE_11455,
+    [11456] = IJ_LOOT_CREATURE_11456,
+    [11457] = IJ_LOOT_CREATURE_11457,
+    [11461] = IJ_LOOT_CREATURE_11461,
+    [11462] = IJ_LOOT_CREATURE_11462,
+    [11464] = IJ_LOOT_CREATURE_11464,
+    [11465] = IJ_LOOT_CREATURE_11465,
+    [13021] = IJ_LOOT_CREATURE_13021,
+    [13022] = IJ_LOOT_CREATURE_13022,
+    [13036] = IJ_LOOT_CREATURE_13036,
+    [13160] = IJ_LOOT_CREATURE_13160,
+    [13196] = IJ_LOOT_CREATURE_13196,
+    [13197] = IJ_LOOT_CREATURE_13197,
+    [13276] = IJ_LOOT_CREATURE_13276,
+    [13285] = IJ_LOOT_CREATURE_13285,
+    [179528] = IJ_LOOT_OBJECT_179528,
+}
+
+local sharedLootSources = {
+    [18296] = {{Chance = 0.75, Mobs = {11451, 11452, 11454, 11455, 11456, 11457}}},
+}
+
+DME.Loot = {
+    {IJDB.I[18289], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {11461, 0.7726},
+        {11462, 0.6732},
+        {11464, 0.2373},
+        {11465, 0.4405},
+        {13021, 0.9868},
+    }},
+    {IJDB.I[18296], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[18296]},
+    {IJDB.I[18298], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[18296]},
+    {IJDB.I[18295], Sources = {{13196, 0.5802}}},
+    {IJDB.I[18255], Source = IJ_GUI_TRASH_MOBS .. ", " .. IJ_LOOT_OBJECT_179528, Sources = {
+        {Chance = 0.02, Mobs = {11441, 11444, 11448, 13036, 13276}},
+        {11451, 0.14},
+        {11452, 0.26},
+        {Chance = 0.28, Mobs = {11453, 11455}},
+        {11454, 0.12},
+        {11456, 0.18},
+        {11457, 0.03},
+        {Chance = 0.04, Mobs = {11461, 13022}},
+        {11462, 0.06},
+        {11464, 0.16},
+        {13021, 0.84},
+        {Chance = 0.08, Mobs = {13160, 13285}},
+        {13196, 0.36},
+        {13197, 0.24},
+        {179528, 51},
+    }},
+    {IJDB.I[18297], Source = IJ_GUI_TRASH_MOBS .. ", " .. IJ_LOOT_OBJECT_179528, Sources = {
+        {Chance = 0.02, Mobs = {11441, 11444, 11448, 11450, 11461, 13036}},
+        {Chance = 0.14, Mobs = {11451, 11462}},
+        {11452, 0.26},
+        {11453, 0.32},
+        {Chance = 0.2, Mobs = {11454, 11464}},
+        {11455, 0.46},
+        {11456, 0.24},
+        {11457, 0.07},
+        {11465, 0.05},
+        {13021, 1.12},
+        {13022, 0.06},
+        {13160, 0.12},
+        {13196, 0.56},
+        {13197, 0.34},
+        {13276, 0.04},
+        {13285, 0.08},
+        {179528, 100},
+    }},
+}
+
 IJDB.DG.DME = DME

@@ -607,4 +607,46 @@ LBRS.Quests = {
     IJDB.Q[8989], IJDB.Q[5306], IJDB.Q[5103], IJDB.Q[40762], IJDB.Q[40495], IJDB.Q[40498], IJDB.Q[40509]
 }
 
+LBRS.LootSources = {
+    [9198] = IJ_LOOT_CREATURE_9198,
+    [9216] = IJ_LOOT_CREATURE_9216,
+    [9239] = IJ_LOOT_CREATURE_9239,
+    [9240] = IJ_LOOT_CREATURE_9240,
+    [9241] = IJ_LOOT_CREATURE_9241,
+    [9259] = IJ_LOOT_CREATURE_9259,
+    [9260] = IJ_LOOT_CREATURE_9260,
+    [9261] = IJ_LOOT_CREATURE_9261,
+    [9262] = IJ_LOOT_CREATURE_9262,
+    [9263] = IJ_LOOT_CREATURE_9263,
+    [9264] = IJ_LOOT_CREATURE_9264,
+    [9265] = IJ_LOOT_CREATURE_9265,
+    [9266] = IJ_LOOT_CREATURE_9266,
+    [9267] = IJ_LOOT_CREATURE_9267,
+    [9268] = IJ_LOOT_CREATURE_9268,
+    [9269] = IJ_LOOT_CREATURE_9269,
+    [9692] = IJ_LOOT_CREATURE_9692,
+    [9693] = IJ_LOOT_CREATURE_9693,
+    [9716] = IJ_LOOT_CREATURE_9716,
+    [9717] = IJ_LOOT_CREATURE_9717,
+}
+
+LBRS.Loot = {
+    {IJDB.I[14513], Sources = {{9264, 10}}},
+    {IJDB.I[16696], Source = IJ_GUI_TRASH_MOBS, Sources = {{Chance = 2, Mobs = {9240, 9263}}, {9261, 1}, {9717, 1.5}}},
+    {IJDB.I[16685], Sources = {{9239, 2.5}}},
+    {IJDB.I[16683], Source = IJ_GUI_TRASH_MOBS, Sources = {{9262, 1}, {9264, 1.5}, {9693, 1.25}}},
+    {IJDB.I[16703], Source = IJ_GUI_TRASH_MOBS, Sources = {{9261, 1}, {9263, 1.75}, {9269, 2}, {9717, 1.25}}},
+    {IJDB.I[16713], Source = IJ_GUI_TRASH_MOBS, Sources = {{9259, 0.75}, {9260, 1.5}, {9265, 2.25}, {9716, 1}}},
+    {IJDB.I[16716], Sources = {{9692, 1.25}}},
+    {IJDB.I[16680], Source = IJ_GUI_TRASH_MOBS, Sources = {{9241, 2}, {9259, 0.75}, {9260, 1.75}, {9692, 1}}},
+    {IJDB.I[16673], Source = IJ_GUI_TRASH_MOBS, Sources = {{9262, 1.25}, {9264, 2}, {9266, 2.75}, {9693, 1}}},
+    {IJDB.I[16736], Sources = {{9268, 2}}},
+    {IJDB.I[16735], Source = IJ_GUI_TRASH_MOBS, Sources = {{9259, 0.75}, {Chance = 1.25, Mobs = {9260, 9716}}, {9267, 2}}},
+    {IJDB.I[15749], Sources = {{9259, 4.94}}},
+    {IJDB.I[15775], Sources = {{9260, 22.82}}},
+    {IJDB.I[13494], Source = IJ_GUI_TRASH_MOBS, Sources = {{Chance = 2, Mobs = {9262, 9264}}}},
+    {IJDB.I[16250], Sources = {{9216, 2.74}}},
+    {IJDB.I[16244], Sources = {{9198, 10.14}}},
+}
+
 IJDB.DG.LBRS = LBRS

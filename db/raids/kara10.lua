@@ -423,4 +423,64 @@ KARA10.Quests = {
     IJDB.Q[41062], IJDB.Q[41078], IJDB.Q[41344], IJDB.Q[41378], IJDB.Q[41381]
 }
 
+KARA10.LootSources = {
+    [61191] = IJ_LOOT_CREATURE_61191,
+    [61192] = IJ_LOOT_CREATURE_61192,
+    [61193] = IJ_LOOT_CREATURE_61193,
+    [61194] = IJ_LOOT_CREATURE_61194,
+    [61195] = IJ_LOOT_CREATURE_61195,
+    [61196] = IJ_LOOT_CREATURE_61196,
+    [61197] = IJ_LOOT_CREATURE_61197,
+    [61198] = IJ_LOOT_CREATURE_61198,
+    [61199] = IJ_LOOT_CREATURE_61199,
+    [61200] = IJ_LOOT_CREATURE_61200,
+    [61201] = IJ_LOOT_CREATURE_61201,
+    [61202] = IJ_LOOT_CREATURE_61202,
+    [61204] = IJ_LOOT_CREATURE_61204,
+    [61205] = IJ_LOOT_CREATURE_61205,
+    [61206] = IJ_LOOT_CREATURE_61206,
+    [61207] = IJ_LOOT_CREATURE_61207,
+    [61208] = IJ_LOOT_CREATURE_61208,
+    [61209] = IJ_LOOT_CREATURE_61209,
+    [61210] = IJ_LOOT_CREATURE_61210,
+    [61211] = IJ_LOOT_CREATURE_61211,
+}
+
+local equipmentLootSources = {
+    {Chance = 0.15, Mobs = {
+        61191, 61192, 61193, 61194, 61195, 61196, 61197, 61198, 61199, 61200, 61201, 61202,
+        61204, 61205, 61206, 61207, 61208, 61209, 61210, 61211,
+    }},
+}
+
+local portalTomeLootSources = {
+    {Chance = 0.32, Mobs = {
+        61192, 61193, 61194, 61195, 61196, 61197, 61198, 61199, 61200, 61205, 61206, 61207,
+        61209, 61210, 61211,
+    }},
+}
+
+local recipeLootSources = {
+    {Chance = 0.03, Mobs = {
+        61191, 61192, 61193, 61194, 61195, 61196, 61197, 61198, 61199, 61200, 61201, 61202,
+        61204, 61205, 61206, 61207, 61208, 61209, 61210, 61211,
+    }},
+}
+
+KARA10.Loot = {
+    {IJDB.I[61254], Source = IJ_GUI_TRASH_MOBS, Sources = equipmentLootSources},
+    {IJDB.I[61288], Source = IJ_GUI_TRASH_MOBS, Sources = equipmentLootSources},
+    {IJDB.I[61280], Source = IJ_GUI_TRASH_MOBS, Sources = equipmentLootSources},
+    {IJDB.I[61290], Source = IJ_GUI_TRASH_MOBS, Sources = equipmentLootSources},
+    {IJDB.I[61295], Source = IJ_GUI_TRASH_MOBS, Sources = equipmentLootSources},
+    {IJDB.I[61452], Source = IJ_GUI_TRASH_MOBS, Sources = equipmentLootSources},
+    {IJDB.I[92002], Source = IJ_GUI_TRASH_MOBS, Sources = portalTomeLootSources},
+    {IJDB.I[92004], Source = IJ_GUI_TRASH_MOBS, Sources = portalTomeLootSources},
+    {IJDB.I[8547], Source = IJ_GUI_TRASH_MOBS, Sources = recipeLootSources},
+    {IJDB.I[61177], Source = IJ_GUI_TRASH_MOBS, Sources = recipeLootSources},
+    {IJDB.I[61178], Source = IJ_GUI_TRASH_MOBS, Sources = recipeLootSources},
+    {IJDB.I[61180], Source = IJ_GUI_TRASH_MOBS, Sources = recipeLootSources},
+    {IJDB.I[58401], Source = IJ_GUI_TRASH_MOBS, Sources = recipeLootSources},
+}
+
 IJDB.R.KARA10 = KARA10

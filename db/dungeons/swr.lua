@@ -450,4 +450,91 @@ SWR.Quests = {
     IJDB.Q[41814], IJDB.Q[41760], IJDB.Q[41844], IJDB.Q[41845], IJDB.Q[41842], IJDB.Q[41843], IJDB.Q[41787], IJDB.Q[41879], IJDB.Q[41840], IJDB.Q[41821], IJDB.Q[41824], IJDB.Q[41730], IJDB.Q[41833], IJDB.Q[41841]
 }
 
+SWR.LootSources = {
+    [62532] = IJ_LOOT_CREATURE_62532,
+    [62533] = IJ_LOOT_CREATURE_62533,
+    [62534] = IJ_LOOT_CREATURE_62534,
+    [62535] = IJ_LOOT_CREATURE_62535,
+    [62536] = IJ_LOOT_CREATURE_62536,
+    [62537] = IJ_LOOT_CREATURE_62537,
+    [62538] = IJ_LOOT_CREATURE_62538,
+    [62539] = IJ_LOOT_CREATURE_62539,
+    [62540] = IJ_LOOT_CREATURE_62540,
+    [62645] = IJ_LOOT_CREATURE_62645,
+    [62646] = IJ_LOOT_CREATURE_62646,
+    [62647] = IJ_LOOT_CREATURE_62647,
+    [62648] = IJ_LOOT_CREATURE_62648,
+    [62649] = IJ_LOOT_CREATURE_62649,
+    [62650] = IJ_LOOT_CREATURE_62650,
+    [62651] = IJ_LOOT_CREATURE_62651,
+    [62653] = IJ_LOOT_CREATURE_62653,
+    [62654] = IJ_LOOT_CREATURE_62654,
+    [62655] = IJ_LOOT_CREATURE_62655,
+    [62656] = IJ_LOOT_CREATURE_62656,
+    [62657] = IJ_LOOT_CREATURE_62657,
+    [62658] = IJ_LOOT_CREATURE_62658,
+    [62659] = IJ_LOOT_CREATURE_62659,
+    [62660] = IJ_LOOT_CREATURE_62660,
+    [62662] = IJ_LOOT_CREATURE_62662,
+    [62663] = IJ_LOOT_CREATURE_62663,
+    [62666] = IJ_LOOT_CREATURE_62666,
+    [62667] = IJ_LOOT_CREATURE_62667,
+    [62668] = IJ_LOOT_CREATURE_62668,
+    [62669] = IJ_LOOT_CREATURE_62669,
+}
+
+local sharedLootSources = {
+    [2262] = {
+        {Chance = 0.02, Mobs = {62537, 62645, 62647, 62651, 62659, 62663, 62666, 62669}},
+    },
+    [58294] = {
+        {Chance = 0.0125, Mobs = {
+            62645, 62646, 62647, 62648, 62649, 62650, 62651, 62653, 62654, 62655, 62656, 62657,
+            62658, 62659, 62660, 62662, 62663, 62666, 62667, 62668, 62669,
+        }},
+    },
+    [58131] = {
+        {Chance = 1.35, Mobs = {62532, 62533, 62534, 62535, 62536, 62538, 62539, 62540}},
+    },
+}
+
+SWR.Loot = {
+    {IJDB.I[2262], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[5756], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[5819], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[7727], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[7728], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.04, Mobs = {62537, 62645, 62647, 62651, 62659, 62663, 62666, 62669}},
+    }},
+    {IJDB.I[7729], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[7730], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[7736], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[7752], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[7753], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[7754], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.0117, Mobs = {62537, 62645, 62647, 62651, 62659, 62663, 62666, 62669}},
+    }},
+    {IJDB.I[7755], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[7757], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[7759], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[7760], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[7761], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[7786], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[7787], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.0205, Mobs = {62537, 62645, 62647, 62651, 62659, 62663, 62666, 62669}},
+    }},
+    {IJDB.I[8225], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[8226], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[2262]},
+    {IJDB.I[58294], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58294]},
+    {IJDB.I[58295], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58294]},
+    {IJDB.I[58296], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58294]},
+    {IJDB.I[58297], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58294]},
+    {IJDB.I[58298], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58294]},
+    {IJDB.I[58299], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58294]},
+    {IJDB.I[58300], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58294]},
+    {IJDB.I[58301], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58294]},
+    {IJDB.I[58131], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58131]},
+    {IJDB.I[58178], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[58131]},
+}
+
 IJDB.DG.SWR = SWR

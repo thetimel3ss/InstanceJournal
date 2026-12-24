@@ -309,4 +309,71 @@ KC.Bosses = {
 }
 KC.Quests = {IJDB.Q[40317], IJDB.Q[40310], IJDB.Q[41374]}
 
+KC.LootSources = {
+    [91910] = IJ_LOOT_CREATURE_91910,
+    [91911] = IJ_LOOT_CREATURE_91911,
+    [91912] = IJ_LOOT_CREATURE_91912,
+    [91913] = IJ_LOOT_CREATURE_91913,
+    [91915] = IJ_LOOT_CREATURE_91915,
+    [91918] = IJ_LOOT_CREATURE_91918,
+    [91922] = IJ_LOOT_CREATURE_91922,
+    [91923] = IJ_LOOT_CREATURE_91923,
+    [91924] = IJ_LOOT_CREATURE_91924,
+    [91925] = IJ_LOOT_CREATURE_91925,
+    [91926] = IJ_LOOT_CREATURE_91926,
+    [91930] = IJ_LOOT_CREATURE_91930,
+    [91932] = IJ_LOOT_CREATURE_91932,
+    [379545] = IJ_LOOT_OBJECT_379545,
+}
+
+local sharedLootSources = {
+    [60803] = {
+        {Chance = 0.02, Mobs = {
+            91910, 91911, 91912, 91913, 91915, 91918, 91922, 91923, 91924, 91925, 91926, 91932,
+            91930,
+        }},
+    },
+    [18736] = {
+        {Chance = 0.02, Mobs = {91910, 91911, 91912, 91913, 91922, 91923, 91925, 91926, 91932}},
+    },
+    [18698] = {
+        {Chance = 0.011, Mobs = {91910, 91911, 91912, 91913, 91922, 91923, 91925, 91926, 91932}},
+    },
+    [18699] = {
+        {Chance = 0.04, Mobs = {91910, 91911, 91912, 91913, 91922, 91923, 91925, 91926, 91932}},
+    },
+    [5823] = {{379545, 100}},
+    [60799] = {{379545, 14.29}},
+    [60796] = {{379545, 14.28}},
+}
+
+KC.Loot = {
+    {IJDB.I[60803], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[60803]},
+    {IJDB.I[60804], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[60803]},
+    {IJDB.I[60805], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[60803]},
+    {IJDB.I[60806], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[60803]},
+    {IJDB.I[60807], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[60803]},
+    {IJDB.I[60808], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[60803]},
+    {IJDB.I[60809], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[60803]},
+    {IJDB.I[17061], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[60803]},
+    {IJDB.I[18736], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[18736]},
+    {IJDB.I[18698], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[18698]},
+    {IJDB.I[18699], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[18699]},
+    {IJDB.I[14536], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[18736]},
+    {IJDB.I[18700], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[18698]},
+    {IJDB.I[18702], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[18736]},
+    {IJDB.I[18697], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[18699]},
+    {IJDB.I[18701], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[18699]},
+    {IJDB.I[5823], Sources = sharedLootSources[5823]},
+    {IJDB.I[11938], Sources = sharedLootSources[5823]},
+    {IJDB.I[13456], Sources = sharedLootSources[5823]},
+    {IJDB.I[60799], Sources = sharedLootSources[60799]},
+    {IJDB.I[60800], Sources = sharedLootSources[60799]},
+    {IJDB.I[60801], Sources = sharedLootSources[60799]},
+    {IJDB.I[60802], Sources = sharedLootSources[60799]},
+    {IJDB.I[60796], Sources = sharedLootSources[60796]},
+    {IJDB.I[60797], Sources = sharedLootSources[60796]},
+    {IJDB.I[60798], Sources = sharedLootSources[60796]},
+}
+
 IJDB.DG.KC = KC

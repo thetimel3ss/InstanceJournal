@@ -25,7 +25,7 @@ local function IJ_PositionLootIndicators(row)
     row.nameText:SetWidth(math.max(0, IJ_INFO_W - 100 - extraWidth))
 end
 
-function IJ_PopulateLoot(data, isInstance)
+function IJ_PopulateLoot(data, isInstance, dungeonLootOnly)
     local child = IJ_LootChild
 
     if not child then
@@ -37,63 +37,102 @@ function IJ_PopulateLoot(data, isInstance)
     end
 
     local baseLoot = {}
+    local itemHash = {}
 
-    if isInstance then
-        local itemHash = {}
+    local function AddLootSource(entry, boss, origin, chance, originDetail)
+        local item = entry[1]
 
-        if data and data.Bosses then
-            for _, b in ipairs(data.Bosses) do
-                if b.Loot then
-                    for _, lootEntry in ipairs(b.Loot) do
-                        local item = lootEntry[1]
+        if not item or (isInstance and not item.Id) then
+            return
+        end
 
-                        if item and item.Id then
-                            if itemHash[item.Id] then
-                                itemHash[item.Id].DropOrigin = itemHash[item.Id].DropOrigin .. ", " .. b.Name
-                            else
-                                local itemCopy = {}
+        local source = {Name = origin, Chance = chance or item.DropChance}
+        local rowItem = isInstance and itemHash[item.Id]
 
-                                for k, v in pairs(item) do
-                                    itemCopy[k] = v
-                                end
+        if rowItem then
+            rowItem.DropOrigin = rowItem.DropOrigin .. ", " .. (originDetail or origin)
+            rowItem.HasDungeonSource = rowItem.HasDungeonSource or not boss
+            rowItem.HasDifferentDropChances = rowItem.HasDifferentDropChances or rowItem.DropChance ~= source.Chance
+            rowItem.HasGroupedSources = rowItem.HasGroupedSources or originDetail ~= nil
+            rowItem.Note = rowItem.Note or entry.Note
+            table.insert(rowItem.DropSources, source)
+            return
+        end
 
-                                for k, v in pairs(lootEntry) do
-                                    if type(k) ~= "number" then
-                                        itemCopy[k] = v
-                                    end
-                                end
+        rowItem = {}
 
-                                itemCopy.DropOrigin = b.Name
-                                itemHash[item.Id] = itemCopy
-                                table.insert(baseLoot, itemCopy)
-                            end
-                        end
-                    end
-                end
+        for key, value in pairs(item) do
+            rowItem[key] = value
+        end
+
+        for key, value in pairs(entry) do
+            if type(key) ~= "number" then
+                rowItem[key] = value
             end
         end
-    else
-        if data and data.Loot then
-            for _, lootEntry in ipairs(data.Loot) do
-                local item = lootEntry[1]
 
-                if item then
-                    local itemCopy = {}
+        rowItem.DropChance = source.Chance
+        rowItem.DropOrigin = originDetail or origin
+        rowItem.DropSources = {source}
+        rowItem.SourceBoss = boss
+        rowItem.HasDungeonSource = not boss
+        rowItem.HasGroupedSources = originDetail ~= nil
+        table.insert(baseLoot, rowItem)
 
-                    for k, v in pairs(item) do
-                        itemCopy[k] = v
+        if isInstance then
+            itemHash[item.Id] = rowItem
+        end
+    end
+
+    local function AddLoot(entries, boss)
+        for _, entry in ipairs(entries or {}) do
+            if entry.Sources then
+                for _, source in ipairs(entry.Sources) do
+                    local name, chance, originDetail
+
+                    if source.Mobs then
+                        local mobNames = {}
+
+                        for _, id in ipairs(source.Mobs) do
+                            table.insert(mobNames, data.LootSources[id])
+                        end
+
+                        name = string.format(IJ_GUI_LOOT_PER_MOB, table.getn(mobNames))
+                        chance = source.Chance
+                        originDetail = table.concat(mobNames, ", ")
+                    else
+                        name = data.LootSources[source[1]]
+                        chance = source[2]
                     end
 
-                    for k, v in pairs(lootEntry) do
-                        if type(k) ~= "number" then
-                            itemCopy[k] = v
+                    if source.Skinning then
+                        name = string.format(IJ_GUI_LOOT_SKINNING, name)
+
+                        if originDetail then
+                            originDetail = string.format(IJ_GUI_LOOT_SKINNING, originDetail)
                         end
                     end
 
-                    itemCopy.DropOrigin = data.Name
-                    table.insert(baseLoot, itemCopy)
+                    AddLootSource(entry, boss, name, chance, originDetail)
+                end
+            else
+                local origin = entry.Source or (boss and boss.Name) or data.Name
+                AddLootSource(entry, boss, origin, entry.DropChance)
+            end
+        end
+    end
+
+    if data then
+        if isInstance then
+            if not dungeonLootOnly then
+                for _, boss in ipairs(data.Bosses or {}) do
+                    AddLoot(boss.Loot, boss)
                 end
             end
+
+            AddLoot(data.Loot)
+        else
+            AddLoot(data.Loot, data)
         end
     end
 
@@ -233,7 +272,23 @@ function IJ_PopulateLoot(data, isInstance)
                     return
                 end
 
-                if this.dropChance then
+                if this.dropSources then
+                    GameTooltip:SetOwner(this, "ANCHOR_RIGHT")
+                    GameTooltip:SetText(IJ_GUI_DROPCHANCE, 1, 1, 1)
+
+                    for _, source in ipairs(this.dropSources) do
+                        local line = source.Name
+
+                        if source.Chance then
+                            local color = IJLib:GetColorFromDropChance(source.Chance)
+                            line = line .. ": " .. color.Hex .. source.Chance .. "%|r"
+                        end
+
+                        GameTooltip:AddLine(line, 1, 1, 1, true)
+                    end
+
+                    GameTooltip:Show()
+                elseif this.dropChance then
                     GameTooltip:SetOwner(this, "ANCHOR_RIGHT")
 
                     local chanceColor = IJLib:GetColorFromDropChance(this.dropChance)
@@ -366,7 +421,7 @@ function IJ_PopulateLoot(data, isInstance)
 
                 if parent.dropOrigin then
                     GameTooltip:SetOwner(this, "ANCHOR_RIGHT")
-                    GameTooltip:SetText(IJ_GUI_BOSS .. ":", 1, 1, 1)
+                    GameTooltip:SetText(parent.dropOriginLabel .. ":", 1, 1, 1)
                     GameTooltip:AddLine(parent.dropOrigin, 1, 0.82, 0, true)
                     GameTooltip:Show()
                 end
@@ -464,17 +519,11 @@ function IJ_PopulateLoot(data, isInstance)
                     return
                 end
 
-                if IJ_IsInstanceTabActive and parent.dropOrigin and IJ_SelectedInstance and IJ_SelectedInstance.Bosses then
-                    for _, boss in ipairs(IJ_SelectedInstance.Bosses) do
-                        if string.find(parent.dropOrigin, boss.Name) then
-                            PlaySound("igAbiliityPageTurn")
-                            IJ_ShowBoss(boss)
-                            IJ_ActiveInfoTab = 2
-                            IJ_UpdateInfoTabs()
-
-                            break
-                        end
-                    end
+                if IJ_IsInstanceTabActive and parent.sourceBoss then
+                    PlaySound("igAbiliityPageTurn")
+                    IJ_ShowBoss(parent.sourceBoss)
+                    IJ_ActiveInfoTab = 2
+                    IJ_UpdateInfoTabs()
                 end
             end
 
@@ -497,8 +546,11 @@ function IJ_PopulateLoot(data, isInstance)
             row.originText:Hide()
         end
 
+        local sourceSummary = item.Sources and not item.SourceBoss and item.Source
         row.itemId = item.Id
         row.dropOrigin = item.DropOrigin
+        row.dropOriginLabel = item.HasDungeonSource and IJ_GUI_LOOT_SOURCE or IJ_GUI_BOSS
+        row.sourceBoss = item.SourceBoss
 
         if row.iconBorder then
             row.iconBorder:SetVertexColor(item.Quality.RGB[1], item.Quality.RGB[2], item.Quality.RGB[3])
@@ -578,8 +630,10 @@ function IJ_PopulateLoot(data, isInstance)
             row.icon:SetVertexColor(1, 1, 1)
         end
 
-        if item.DropChance then
-            row.chanceFrame.dropChance = item.DropChance
+        row.chanceFrame.dropChance = item.DropChance
+        row.chanceFrame.dropSources = (item.HasDifferentDropChances or item.HasGroupedSources) and item.DropSources or nil
+
+        if row.chanceFrame.dropSources or row.chanceFrame.dropChance then
             row.chanceFrame:Show()
         else
             row.chanceFrame:Hide()
@@ -607,7 +661,7 @@ function IJ_PopulateLoot(data, isInstance)
 
         IJ_PositionLootIndicators(row)
 
-        local origin = IJ_GUI_BOSS .. ": " .. (item.DropOrigin or "")
+        local origin = row.dropOriginLabel .. ": " .. (sourceSummary or row.dropOrigin or "")
         row.originText:SetText(origin)
 
         if row.originHitBox then
@@ -618,7 +672,7 @@ function IJ_PopulateLoot(data, isInstance)
 
             row.originText:SetWidth(constrainedWidth)
 
-            if IJ_IsInstanceTabActive and trueWidth > constrainedWidth then
+            if IJ_IsInstanceTabActive and (sourceSummary or trueWidth > constrainedWidth) then
                 row.originHitBox:Show()
             else
                 row.originHitBox:Hide()

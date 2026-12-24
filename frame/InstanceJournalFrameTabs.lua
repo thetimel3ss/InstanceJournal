@@ -61,9 +61,23 @@ function IJ_UpdateInfoTabs()
         IJ_ActiveInfoTab = 1
     end
 
+    if not IJ_IsInstanceTabActive or IJ_ActiveInfoTab ~= 2 then
+        IJ_DungeonLootOnly = false
+    end
+
+    if IJ_DungeonLootButton then
+        IJ_DungeonLootButton.isSelected = IJ_DungeonLootOnly
+
+        if IJ_DungeonLootOnly then
+            IJ_DungeonLootButton.customHighlight:Show()
+        else
+            IJ_DungeonLootButton.customHighlight:Hide()
+        end
+    end
+
     if IJ_IsInstanceTabActive then
         for _, btn in pairs(IJ_BossButtons) do
-            btn.isBossSelected = false
+            btn.isSelected = false
 
             if btn.customHighlight then
                 btn.customHighlight:Hide()
@@ -178,7 +192,7 @@ function IJ_UpdateInfoTabs()
             end
 
             if IJ_SelectedInstance then
-                IJ_PopulateLoot(IJ_SelectedInstance, true)
+                IJ_PopulateLoot(IJ_SelectedInstance, true, IJ_DungeonLootOnly)
             end
         elseif IJ_ActiveInfoTab == 3 then
             IJ_UpdateTabVisuals("IJ_InfoTabInstance", false)

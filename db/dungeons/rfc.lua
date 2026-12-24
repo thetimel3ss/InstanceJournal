@@ -142,13 +142,15 @@ RFC.Bosses = {
             [2] = {IJDB.I[80704], DropChance = 30}, 
             [3] = {IJDB.I[80705], DropChance = 30}, 
             [4] = {IJDB.I[64], DropChance = 25},
-            [5] = {IJDB.I[51217], DropChance = 1},
-            -- Drops from mobs within Ragefire Chasm; retained under Bazzalan
-            -- for the Level One Lunatic challenge.
-            [6] = {IJDB.I[12862], DropChance = 25, Note = IJ_NOTES_BURNINGBLADEGRIMOIRE}
+            [5] = {IJDB.I[51217], DropChance = 1}
         }
     }
 }
+
+RFC.Loot = {
+    {IJDB.I[12862], Source = IJ_LOOT_SOURCE_SEARING_BLADE_WARLOCK, DropChance = 25, Note = IJ_NOTES_BURNINGBLADEGRIMOIRE}
+}
+
 RFC.Quests = {IJDB.Q[5723], IJDB.Q[5725], IJDB.Q[5722], IJDB.Q[5728], IJDB.Q[5761]}
 
 IJDB.DG.RFC = RFC

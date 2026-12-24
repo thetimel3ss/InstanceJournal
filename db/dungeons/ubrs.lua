@@ -486,4 +486,39 @@ UBRS.Quests = {
     IJDB.Q[5127], IJDB.Q[41011]
 }
 
+UBRS.LootSources = {
+    [9096] = IJ_LOOT_CREATURE_9096,
+    [9817] = IJ_LOOT_CREATURE_9817,
+    [9818] = IJ_LOOT_CREATURE_9818,
+    [9819] = IJ_LOOT_CREATURE_9819,
+    [10083] = IJ_LOOT_CREATURE_10083,
+    [10317] = IJ_LOOT_CREATURE_10317,
+    [10318] = IJ_LOOT_CREATURE_10318,
+    [10319] = IJ_LOOT_CREATURE_10319,
+    [10366] = IJ_LOOT_CREATURE_10366,
+    [10371] = IJ_LOOT_CREATURE_10371,
+    [10372] = IJ_LOOT_CREATURE_10372,
+    [10762] = IJ_LOOT_CREATURE_10762,
+    [10814] = IJ_LOOT_CREATURE_10814,
+}
+
+UBRS.Loot = {
+    {IJDB.I[24102], Sources = {{10318, 10}}},
+    {IJDB.I[13260], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {9096, 10083, 10318, 10366, 10371, 10372, 10814}},
+        {Chance = 0.04, Mobs = {9817, 9818, 9819}},
+        {Chance = 0.06, Mobs = {10317, 10319}},
+        {10762, 0.08},
+    }},
+    {IJDB.I[16696], Sources = {{9818, 3.5}}},
+    {IJDB.I[16683], Sources = {{10372, 2.25}}},
+    {IJDB.I[16703], Sources = {{9817, 3.5}}},
+    {IJDB.I[16713], Sources = {{10318, 3}}},
+    {IJDB.I[16681], Sources = {{9096, 2}}},
+    {IJDB.I[16680], Sources = {{10366, 1}}},
+    {IJDB.I[16673], Sources = {{10083, 2}}},
+    {IJDB.I[16735], Sources = {{10319, 3}}},
+    {IJDB.I[16247], Sources = {{10317, 3.48}}},
+}
+
 IJDB.DG.UBRS = UBRS

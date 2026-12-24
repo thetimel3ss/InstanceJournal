@@ -340,4 +340,31 @@ SV.Bosses = {
 }
 SV.Quests = {IJDB.Q[40426], IJDB.Q[40427], IJDB.Q[41357], IJDB.Q[40425]}
 
+SV.LootSources = {
+    [60596] = IJ_LOOT_CREATURE_60596,
+    [60597] = IJ_LOOT_CREATURE_60597,
+    [60598] = IJ_LOOT_CREATURE_60598,
+    [60599] = IJ_LOOT_CREATURE_60599,
+    [60601] = IJ_LOOT_CREATURE_60601,
+    [60602] = IJ_LOOT_CREATURE_60602,
+    [60603] = IJ_LOOT_CREATURE_60603,
+    [60604] = IJ_LOOT_CREATURE_60604,
+}
+
+local sharedLootSources = {
+    [61592] = {
+        {Chance = 0.02, Mobs = {60596, 60597, 60598, 60599, 60601, 60602, 60603, 60604}},
+    },
+}
+
+SV.Loot = {
+    {IJDB.I[61592], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[61592]},
+    {IJDB.I[61590], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[61592]},
+    {IJDB.I[61591], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[61592]},
+    {IJDB.I[61593], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[61592]},
+    {IJDB.I[61563], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[61592]},
+    {IJDB.I[61594], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[61592]},
+    {IJDB.I[61595], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[61592]},
+}
+
 IJDB.DG.SV = SV

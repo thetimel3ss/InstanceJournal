@@ -352,4 +352,56 @@ MARA.Bosses = {
 }
 MARA.Quests = {IJDB.Q[7068], IJDB.Q[7070], IJDB.Q[7041], IJDB.Q[7029], IJDB.Q[7028], IJDB.Q[7067], IJDB.Q[7044], IJDB.Q[7046], IJDB.Q[7064], IJDB.Q[7065], IJDB.Q[7066], IJDB.Q[41052], IJDB.Q[41142], IJDB.Q[41281]}
 
+MARA.LootSources = {
+    [11783] = IJ_LOOT_CREATURE_11783,
+    [11784] = IJ_LOOT_CREATURE_11784,
+    [11790] = IJ_LOOT_CREATURE_11790,
+    [11791] = IJ_LOOT_CREATURE_11791,
+    [11792] = IJ_LOOT_CREATURE_11792,
+    [11793] = IJ_LOOT_CREATURE_11793,
+    [11794] = IJ_LOOT_CREATURE_11794,
+    [12206] = IJ_LOOT_CREATURE_12206,
+    [12219] = IJ_LOOT_CREATURE_12219,
+    [12220] = IJ_LOOT_CREATURE_12220,
+    [12221] = IJ_LOOT_CREATURE_12221,
+    [12222] = IJ_LOOT_CREATURE_12222,
+    [12223] = IJ_LOOT_CREATURE_12223,
+    [12224] = IJ_LOOT_CREATURE_12224,
+    [13141] = IJ_LOOT_CREATURE_13141,
+    [13142] = IJ_LOOT_CREATURE_13142,
+    [13323] = IJ_LOOT_CREATURE_13323,
+}
+
+local sharedLootSources = {
+    [80756] = {
+        {Chance = 0.01, Mobs = {
+            11783, 11784, 11790, 11791, 11792, 11793, 12206, 12219, 12220, 12221, 12222, 12223,
+            12224, 13141, 13142, 13323,
+        }},
+    },
+}
+
+MARA.Loot = {
+    {IJDB.I[80756], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[80756]},
+    {IJDB.I[80753], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[80756]},
+    {IJDB.I[80752], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[80756]},
+    {IJDB.I[80755], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[80756]},
+    {IJDB.I[80749], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[80756]},
+    {IJDB.I[80754], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.01, Mobs = {
+            11784, 11790, 11791, 11792, 11793, 12206, 12219, 12220, 12221, 12222, 12223, 12224,
+            13141, 13142, 13323,
+        }},
+    }},
+    {IJDB.I[62008], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[80756]},
+    {IJDB.I[80750], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[80756]},
+    {IJDB.I[80751], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[80756]},
+    {IJDB.I[80748], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.01, Mobs = {
+            11783, 11784, 11790, 11791, 11792, 11793, 11794, 12206, 12219, 12220, 12221, 12222,
+            12223, 12224, 13141, 13142, 13323,
+        }},
+    }},
+}
+
 IJDB.DG.MARA = MARA

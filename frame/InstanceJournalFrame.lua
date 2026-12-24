@@ -1,6 +1,7 @@
 IJ_ShowRaids = false
 IJ_ActiveInfoTab = 1
 IJ_IsInstanceTabActive = true
+IJ_DungeonLootOnly = false
 IJ_FilterSlot = "ALL"
 IJ_FilterContinent_Dungeon = "ALL"
 IJ_FilterContinent_Raid = "ALL"
@@ -120,6 +121,7 @@ function IJ_InstanceJournalFrame_OnLoad()
     IJ_InstanceNavBar:SetScript("OnClick", function()
         if IJ_SelectedInstance then
             PlaySound("igAbiliityPageTurn")
+            IJ_DungeonLootOnly = false
             IJ_IsInstanceTabActive = true
             IJ_UpdateInfoTabs()
         end
@@ -343,10 +345,11 @@ function IJ_InstanceJournalFrame_OnLoad()
 
     local tabLt = IJ_MakeSideTab("IJ_InfoTabLoot", IJLib.MediaPath .. "ui\\icon-loot", 28, -140, IJ_EncounterPanel)
     tabLt:SetScript("OnClick", function()
-        if IJ_ActiveInfoTab ~= 2 then
+        if IJ_ActiveInfoTab ~= 2 or IJ_DungeonLootOnly then
             PlaySound("igAbiliityPageTurn")
         end
 
+        IJ_DungeonLootOnly = false
         IJ_ActiveInfoTab = 2
         IJ_UpdateInfoTabs()
     end)
@@ -546,7 +549,13 @@ function IJ_InstanceJournalFrame_OnEvent(event)
 
         if isBossTarget then
             if not isJournalOpen and not IJ_PreTargetBackup then
-                IJ_PreTargetBackup = {Instance = IJ_SelectedInstance, Boss = IJ_CurrentBoss, IsInstanceTabActive = IJ_IsInstanceTabActive, ActiveInfoTab = IJ_ActiveInfoTab}
+                IJ_PreTargetBackup = {
+                    Instance = IJ_SelectedInstance,
+                    Boss = IJ_CurrentBoss,
+                    IsInstanceTabActive = IJ_IsInstanceTabActive,
+                    ActiveInfoTab = IJ_ActiveInfoTab,
+                    DungeonLootOnly = IJ_DungeonLootOnly
+                }
             end
 
             local needsEncounterLoad = (IJ_SelectedInstance ~= currentInstance) or (IJ_EncounterPanel and not IJ_EncounterPanel:IsShown())
@@ -604,6 +613,7 @@ function IJ_InstanceJournalFrame_OnEvent(event)
 
                     IJ_IsInstanceTabActive = backup.IsInstanceTabActive
                     IJ_ActiveInfoTab = backup.ActiveInfoTab
+                    IJ_DungeonLootOnly = backup.DungeonLootOnly
 
                     if backup.Boss and not backup.IsInstanceTabActive then
                         IJ_ShowBoss(backup.Boss)

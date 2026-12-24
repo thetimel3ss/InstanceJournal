@@ -298,4 +298,107 @@ BFD.Bosses = {
 }
 BFD.Quests = {IJDB.Q[971], IJDB.Q[6563], IJDB.Q[6565], IJDB.Q[6921], IJDB.Q[6561], IJDB.Q[6922], IJDB.Q[1275], IJDB.Q[1198], IJDB.Q[1200], IJDB.Q[1199], IJDB.Q[1740], IJDB.Q[41812]}
 
+BFD.LootSources = {
+    [4798] = IJ_LOOT_CREATURE_4798,
+    [4799] = IJ_LOOT_CREATURE_4799,
+    [4805] = IJ_LOOT_CREATURE_4805,
+    [4807] = IJ_LOOT_CREATURE_4807,
+    [4809] = IJ_LOOT_CREATURE_4809,
+    [4810] = IJ_LOOT_CREATURE_4810,
+    [4811] = IJ_LOOT_CREATURE_4811,
+    [4812] = IJ_LOOT_CREATURE_4812,
+    [4813] = IJ_LOOT_CREATURE_4813,
+    [4814] = IJ_LOOT_CREATURE_4814,
+    [4815] = IJ_LOOT_CREATURE_4815,
+    [4818] = IJ_LOOT_CREATURE_4818,
+    [4819] = IJ_LOOT_CREATURE_4819,
+    [4820] = IJ_LOOT_CREATURE_4820,
+    [4821] = IJ_LOOT_CREATURE_4821,
+    [4822] = IJ_LOOT_CREATURE_4822,
+    [4823] = IJ_LOOT_CREATURE_4823,
+    [4824] = IJ_LOOT_CREATURE_4824,
+    [4825] = IJ_LOOT_CREATURE_4825,
+    [4827] = IJ_LOOT_CREATURE_4827,
+    [62528] = IJ_LOOT_CREATURE_62528,
+    [62529] = IJ_LOOT_CREATURE_62529,
+}
+
+BFD.Loot = {
+    {IJDB.I[1486], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.04, Mobs = {
+            4798, 4799, 4805, 4807, 4809, 4810, 4811, 4812, 4813, 4814, 4815, 4818,
+            4819, 4820, 4821, 4822, 4823, 4824, 4825, 4827, 62528, 62529,
+        }},
+    }},
+    {IJDB.I[3416], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4798, 4807, 4809, 4810, 4811, 4813, 4814, 4815, 4818, 4819, 4823}},
+        {Chance = 0.04, Mobs = {4799, 4805, 4820, 4827, 62528, 62529}},
+        {Chance = 0.08, Mobs = {4812, 4824}},
+        {4825, 0.024},
+    }},
+    {IJDB.I[1491], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.04, Mobs = {
+            4798, 4799, 4805, 4807, 4809, 4810, 4811, 4812, 4813, 4814, 4815, 4818,
+            4819, 4820, 4821, 4822, 4823, 4824, 4825, 62528, 62529,
+        }},
+    }},
+    {IJDB.I[3414], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4798, 4799, 4805, 4809, 4812, 4813, 4814, 4819, 4820, 62528, 62529}},
+        {Chance = 0.04, Mobs = {4810, 4811, 4823}},
+        {4825, 0.031},
+    }},
+    {IJDB.I[1454], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4798, 4799, 4805, 4809, 4811, 4820, 4823, 62528, 62529}},
+        {4810, 0.08},
+        {Chance = 0.06, Mobs = {4812, 4814, 4827}},
+        {Chance = 0.04, Mobs = {4813, 4819}},
+        {4825, 0.011},
+    }},
+    {IJDB.I[1481], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {
+            4798, 4799, 4805, 4807, 4809, 4811, 4812, 4815, 4818, 4822, 4823, 4825,
+            62528, 62529,
+        }},
+        {Chance = 0.04, Mobs = {4810, 4814, 4820, 4827}},
+        {Chance = 0.06, Mobs = {4813, 4819}},
+    }},
+    {IJDB.I[2567], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.06, Mobs = {4798, 4799, 4805, 4809, 4813, 4815, 4818, 4827, 62528, 62529}},
+        {Chance = 0.08, Mobs = {4807, 4810}},
+        {Chance = 0.04, Mobs = {4811, 4812, 4814, 4820, 4823, 4824}},
+        {Chance = 0.02, Mobs = {4819, 4822}},
+        {4821, 0.1},
+        {4825, 0.038},
+    }},
+    {IJDB.I[3413], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.04, Mobs = {4798, 4812, 4819, 4821}},
+        {Chance = 0.02, Mobs = {
+            4799, 4805, 4807, 4810, 4811, 4813, 4814, 4815, 4818, 4820, 4822, 4823,
+            4824, 62528, 62529,
+        }},
+        {Chance = 0.06, Mobs = {4809, 4827}},
+        {4825, 0.018},
+    }},
+    {IJDB.I[3417], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4798, 4805, 4807, 4809, 4811, 4813, 4815, 4818, 4821, 4823, 4824}},
+        {Chance = 0.04, Mobs = {4799, 4814, 4819, 62528, 62529}},
+        {Chance = 0.06, Mobs = {4810, 4812, 4827}},
+        {4820, 0.08},
+        {4825, 0.021},
+    }},
+    {IJDB.I[3415], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.04, Mobs = {4798, 4799, 4805, 4809, 4811, 4812, 4814, 4819, 4823, 62528, 62529}},
+        {Chance = 0.06, Mobs = {4807, 4821, 4822, 4824, 4827}},
+        {Chance = 0.02, Mobs = {4810, 4813, 4815, 4818, 4820}},
+        {4825, 0.031},
+    }},
+    {IJDB.I[2271], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.06, Mobs = {4798, 4819, 4822}},
+        {Chance = 0.04, Mobs = {4799, 4805, 4807, 4811, 4814, 4815, 4818, 4823, 4824, 62528, 62529}},
+        {Chance = 0.02, Mobs = {4809, 4810, 4812, 4813, 4821}},
+        {4820, 0.07},
+        {4825, 0.024},
+    }},
+}
+
 IJDB.DG.BFD = BFD

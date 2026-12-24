@@ -75,9 +75,7 @@ SFK.Bosses = {
             [1] = {IJDB.I[1292], DropChance = 33}, 
             [2] = {IJDB.I[6226], DropChance = 33}, 
             [3] = {IJDB.I[6633], DropChance = 33},
-            [4] = {IJDB.I[910083], DropChance = 100},
-            -- Stable loot is listed here for the Level One Lunatic challenge.
-            [5] = {IJDB.I[910082], DropChance = 20, Note = IJ_NOTES_UNSTABLELANTERN}
+            [4] = {IJDB.I[910083], DropChance = 100}
         }
     },
     [3] = {
@@ -321,6 +319,106 @@ SFK.Bosses = {
         }
     }
 }
+
+SFK.LootSources = {
+    [3849] = IJ_LOOT_CREATURE_3849,
+    [3850] = IJ_LOOT_CREATURE_3850,
+    [3851] = IJ_LOOT_CREATURE_3851,
+    [3853] = IJ_LOOT_CREATURE_3853,
+    [3854] = IJ_LOOT_CREATURE_3854,
+    [3855] = IJ_LOOT_CREATURE_3855,
+    [3857] = IJ_LOOT_CREATURE_3857,
+    [3859] = IJ_LOOT_CREATURE_3859,
+    [3861] = IJ_LOOT_CREATURE_3861,
+    [3862] = IJ_LOOT_CREATURE_3862,
+    [3863] = IJ_LOOT_CREATURE_3863,
+    [3864] = IJ_LOOT_CREATURE_3864,
+    [3865] = IJ_LOOT_CREATURE_3865,
+    [3866] = IJ_LOOT_CREATURE_3866,
+    [3868] = IJ_LOOT_CREATURE_3868,
+    [3873] = IJ_LOOT_CREATURE_3873,
+    [3875] = IJ_LOOT_CREATURE_3875,
+    [3877] = IJ_LOOT_CREATURE_3877,
+    [61970] = IJ_LOOT_CREATURE_61970,
+}
+
+SFK.Loot = {
+    {IJDB.I[910082], Source = IJ_LOOT_SOURCE_SFK_HORSES, DropChance = 20, Note = IJ_NOTES_UNSTABLELANTERN},
+    {IJDB.I[2292], Source = IJ_GUI_TRASH_MOBS, Sources = {{3859, 0.016}, {3863, 0.04}, {Chance = 0.02, Mobs = {3866, 3873, 3877, 61970}}}},
+    {IJDB.I[1489], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {3857, 3877, 61970}},
+        {3859, 0.016},
+        {3863, 0.021},
+        {3866, 0.0435},
+        {3868, 0.04},
+        {3873, 0.0069},
+    }},
+    {IJDB.I[1974], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {3851, 0.0048},
+        {3853, 0.014},
+        {3854, 0.0325},
+        {Chance = 0.06, Mobs = {3855, 3857, 3868}},
+        {3859, 0.0267},
+        {3861, 0.0076},
+        {3862, 0.0075},
+        {3863, 0.028},
+        {3864, 0.0546},
+        {3866, 0.0435},
+        {3873, 0.0069},
+        {3875, 0.04},
+        {Chance = 0.0298, Mobs = {3877, 61970}},
+    }},
+    {IJDB.I[2807], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {3853, 3854, 3855, 3857, 3866, 3868, 3873, 3875}},
+        {Chance = 0.04, Mobs = {3859, 3877, 61970}},
+        {3863, 0.06},
+        {3865, 0.08},
+    }},
+    {IJDB.I[1482], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {3855, 3857, 3875, 3877, 61970}},
+        {Chance = 0.04, Mobs = {3859, 3865}},
+        {Chance = 0.06, Mobs = {3863, 3873}},
+    }},
+    {IJDB.I[1935], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {3854, 0.015},
+        {Chance = 0.02, Mobs = {3855, 3857, 3865, 3875, 3877, 61970}},
+        {Chance = 0.04, Mobs = {3859, 3863, 3868, 3873}},
+        {3866, 0.08},
+    }},
+    {IJDB.I[1483], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.04, Mobs = {3850, 3859, 3861, 3868, 3877, 61970}},
+        {Chance = 0.02, Mobs = {3851, 3853, 3854, 3857, 3862, 3875}},
+        {3855, 0.06},
+        {Chance = 0.08, Mobs = {3863, 3866, 3873}},
+        {Chance = 0.12, Mobs = {3864, 3865}},
+    }},
+    {IJDB.I[1318], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {3853, 3854, 3855, 3857, 3864, 3875}},
+        {Chance = 0.04, Mobs = {3859, 3863, 3873, 3877, 61970}},
+        {3865, 0.03},
+        {3866, 0.12},
+        {3868, 0.06},
+    }},
+    {IJDB.I[3194], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.06, Mobs = {3849, 3866, 3873, 3877, 61970}},
+        {Chance = 0.02, Mobs = {3850, 3855, 3857, 3861, 3864, 3865}},
+        {Chance = 0.04, Mobs = {3851, 3853, 3859, 3862, 3863, 3875}},
+        {3854, 0.03},
+    }},
+    {IJDB.I[2205], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {3857, 3859, 3868, 3873, 3877, 61970}},
+        {3863, 0.04},
+        {3866, 0.06},
+    }},
+    {IJDB.I[1484], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {3851, 3853, 3861, 3862, 3863, 3864, 3865, 3877, 61970}},
+        {3854, 0.104},
+        {Chance = 0.04, Mobs = {3855, 3857, 3859, 3875}},
+        {3866, 0.08},
+        {3873, 0.06},
+    }},
+}
+
 SFK.Quests = {IJDB.Q[1098], IJDB.Q[1013], IJDB.Q[1014], IJDB.Q[1654], IJDB.Q[1740], IJDB.Q[60108], IJDB.Q[60109], IJDB.Q[40281], IJDB.Q[41366], IJDB.Q[41378], IJDB.Q[41381]}
 
 IJDB.DG.SFK = SFK

@@ -1235,4 +1235,46 @@ BWL.Bosses = {
 }
 BWL.Quests = {IJDB.Q[8730], IJDB.Q[7781], IJDB.Q[7783], IJDB.Q[8288], IJDB.Q[8620], IJDB.Q[40828], IJDB.Q[41067]}
 
+BWL.LootSources = {
+    [12457] = IJ_LOOT_CREATURE_12457,
+    [12459] = IJ_LOOT_CREATURE_12459,
+    [12460] = IJ_LOOT_CREATURE_12460,
+    [12461] = IJ_LOOT_CREATURE_12461,
+    [12463] = IJ_LOOT_CREATURE_12463,
+    [12464] = IJ_LOOT_CREATURE_12464,
+    [12465] = IJ_LOOT_CREATURE_12465,
+    [12467] = IJ_LOOT_CREATURE_12467,
+    [13996] = IJ_LOOT_CREATURE_13996,
+    [51233] = IJ_LOOT_CREATURE_51233,
+}
+
+local deathTalonLootSources = {
+    {Chance = 4, Mobs = {12463, 12464, 12465, 12467}},
+}
+
+local wyrmguardLootSources = {{12460, 5}}
+
+local spellbinderPackLootSources = {
+    {Chance = 2, Mobs = {12457, 12459, 51233, 12461}},
+}
+
+BWL.Loot = {
+    {IJDB.I[19436], Source = IJ_GUI_TRASH_MOBS, Sources = deathTalonLootSources},
+    {IJDB.I[19439], Sources = wyrmguardLootSources},
+    {IJDB.I[19437], Source = IJ_GUI_TRASH_MOBS, Sources = deathTalonLootSources},
+    {IJDB.I[19438], Sources = wyrmguardLootSources},
+    {IJDB.I[19434], Source = IJ_GUI_TRASH_MOBS, Sources = spellbinderPackLootSources},
+    {IJDB.I[19435], Source = IJ_GUI_TRASH_MOBS, Sources = spellbinderPackLootSources},
+    {IJDB.I[19362], Source = IJ_GUI_TRASH_MOBS, Sources = spellbinderPackLootSources},
+    {IJDB.I[19354], Sources = wyrmguardLootSources},
+    {IJDB.I[19358], Source = IJ_GUI_TRASH_MOBS, Sources = deathTalonLootSources},
+    {IJDB.I[18562], Sources = {{13996, 7.6811}}},
+    {IJDB.I[19183], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {12457, 88.66},
+        {Chance = 87.24, Mobs = {12459, 51233}},
+        {12461, 80.35},
+        {13996, 47.45},
+    }},
+}
+
 IJDB.R.BWL = BWL

@@ -600,4 +600,60 @@ ZF.Bosses = {
 }
 ZF.Quests = {IJDB.Q[2991], IJDB.Q[2936], IJDB.Q[3042], IJDB.Q[2865], IJDB.Q[2846], IJDB.Q[3527], IJDB.Q[2768], IJDB.Q[2770], IJDB.Q[40519], IJDB.Q[41811], IJDB.Q[40527]}
 
+ZF.LootSources = {
+    [5648] = IJ_LOOT_CREATURE_5648,
+    [5649] = IJ_LOOT_CREATURE_5649,
+    [5650] = IJ_LOOT_CREATURE_5650,
+    [7246] = IJ_LOOT_CREATURE_7246,
+    [7247] = IJ_LOOT_CREATURE_7247,
+    [7268] = IJ_LOOT_CREATURE_7268,
+    [7269] = IJ_LOOT_CREATURE_7269,
+    [7274] = IJ_LOOT_CREATURE_7274,
+    [7604] = IJ_LOOT_CREATURE_7604,
+    [7605] = IJ_LOOT_CREATURE_7605,
+    [7606] = IJ_LOOT_CREATURE_7606,
+    [7607] = IJ_LOOT_CREATURE_7607,
+    [7608] = IJ_LOOT_CREATURE_7608,
+    [7789] = IJ_LOOT_CREATURE_7789,
+    [7796] = IJ_LOOT_CREATURE_7796,
+    [7797] = IJ_LOOT_CREATURE_7797,
+    [8095] = IJ_LOOT_CREATURE_8095,
+    [8120] = IJ_LOOT_CREATURE_8120,
+    [62500] = IJ_LOOT_CREATURE_62500,
+}
+
+local sharedLootSources = {
+    [9512] = {{7274, 0.0935}, {7605, 0.06}, {7608, 0.0609}, {7797, 0.03}},
+}
+
+ZF.Loot = {
+    {IJDB.I[9512], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[9512]},
+    {IJDB.I[9484], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.01, Mobs = {
+            5648, 5649, 5650, 7246, 7247, 7268, 7269, 7274, 7604, 7605, 7606, 7607,
+            7608, 7797, 8095, 8120, 62500,
+        }},
+    }},
+    {IJDB.I[862], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[9512]},
+    {IJDB.I[6440], Source = IJ_GUI_TRASH_MOBS, Sources = {{7274, 0.0312}, {7797, 0.0467}}},
+    {IJDB.I[9483], Sources = {{7274, 0.02}}},
+    {IJDB.I[2040], Sources = {{7274, 0.0312}}},
+    {IJDB.I[5616], Source = IJ_GUI_TRASH_MOBS, Sources = {{Chance = 0.02, Mobs = {7274, 7604, 7606, 7608}}, {7797, 0.04}}},
+    {IJDB.I[9511], Source = IJ_GUI_TRASH_MOBS, Sources = {{7274, 0.04}, {7608, 0.18}, {7796, 0.02}, {7797, 0.08}}},
+    {IJDB.I[9481], Source = IJ_GUI_TRASH_MOBS, Sources = sharedLootSources[9512]},
+    {IJDB.I[9480], Source = IJ_GUI_TRASH_MOBS, Sources = {{Chance = 0.1, Mobs = {7274, 7796}}}},
+    {IJDB.I[9482], Source = IJ_GUI_TRASH_MOBS, Sources = {{7274, 0.04}, {Chance = 0.02, Mobs = {7604, 7606, 7796}}, {7605, 0.06}}},
+    {IJDB.I[9243], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {5648, 0.8289},
+        {5649, 0.7892},
+        {5650, 0.8741},
+        {Chance = 0.8586, Mobs = {7246, 62500}},
+        {7247, 0.9237},
+        {7274, 0.7167},
+        {7789, 2.48},
+        {7796, 0.6426},
+        {7797, 0.9799},
+    }},
+}
+
 IJDB.DG.ZF = ZF

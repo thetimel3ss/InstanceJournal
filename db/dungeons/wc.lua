@@ -378,4 +378,22 @@ WC.Bosses = {
 }
 WC.Quests = {IJDB.Q[1486], IJDB.Q[959], IJDB.Q[962], IJDB.Q[914], IJDB.Q[1491], IJDB.Q[1487], IJDB.Q[6981], IJDB.Q[60125], IJDB.Q[60124], IJDB.Q[41363], IJDB.Q[80312], IJDB.Q[41367]}
 
+WC.LootSources = {
+    [3840] = IJ_LOOT_CREATURE_3840,
+    [5048] = IJ_LOOT_CREATURE_5048,
+    [5755] = IJ_LOOT_CREATURE_5755,
+    [8886] = IJ_LOOT_CREATURE_8886,
+    [61966] = IJ_LOOT_CREATURE_61966,
+    [61967] = IJ_LOOT_CREATURE_61967,
+}
+
+WC.Loot = {
+    {IJDB.I[10413], Sources = {{3840, 2.34}}},
+    {IJDB.I[80807], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {3840, 5048, 5755}},
+        {8886, 0.01},
+        {Chance = 0.03, Mobs = {61966, 61967}},
+    }},
+}
+
 IJDB.DG.WC = WC

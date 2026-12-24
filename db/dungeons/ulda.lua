@@ -358,4 +358,176 @@ ULDA.Quests = {
     IJDB.Q[2204], IJDB.Q[17], IJDB.Q[2202], IJDB.Q[2342], IJDB.Q[1360], IJDB.Q[2278], IJDB.Q[1956], IJDB.Q[40131]
 }
 
+ULDA.LootSources = {
+    [4847] = IJ_LOOT_CREATURE_4847,
+    [4848] = IJ_LOOT_CREATURE_4848,
+    [4849] = IJ_LOOT_CREATURE_4849,
+    [4850] = IJ_LOOT_CREATURE_4850,
+    [4852] = IJ_LOOT_CREATURE_4852,
+    [4853] = IJ_LOOT_CREATURE_4853,
+    [4855] = IJ_LOOT_CREATURE_4855,
+    [4857] = IJ_LOOT_CREATURE_4857,
+    [4860] = IJ_LOOT_CREATURE_4860,
+    [4861] = IJ_LOOT_CREATURE_4861,
+    [4863] = IJ_LOOT_CREATURE_4863,
+    [7011] = IJ_LOOT_CREATURE_7011,
+    [7012] = IJ_LOOT_CREATURE_7012,
+    [7022] = IJ_LOOT_CREATURE_7022,
+    [7030] = IJ_LOOT_CREATURE_7030,
+    [7076] = IJ_LOOT_CREATURE_7076,
+    [7175] = IJ_LOOT_CREATURE_7175,
+    [7290] = IJ_LOOT_CREATURE_7290,
+    [7320] = IJ_LOOT_CREATURE_7320,
+    [7321] = IJ_LOOT_CREATURE_7321,
+    [7396] = IJ_LOOT_CREATURE_7396,
+    [10120] = IJ_LOOT_CREATURE_10120,
+}
+
+ULDA.Loot = {
+    {IJDB.I[9431], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4848, 4849, 4855, 7012, 7022, 7320}},
+        {4853, 0.0633},
+        {4860, 0.0105},
+        {7321, 0.0222},
+    }},
+    {IJDB.I[9429], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4848, 4855, 4857, 7012, 7290, 7320, 7321}},
+        {4849, 0.2},
+        {4853, 0.04},
+        {4860, 0.016},
+    }},
+    {IJDB.I[80810], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.01, Mobs = {4847, 4848, 4849, 4850, 4852, 4853, 4855, 4860, 7030, 7290, 7320, 7321}},
+        {4857, 0.02},
+        {Chance = 0.005, Mobs = {4861, 4863, 7022, 7175, 7396}},
+        {7011, 0.05},
+        {7076, 0.015},
+        {10120, 0.025},
+    }},
+    {IJDB.I[9420], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.1, Mobs = {4847, 4863}},
+        {Chance = 0.02, Mobs = {4848, 4850, 4852, 4855, 4857, 4861, 7030, 7290, 7320, 7321}},
+        {4849, 0.03},
+        {Chance = 0.04, Mobs = {4853, 7012, 7022}},
+        {4860, 0.022},
+    }},
+    {IJDB.I[9430], Source = IJ_GUI_TRASH_MOBS, Sources = {{Chance = 0.02, Mobs = {4849, 4853, 4855, 4857, 4860, 7320}}}},
+    {IJDB.I[9397], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4847, 4852, 4857, 4863, 7022, 7290}},
+        {4850, 0.0411},
+        {4853, 0.0158},
+        {Chance = 0.04, Mobs = {4855, 7320}},
+        {4860, 0.0209},
+        {4861, 0.0118},
+        {7012, 0.0145},
+        {7321, 0.06},
+    }},
+    {IJDB.I[9406], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {4847, 0.0527},
+        {4848, 0.03},
+        {Chance = 0.04, Mobs = {4850, 7290}},
+        {4852, 0.0245},
+        {Chance = 0.02, Mobs = {4853, 4855, 4857, 4860, 4863, 7321}},
+        {4861, 0.0118},
+        {7012, 0.0145},
+        {7022, 0.0213},
+        {7030, 0.0336},
+        {7320, 0.0223},
+    }},
+    {IJDB.I[9428], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {4847, 0.0263},
+        {4848, 0.0504},
+        {4850, 0.0137},
+        {4852, 0.014},
+        {Chance = 0.02, Mobs = {4853, 4855, 4860, 7022, 7030, 7290, 7321}},
+        {4861, 0.013},
+        {4863, 0.0207},
+        {7012, 0.06},
+        {7320, 0.0223},
+    }},
+    {IJDB.I[9432], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4847, 4850, 4853, 4855, 4857, 7012, 7022, 7320, 7321}},
+        {4849, 0.0493},
+        {4860, 0.0105},
+        {4861, 0.0118},
+        {4863, 0.0207},
+    }},
+    {IJDB.I[9396], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {4847, 0.03},
+        {Chance = 0.02, Mobs = {4848, 4850, 4855, 4860, 7022, 7290, 7320, 7321}},
+        {4852, 0.0105},
+        {4861, 0.0118},
+        {4863, 0.1242},
+        {7012, 0.06},
+        {7030, 0.04},
+    }},
+    {IJDB.I[9393], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {4847, 0.0263},
+        {4850, 0.04},
+        {Chance = 0.02, Mobs = {4852, 4853, 4855, 4857, 7012, 7022, 7030, 7290, 7320, 7321}},
+        {4860, 0.0105},
+        {4861, 0.0235},
+    }},
+    {IJDB.I[9381], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.04, Mobs = {4850, 4852, 4853}},
+        {Chance = 0.02, Mobs = {4855, 4861, 4863, 7012, 7022, 7030, 7320, 7321}},
+        {4860, 0.019},
+    }},
+    {IJDB.I[9426], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4848, 4850, 4852, 4853, 4857, 4860, 4861, 4863, 7022, 7320, 7321}},
+        {4855, 0.04},
+    }},
+    {IJDB.I[9422], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4849, 4853, 4855, 4860, 7012, 7022, 7290, 7320}},
+        {4857, 0.017},
+        {7321, 0.04},
+    }},
+    {IJDB.I[9465], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.04, Mobs = {4855, 7320}},
+        {Chance = 0.02, Mobs = {4860, 7290, 7321}},
+    }},
+    {IJDB.I[9384], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {
+            4847, 4848, 4849, 4853, 4855, 4857, 4861, 4863, 7012, 7022, 7030, 7290,
+            7320, 7321,
+        }},
+        {Chance = 0.04, Mobs = {4850, 4852}},
+        {4860, 0.013},
+    }},
+    {IJDB.I[9386], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4847, 4850, 4853, 4855, 4861, 4863, 7012, 7022, 7030, 7320, 7321}},
+        {Chance = 0.04, Mobs = {4852, 7290}},
+        {4860, 0.013},
+    }},
+    {IJDB.I[9427], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4847, 4850, 4853, 4855, 4857, 4860, 4861, 7022, 7320}},
+        {Chance = 0.04, Mobs = {4849, 7290, 7321}},
+    }},
+    {IJDB.I[9392], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {
+            4847, 4849, 4850, 4852, 4853, 4855, 4857, 4860, 4861, 4863, 7012, 7022,
+            7320, 7321,
+        }},
+        {7030, 0.06},
+        {7290, 0.04},
+    }},
+    {IJDB.I[9424], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {
+            4847, 4848, 4849, 4850, 4852, 4853, 4855, 4857, 4860, 4861, 4863, 7022,
+            7290, 7320, 7321,
+        }},
+        {7012, 0.04},
+    }},
+    {IJDB.I[9383], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4847, 4850, 4852, 4853, 4855, 4860, 4861, 7012, 7022, 7290, 7320, 7321}},
+    }},
+    {IJDB.I[9425], Source = IJ_GUI_TRASH_MOBS, Sources = {{Chance = 0.02, Mobs = {4848, 4855, 4860, 7012, 7320, 7321}}, {4853, 0.06}}},
+    {IJDB.I[9423], Source = IJ_GUI_TRASH_MOBS, Sources = {{Chance = 0.02, Mobs = {4855, 4857, 4860, 7320, 7321}}, {7290, 0.06}}},
+    {IJDB.I[9391], Source = IJ_GUI_TRASH_MOBS, Sources = {
+        {Chance = 0.02, Mobs = {4847, 4850, 4853, 4855, 4861, 7012, 7022, 7030, 7290, 7320, 7321}},
+        {4852, 0.04},
+        {4860, 0.013},
+    }},
+}
+
 IJDB.DG.ULDA = ULDA
