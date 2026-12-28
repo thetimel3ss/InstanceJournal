@@ -57,7 +57,7 @@ function IJ_PopulateQuickSearch(results)
                 iconPath = res.ability.Icon and ("Interface\\Icons\\" .. res.ability.Icon) or iconPath
             elseif res.type == "Quest" then
                 color = IJLib.Colors.Yellow.Hex
-                iconPath = "Interface\\GossipFrame\\AvailableQuestIcon"
+                iconPath = res.quest.Type == "SummoningGuide" and "Interface\\Icons\\INV_Misc_Book_09" or "Interface\\GossipFrame\\AvailableQuestIcon"
             end
 
             btn.icon:SetTexture(iconPath)
@@ -105,8 +105,10 @@ function IJ_HandleSearchResultClick(result)
                     return true
                 end
 
-                if q.RequiredQuests then
-                    if ExpandQuestPath(q.RequiredQuests, targetQuest, pathKey) then
+                local children = q.RelatedQuests or q.RequiredQuests
+
+                if children then
+                    if ExpandQuestPath(children, targetQuest, pathKey) then
                         IJ_ExpandedQuests = IJ_ExpandedQuests or {}
                         IJ_ExpandedQuests[pathKey] = true
 
@@ -268,8 +270,13 @@ function IJ_ShowAllSearchResults(results, query)
             descText = IJ_GUI_ABILITYUSEDBY .. res.boss.Name .. " (" .. res.instance.Name .. ")"
         elseif res.type == "Quest" then
             color = IJLib.Colors.Yellow.Hex
-            iconPath = "Interface\\GossipFrame\\AvailableQuestIcon"
-            descText = IJ_GUI_QUESTIN .. res.instance.Name
+            if res.quest.Type == "SummoningGuide" then
+                iconPath = "Interface\\Icons\\INV_Misc_Book_09"
+                descText = IJ_GUI_SUMMONING_GUIDE .. " (" .. res.instance.Name .. ")"
+            else
+                iconPath = "Interface\\GossipFrame\\AvailableQuestIcon"
+                descText = IJ_GUI_QUESTIN .. res.instance.Name
+            end
         end
 
         row.icon:SetTexture(iconPath)

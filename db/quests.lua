@@ -13264,125 +13264,114 @@ Q[41929] = {
     RewardExperience = 2300
 }
 
--- Synthetic quests group world boss summoning quests in the journal.
-Q["ostarius_summoning"] = {
+local guides = {}
+guides["ostarius_summoning"] = {
+    Type = "SummoningGuide",
     Id = "ostarius_summoning",
     Name = IJ_DB_RAID_WORLD_BOSS_NAME_80935,
     Objective = IJ_QUEST_OBJECTIVE_OSTARIUS_SUMMONING,
-    RequiredLevel = 58,
-    Level = 60,
     EndingPoints = Q[40107].StartingPoints,
-    RequiredQuests = {Q[40107], Q[40115]}
+    RelatedQuests = {Q[40107], Q[40115]}
 }
 
-Q["azuregos_summoning"] = {
+guides["azuregos_summoning"] = {
+    Type = "SummoningGuide",
     Id = "azuregos_summoning",
     Name = IJ_DB_RAID_WORLD_BOSS_NAME_6109,
     Objective = IJ_QUEST_OBJECTIVE_41935,
-    RequiredLevel = 60,
-    Level = 60,
     EndingPoints = Q[41935].EndingPoints,
-    RequiredQuests = {Q[41935]}
+    RelatedQuests = {Q[41935]}
 }
 
-Q["kazzak_summoning"] = {
+guides["kazzak_summoning"] = {
+    Type = "SummoningGuide",
     Id = "kazzak_summoning",
     Name = IJ_DB_RAID_WORLD_BOSS_NAME_12397,
     Objective = IJ_QUEST_OBJECTIVE_41936,
-    RequiredLevel = 60,
-    Level = 60,
     EndingPoints = Q[41936].EndingPoints,
-    RequiredQuests = {Q[41936]}
+    RelatedQuests = {Q[41936]}
 }
 
-Q["clackora_summoning"] = {
+guides["clackora_summoning"] = {
+    Type = "SummoningGuide",
     Id = "clackora_summoning",
     Name = IJ_DB_RAID_WORLD_BOSS_NAME_59963,
     Objective = IJ_QUEST_OBJECTIVE_CLACKORA_SUMMONING,
-    RequiredLevel = 58,
-    Level = 58,
     EndingPoints = Q[41345].EndingPoints,
-    RequiredQuests = {Q[41346], Q[41345]}
+    RelatedQuests = {Q[41346], Q[41345]}
 }
 
-Q["concavius_summoning"] = {
+guides["concavius_summoning"] = {
+    Type = "SummoningGuide",
     Id = "concavius_summoning",
     Name = IJ_DB_RAID_WORLD_BOSS_NAME_92213,
     Objective = IJ_DB_RAID_WORLD_BOSS_92213_ABILITY_EFFECT_summoning,
-    RequiredLevel = 60,
-    Level = 60,
     EndingPoints = Q[41929].EndingPoints,
-    RequiredQuests = {Q[41929]}
+    RelatedQuests = {Q[41929]}
 }
 
-Q["dark_reaver_summoning"] = {
+guides["dark_reaver_summoning"] = {
+    Type = "SummoningGuide",
     Id = "dark_reaver_summoning",
     Name = IJ_DB_RAID_WORLD_BOSS_NAME_80936,
     Objective = IJ_DB_RAID_WORLD_BOSS_80936_ABILITY_EFFECT_summoning,
-    RequiredLevel = 60,
-    Level = 60,
     EndingPoints = Q[41927].EndingPoints,
-    RequiredQuests = {Q[41927]}
+    RelatedQuests = {Q[41927]}
 }
 
-Q["nerubian_overseer_summoning"] = {
+guides["nerubian_overseer_summoning"] = {
+    Type = "SummoningGuide",
     Id = "nerubian_overseer_summoning",
     Name = IJ_DB_RAID_WORLD_BOSS_NAME_16184,
     Objective = IJ_DB_RAID_WORLD_BOSS_16184_ABILITY_EFFECT_summoning,
-    RequiredLevel = 60,
-    Level = 60,
     EndingPoints = Q[41928].EndingPoints,
-    RequiredQuests = {Q[41928]}
+    RelatedQuests = {Q[41928]}
 }
 
-Q["emeriss_summoning"] = {
+guides["emeriss_summoning"] = {
+    Type = "SummoningGuide",
     Id = "emeriss_summoning",
     Name = IJ_DB_RAID_WORLD_BOSS_NAME_14889,
     Objective = IJ_DB_RAID_WORLD_BOSS_14889_ABILITY_EFFECT_summoning,
-    RequiredLevel = 60,
-    Level = 60,
     EndingPoints = Q[41926].EndingPoints,
-    RequiredQuests = {Q[41926]}
+    RelatedQuests = {Q[41926]}
 }
 
-Q["lethon_summoning"] = {
+guides["lethon_summoning"] = {
+    Type = "SummoningGuide",
     Id = "lethon_summoning",
     Name = IJ_DB_RAID_WORLD_BOSS_NAME_14888,
     Objective = IJ_DB_RAID_WORLD_BOSS_14888_ABILITY_EFFECT_summoning,
-    RequiredLevel = 60,
-    Level = 60,
     EndingPoints = Q[41923].EndingPoints,
-    RequiredQuests = {Q[41923]}
+    RelatedQuests = {Q[41923]}
 }
 
-Q["taerar_summoning"] = {
+guides["taerar_summoning"] = {
+    Type = "SummoningGuide",
     Id = "taerar_summoning",
     Name = IJ_DB_RAID_WORLD_BOSS_NAME_14890,
     Objective = IJ_DB_RAID_WORLD_BOSS_14890_ABILITY_EFFECT_summoning,
-    RequiredLevel = 60,
-    Level = 60,
     EndingPoints = Q[41925].EndingPoints,
-    RequiredQuests = {Q[41925]}
+    RelatedQuests = {Q[41925]}
 }
 
-Q["ysondre_summoning"] = {
+guides["ysondre_summoning"] = {
+    Type = "SummoningGuide",
     Id = "ysondre_summoning",
     Name = IJ_DB_RAID_WORLD_BOSS_NAME_14887,
     Objective = IJ_DB_RAID_WORLD_BOSS_14887_ABILITY_EFFECT_summoning,
-    RequiredLevel = 60,
-    Level = 60,
     EndingPoints = Q[41924].EndingPoints,
-    RequiredQuests = {Q[41924]}
+    RelatedQuests = {Q[41924]}
 }
 
-Q["abyssal_council_summoning"] = {
+guides["abyssal_council_summoning"] = {
+    Type = "SummoningGuide",
     Id = "abyssal_council_summoning",
     Name = IJ_QUEST_NAME_ABYSSAL_COUNCIL_SUMMONING,
     Objective = IJ_QUEST_OBJECTIVE_ABYSSAL_COUNCIL_SUMMONING,
-    RequiredLevel = 60,
-    Level = 60,
     EndingPoints = {NPC[180466], NPC[180539], NPC[180559]},
-    RequiredQuests = {Q[8333], Q[8342]}
+    RelatedQuests = {Q[8333], Q[8342]}
 }
 
+IJDB.SummoningGuides = guides
 IJDB.Q = Q

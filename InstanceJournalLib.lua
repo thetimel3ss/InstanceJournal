@@ -790,8 +790,10 @@ function IJLib:Search(query)
                             table.insert(results, {type = "Quest", name = q.Name, quest = q, instance = inst})
                         end
 
-                        if q.RequiredQuests then
-                            searchQuests(q.RequiredQuests)
+                        local children = q.RelatedQuests or q.RequiredQuests
+
+                        if children then
+                            searchQuests(children)
                         end
                     end
                 end

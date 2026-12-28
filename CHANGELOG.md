@@ -4,6 +4,16 @@ All changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Added
+
+- Added taunt indicators for `Onyxia` and `Broodcommander Axelus`
+
+### Changed
+
+- Rendered the `Abyssal High Council` map marker from the in-game Greater Wind Stone model and added a bronze ring
+- Displayed world boss summoning guides separately from quest completion tracking
+- Shortened long source lists in the `Other Drops` drop chance tooltip, with the full list available by holding Shift
+
 ## [1.4.13] - 2026-12-24
 
 ### Added

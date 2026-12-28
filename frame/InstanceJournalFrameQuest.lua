@@ -116,7 +116,7 @@ local function IJ_NameHasDuplicatesInInstance(name, instance)
             if not visited[idStr] then
                 visited[idStr] = true
 
-                if q.Name == name then
+                if q.Type ~= "SummoningGuide" and q.Name == name then
                     count = count + 1
 
                     if count > 1 then
@@ -124,9 +124,7 @@ local function IJ_NameHasDuplicatesInInstance(name, instance)
                     end
                 end
 
-                if q.RequiredQuests then
-                    scan(q.RequiredQuests)
-                end
+                scan(q.RelatedQuests or q.RequiredQuests)
             end
         end
     end
@@ -137,6 +135,10 @@ local function IJ_NameHasDuplicatesInInstance(name, instance)
 end
 
 local function GetPlayerQuestStatus(quest, instance)
+    if quest.Type == "SummoningGuide" then
+        return "GUIDE"
+    end
+
     if not quest.Repeatable and quest.Id and IJ_CompletedQuestIds and IJ_CompletedQuestIds[quest.Id] then
         return "COMPLETE"
     end
@@ -766,10 +768,8 @@ local function IJ_SetExpandedRecursive(quest, state, pathKey)
 
     IJ_ExpandedQuests[pathKey] = state
 
-    if quest.RequiredQuests then
-        for _, rq in ipairs(quest.RequiredQuests) do
-            IJ_SetExpandedRecursive(rq, state, pathKey .. "_" .. tostring(rq.Id))
-        end
+    for _, rq in ipairs(quest.RelatedQuests or quest.RequiredQuests or {}) do
+        IJ_SetExpandedRecursive(rq, state, pathKey .. "_" .. tostring(rq.Id))
     end
 end
 
@@ -794,26 +794,20 @@ function IJ_PopulateQuestList(instance)
 
     local visibleQuests = {}
 
-    local function AddQuest(quest, depth, pathKey)
+    local function AddQuest(quest, depth, pathKey, inGuide)
         if not IJ_IsQuestEligible(quest) then
             return
         end
 
-        if depth > 0 and GetPlayerQuestStatus(quest, instance) == "COMPLETE" then
+        if depth > 0 and not inGuide and GetPlayerQuestStatus(quest, instance) == "COMPLETE" then
             return
         end
 
-        table.insert(visibleQuests, {quest = quest, depth = depth, pathKey = pathKey})
+        table.insert(visibleQuests, {quest = quest, depth = depth, pathKey = pathKey, inGuide = inGuide})
 
-        if quest.RequiredQuests and IJ_ExpandedQuests[pathKey] and GetPlayerQuestStatus(quest, instance) ~= "COMPLETE" then
-            local reqQuests = {}
-
-            for _, rq in ipairs(quest.RequiredQuests) do
-                table.insert(reqQuests, rq)
-            end
-
-            for _, rq in ipairs(reqQuests) do
-                AddQuest(rq, depth + 1, pathKey .. "_" .. tostring(rq.Id))
+        if IJ_ExpandedQuests[pathKey] and (inGuide or GetPlayerQuestStatus(quest, instance) ~= "COMPLETE") then
+            for _, rq in ipairs(quest.RelatedQuests or quest.RequiredQuests or {}) do
+                AddQuest(rq, depth + 1, pathKey .. "_" .. tostring(rq.Id), inGuide or quest.Type == "SummoningGuide")
             end
         end
     end
@@ -829,6 +823,7 @@ function IJ_PopulateQuestList(instance)
 
     for btnIndex, qNode in ipairs(visibleQuests) do
         local quest = qNode.quest
+        local isGuide = quest.Type == "SummoningGuide"
         local depth = qNode.depth
         local indent = depth * 12
 
@@ -885,8 +880,10 @@ function IJ_PopulateQuestList(instance)
             end)
 
             btn:SetScript("OnClick", function()
+                local guide = this.quest.Type == "SummoningGuide"
+
                 if arg1 == "RightButton" and IsControlKeyDown() then
-                    if not this.quest.Repeatable and not (IJ_CompletedQuestIds and IJ_CompletedQuestIds[this.quest.Id]) then
+                    if not guide and not this.quest.Repeatable and not (IJ_CompletedQuestIds and IJ_CompletedQuestIds[this.quest.Id]) then
                         StaticPopup_Show("IJ_CONFIRM_QUEST_COMPLETE", this.quest.Name, nil, this.quest.Id)
                     end
 
@@ -894,7 +891,7 @@ function IJ_PopulateQuestList(instance)
                 end
 
                 if arg1 == "LeftButton" then
-                    if IsShiftKeyDown() and ChatFrameEditBox:IsVisible() then
+                    if not guide and IsShiftKeyDown() and ChatFrameEditBox:IsVisible() then
                         local link = "|cff8080ff|Hquest:" .. this.quest.Id .. ":" .. this.quest.Level .. "|h[" .. this.quest.Name .. "]|h|r"
                         ChatFrameEditBox:Insert(link)
 
@@ -951,11 +948,12 @@ function IJ_PopulateQuestList(instance)
             end)
         end
 
+        local status = GetPlayerQuestStatus(quest, instance)
         local hasVisibleChildren = false
 
-        if quest.RequiredQuests and GetPlayerQuestStatus(quest, instance) ~= "COMPLETE" then
-            for _, rq in ipairs(quest.RequiredQuests) do
-                if IJ_IsQuestEligible(rq) and GetPlayerQuestStatus(rq, instance) ~= "COMPLETE" then
+        if qNode.inGuide or status ~= "COMPLETE" then
+            for _, rq in ipairs(quest.RelatedQuests or quest.RequiredQuests or {}) do
+                if IJ_IsQuestEligible(rq) and (isGuide or qNode.inGuide or GetPlayerQuestStatus(rq, instance) ~= "COMPLETE") then
                     hasVisibleChildren = true
 
                     break
@@ -974,11 +972,8 @@ function IJ_PopulateQuestList(instance)
         btn.title:SetPoint("LEFT", btn, "LEFT", titleXOffset, 0)
         btn.title:SetWidth((IJ_BOSS_LIST_W - 35) - titleXOffset - 5)
 
-        btn.title:SetText("[" .. quest.Level .. "] " .. quest.Name)
-
-        local status = GetPlayerQuestStatus(quest, instance)
-
-        local color = IJLib:GetQuestDifficultyColor(quest.Level)
+        local color = isGuide and IJLib.Colors.LightBlue or IJLib:GetQuestDifficultyColor(quest.Level)
+        btn.title:SetText(isGuide and quest.Name or ("[" .. quest.Level .. "] " .. quest.Name))
 
         if status == "COMPLETE" then
             color = IJLib.Colors.LightGreen
@@ -1013,7 +1008,10 @@ function IJ_PopulateQuestList(instance)
             end
         end
 
-        if playerLevel < quest.RequiredLevel then
+        if isGuide then
+            btn.statusIcon:SetTexture("Interface\\Icons\\INV_Misc_Book_09")
+            statusText = IJ_GUI_SUMMONING_GUIDE
+        elseif playerLevel < quest.RequiredLevel then
             btn.statusIcon:SetTexture("Interface\\Buttons\\UI-GroupLoot-Pass-Up")
             statusText = IJ_GUI_REQUIRESLEVEL .. " " .. quest.RequiredLevel
         elseif status == "COMPLETE" then
@@ -1094,36 +1092,7 @@ function IJ_PopulateQuestList(instance)
     end
 end
 
-function IJ_ShowQuestInfo(quest)
-    local infoChildren = {IJ_QuestInfoChild:GetChildren()}
-
-    for _, child in ipairs(infoChildren) do
-        if not string.find(child:GetName() or "", "IJ_QuestRewardBtn") then
-            child:Hide()
-        end
-    end
-
-    local mf = getglobal("IJ_QuestInfoMoneyFrame")
-
-    if mf then
-        mf:Hide()
-    end
-
-    local infoRegions = {IJ_QuestInfoChild:GetRegions()}
-
-    for _, region in ipairs(infoRegions) do
-        region:Hide()
-    end
-
-    local yOffset = -15
-
-    local title = IJ_QuestInfoChild:CreateFontString(nil, "OVERLAY", "IJ_QuestTitleFont")
-    title:SetPoint("TOPLEFT", IJ_QuestInfoChild, "TOPLEFT", 10, yOffset)
-    title:SetWidth(IJ_INFO_W - 30)
-    title:SetJustifyH("LEFT")
-    title:SetText(quest.Name)
-    yOffset = yOffset - title:GetHeight() - 10
-
+local function IJ_ShowQuestStatusIcons(quest)
     local manualIcon = getglobal("IJ_QuestManualCompleteIcon")
 
     if not manualIcon then
@@ -1181,6 +1150,41 @@ function IJ_ShowQuestInfo(quest)
         shareIcon:Show()
     else
         shareIcon:Hide()
+    end
+end
+
+function IJ_ShowQuestInfo(quest)
+    local infoChildren = {IJ_QuestInfoChild:GetChildren()}
+
+    for _, child in ipairs(infoChildren) do
+        if not string.find(child:GetName() or "", "IJ_QuestRewardBtn") then
+            child:Hide()
+        end
+    end
+
+    local mf = getglobal("IJ_QuestInfoMoneyFrame")
+
+    if mf then
+        mf:Hide()
+    end
+
+    local infoRegions = {IJ_QuestInfoChild:GetRegions()}
+
+    for _, region in ipairs(infoRegions) do
+        region:Hide()
+    end
+
+    local yOffset = -15
+
+    local title = IJ_QuestInfoChild:CreateFontString(nil, "OVERLAY", "IJ_QuestTitleFont")
+    title:SetPoint("TOPLEFT", IJ_QuestInfoChild, "TOPLEFT", 10, yOffset)
+    title:SetWidth(IJ_INFO_W - 30)
+    title:SetJustifyH("LEFT")
+    title:SetText(quest.Name)
+    yOffset = yOffset - title:GetHeight() - 10
+
+    if quest.Type ~= "SummoningGuide" then
+        IJ_ShowQuestStatusIcons(quest)
     end
 
     local objective = IJ_QuestInfoChild:CreateFontString(nil, "OVERLAY", "IJ_GameFontHighlight")

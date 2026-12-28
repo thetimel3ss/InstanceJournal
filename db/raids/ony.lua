@@ -33,26 +33,33 @@ ONY.Bosses = {
         MapCoordinateY = 76.6,
         Abilities = {
             [1] = {
+                Id = "tauntable",
+                Icon = "Spell_Nature_Reincarnation",
+                Name = IJ_GUI_TAUNTABLE,
+                Effect = IJ_GUI_TAUNTABLE_DESCRIPTION,
+                Flags = {IMAF.Tank}
+            },
+            [2] = {
                 Id = "36883", 
                 Icon = "Ability_ThunderClap", 
                 Name = IJ_DB_RAID_ONY_BOSS_axelus_ABILITY_NAME_36883, 
                 Effect = IJ_DB_RAID_ONY_BOSS_axelus_ABILITY_EFFECT_36883
             },
-            [2] = {
+            [3] = {
                 Id = "47403", 
                 Icon = "Ability_UpgradeMoonGlaive", 
                 Name = IJ_DB_RAID_ONY_BOSS_axelus_ABILITY_NAME_47403, 
                 Effect = IJ_DB_RAID_ONY_BOSS_axelus_ABILITY_EFFECT_47403, 
                 Flags = {IMAF.Heal}
             },
-            [3] = {
+            [4] = {
                 Id = "47404", 
                 Icon = "Ability_Warrior_WarCry", 
                 Name = IJ_DB_RAID_ONY_BOSS_axelus_ABILITY_NAME_47404, 
                 Effect = IJ_DB_RAID_ONY_BOSS_axelus_ABILITY_EFFECT_47404, 
                 Flags = {IMAF.Important}
             },
-            [4] = {
+            [5] = {
                 Id = "41537", 
                 Icon = "Spell_Fire_SoulBurn", 
                 Name = IJ_DB_RAID_ONY_BOSS_axelus_ABILITY_NAME_41537, 
@@ -82,14 +89,14 @@ ONY.Bosses = {
                     }
                 }
             },
-            [5] = {
+            [6] = {
                 Id = "47408", 
                 Icon = "INV_Banner_03", 
                 Name = IJ_DB_RAID_ONY_BOSS_axelus_ABILITY_NAME_47408, 
                 Effect = IJ_DB_RAID_ONY_BOSS_axelus_ABILITY_EFFECT_47408, 
                 Flags = {IMAF.Important}
             },
-            [6] = {
+            [7] = {
                 Id = "40068", 
                 Icon = "INV_Misc_Head_Dragon_Black", 
                 Name = IJ_DB_RAID_ONY_BOSS_axelus_ABILITY_NAME_40068, 
@@ -150,12 +157,19 @@ ONY.Bosses = {
         MapCoordinateY = 25.0,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "11262", 
                 Icon = "INV_Misc_Head_Dragon_Black", 
                 Name = IJ_DB_RAID_ONY_BOSS_10184_NAME_11262, 
                 Effect = IJ_DB_RAID_ONY_BOSS_10184_DESCRIPTION_11262
             },
-            [2] = {
+            [3] = {
                 Id = "onyxiastage1",
                 Name = IJ_DB_RAID_ONY_BOSS_10184_NAME_onyxiastage1,
                 Effect = IJ_DB_RAID_ONY_BOSS_10184_DESCRIPTION_onyxiastage1,
@@ -202,7 +216,7 @@ ONY.Bosses = {
                     }
                 }
             },
-            [3] = {
+            [4] = {
                 Id = "onyxiastage2",
                 Name = IJ_DB_RAID_ONY_BOSS_10184_NAME_onyxiastage2,
                 Effect = IJ_DB_RAID_ONY_BOSS_10184_DESCRIPTION_onyxiastage2,
@@ -274,7 +288,7 @@ ONY.Bosses = {
                     }
                 }
             },
-            [4] = {
+            [5] = {
                 Id = "onyxiastage3",
                 Name = IJ_DB_RAID_ONY_BOSS_10184_NAME_onyxiastage3,
                 Effect = IJ_DB_RAID_ONY_BOSS_10184_DESCRIPTION_onyxiastage3,

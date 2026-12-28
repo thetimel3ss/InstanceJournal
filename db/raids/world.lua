@@ -1309,25 +1309,25 @@ WORLD.Bosses = {
 }
 
 WORLD.Quests = {
-    IJDB.Q["azuregos_summoning"],
-    IJDB.Q["clackora_summoning"],
-    IJDB.Q["concavius_summoning"],
-    IJDB.Q["dark_reaver_summoning"],
-    IJDB.Q["kazzak_summoning"],
-    IJDB.Q["nerubian_overseer_summoning"],
-    IJDB.Q["ostarius_summoning"],
-    IJDB.Q["emeriss_summoning"],
-    IJDB.Q["lethon_summoning"],
-    IJDB.Q["taerar_summoning"],
-    IJDB.Q["ysondre_summoning"],
-    IJDB.Q["abyssal_council_summoning"]
+    IJDB.SummoningGuides["azuregos_summoning"],
+    IJDB.SummoningGuides["clackora_summoning"],
+    IJDB.SummoningGuides["concavius_summoning"],
+    IJDB.SummoningGuides["dark_reaver_summoning"],
+    IJDB.SummoningGuides["kazzak_summoning"],
+    IJDB.SummoningGuides["nerubian_overseer_summoning"],
+    IJDB.SummoningGuides["ostarius_summoning"],
+    IJDB.SummoningGuides["emeriss_summoning"],
+    IJDB.SummoningGuides["lethon_summoning"],
+    IJDB.SummoningGuides["taerar_summoning"],
+    IJDB.SummoningGuides["ysondre_summoning"],
+    IJDB.SummoningGuides["abyssal_council_summoning"]
 }
 
 WORLD.BossMapGroups = {
     {
-        Name = IJDB.Q["abyssal_council_summoning"].Name,
+        Name = IJDB.SummoningGuides["abyssal_council_summoning"].Name,
         Texture = IMP .. IMPR .. instanceMediaAcronym .. "abyssal-council-map",
-        Locations = IJDB.Q["abyssal_council_summoning"].EndingPoints,
+        Locations = IJDB.SummoningGuides["abyssal_council_summoning"].EndingPoints,
         BossIds = {"15205", "15204", "15203", "15305"}
     }
 }

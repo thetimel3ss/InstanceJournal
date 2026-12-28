@@ -16,6 +16,14 @@ local function IJ_BuildQuestIndex()
     IJ_QuestIndexBuilt = true
 
     local function register(quest, instKey)
+        if quest.Type == "SummoningGuide" then
+            for _, relatedQuest in ipairs(quest.RelatedQuests) do
+                register(relatedQuest, instKey)
+            end
+
+            return
+        end
+
         local idStr = quest.Id and tostring(quest.Id)
 
         if idStr then

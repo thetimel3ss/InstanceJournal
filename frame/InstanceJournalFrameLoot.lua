@@ -1,6 +1,45 @@
 local IJ_CacheTooltip = CreateFrame("GameTooltip", "IJ_CacheTooltip", UIParent, "GameTooltipTemplate")
 local IJ_CachedItems = {}
 
+local function IJ_ShowDropChanceTooltip(frame, showAllSources)
+    GameTooltip:SetOwner(frame, "ANCHOR_RIGHT")
+
+    if frame.dropSources then
+        GameTooltip:SetText(IJ_GUI_DROPCHANCE, 1, 1, 1)
+        local hasSummary = false
+
+        for _, source in ipairs(frame.dropSources) do
+            local line = (not showAllSources and source.Summary) or source.Name
+            hasSummary = hasSummary or source.Summary ~= nil
+
+            if source.Chance then
+                local color = IJLib:GetColorFromDropChance(source.Chance)
+                line = color.Hex .. source.Chance .. "%|r - " .. line
+            end
+
+            GameTooltip:AddLine(line, 1, 1, 1, true)
+        end
+
+        if hasSummary and not showAllSources then
+            GameTooltip:AddLine(IJ_GUI_LOOT_SHOW_ALL_SOURCES, 0.7, 0.7, 0.7, true)
+        end
+    elseif frame.dropChance then
+        local color = IJLib:GetColorFromDropChance(frame.dropChance)
+        GameTooltip:SetText(IJ_GUI_DROPCHANCE .. ": " .. color.Hex .. frame.dropChance .. "%|r", 1, 1, 1)
+    end
+
+    GameTooltip:Show()
+end
+
+local function IJ_UpdateDropChanceTooltip()
+    local showAllSources = IsShiftKeyDown()
+
+    if showAllSources ~= this.showAllSources then
+        this.showAllSources = showAllSources
+        IJ_ShowDropChanceTooltip(this, showAllSources)
+    end
+end
+
 local function IJ_PositionLootIndicators(row)
     local anchor = row.chanceFrame
     local extraWidth = 0
@@ -39,21 +78,21 @@ function IJ_PopulateLoot(data, isInstance, dungeonLootOnly)
     local baseLoot = {}
     local itemHash = {}
 
-    local function AddLootSource(entry, boss, origin, chance, originDetail)
+    local function AddLootSource(entry, boss, origin, chance, isGrouped, summary)
         local item = entry[1]
 
         if not item or (isInstance and not item.Id) then
             return
         end
 
-        local source = {Name = origin, Chance = chance or item.DropChance}
+        local source = {Name = origin, Chance = chance or item.DropChance, Summary = summary}
         local rowItem = isInstance and itemHash[item.Id]
 
         if rowItem then
-            rowItem.DropOrigin = rowItem.DropOrigin .. ", " .. (originDetail or origin)
+            rowItem.DropOrigin = rowItem.DropOrigin .. ", " .. origin
             rowItem.HasDungeonSource = rowItem.HasDungeonSource or not boss
             rowItem.HasDifferentDropChances = rowItem.HasDifferentDropChances or rowItem.DropChance ~= source.Chance
-            rowItem.HasGroupedSources = rowItem.HasGroupedSources or originDetail ~= nil
+            rowItem.HasGroupedSources = rowItem.HasGroupedSources or isGrouped
             rowItem.Note = rowItem.Note or entry.Note
             table.insert(rowItem.DropSources, source)
             return
@@ -72,11 +111,11 @@ function IJ_PopulateLoot(data, isInstance, dungeonLootOnly)
         end
 
         rowItem.DropChance = source.Chance
-        rowItem.DropOrigin = originDetail or origin
+        rowItem.DropOrigin = origin
         rowItem.DropSources = {source}
         rowItem.SourceBoss = boss
         rowItem.HasDungeonSource = not boss
-        rowItem.HasGroupedSources = originDetail ~= nil
+        rowItem.HasGroupedSources = isGrouped
         table.insert(baseLoot, rowItem)
 
         if isInstance then
@@ -88,7 +127,7 @@ function IJ_PopulateLoot(data, isInstance, dungeonLootOnly)
         for _, entry in ipairs(entries or {}) do
             if entry.Sources then
                 for _, source in ipairs(entry.Sources) do
-                    local name, chance, originDetail
+                    local name, chance, isGrouped, summary
 
                     if source.Mobs then
                         local mobNames = {}
@@ -97,9 +136,15 @@ function IJ_PopulateLoot(data, isInstance, dungeonLootOnly)
                             table.insert(mobNames, data.LootSources[id])
                         end
 
-                        name = string.format(IJ_GUI_LOOT_PER_MOB, table.getn(mobNames))
+                        name = table.concat(mobNames, ", ")
                         chance = source.Chance
-                        originDetail = table.concat(mobNames, ", ")
+                        local count = table.getn(mobNames)
+                        isGrouped = count > 1
+
+                        if isGrouped then
+                            local more = string.format(IJ_GUI_LOOT_MORE_SOURCES, count - 1)
+                            summary = mobNames[1] .. " " .. IJLib.Colors.MediumGray.Hex .. more .. "|r"
+                        end
                     else
                         name = data.LootSources[source[1]]
                         chance = source[2]
@@ -108,12 +153,12 @@ function IJ_PopulateLoot(data, isInstance, dungeonLootOnly)
                     if source.Skinning then
                         name = string.format(IJ_GUI_LOOT_SKINNING, name)
 
-                        if originDetail then
-                            originDetail = string.format(IJ_GUI_LOOT_SKINNING, originDetail)
+                        if summary then
+                            summary = string.format(IJ_GUI_LOOT_SKINNING, summary)
                         end
                     end
 
-                    AddLootSource(entry, boss, name, chance, originDetail)
+                    AddLootSource(entry, boss, name, chance, isGrouped, summary)
                 end
             else
                 local origin = entry.Source or (boss and boss.Name) or data.Name
@@ -272,34 +317,13 @@ function IJ_PopulateLoot(data, isInstance, dungeonLootOnly)
                     return
                 end
 
-                if this.dropSources then
-                    GameTooltip:SetOwner(this, "ANCHOR_RIGHT")
-                    GameTooltip:SetText(IJ_GUI_DROPCHANCE, 1, 1, 1)
-
-                    for _, source in ipairs(this.dropSources) do
-                        local line = source.Name
-
-                        if source.Chance then
-                            local color = IJLib:GetColorFromDropChance(source.Chance)
-                            line = line .. ": " .. color.Hex .. source.Chance .. "%|r"
-                        end
-
-                        GameTooltip:AddLine(line, 1, 1, 1, true)
-                    end
-
-                    GameTooltip:Show()
-                elseif this.dropChance then
-                    GameTooltip:SetOwner(this, "ANCHOR_RIGHT")
-
-                    local chanceColor = IJLib:GetColorFromDropChance(this.dropChance)
-                    local tooltipString = IJ_GUI_DROPCHANCE .. ": " .. chanceColor.Hex .. this.dropChance .. "%|r"
-
-                    GameTooltip:SetText(tooltipString, 1, 1, 1)
-                    GameTooltip:Show()
-                end
+                this.showAllSources = IsShiftKeyDown()
+                IJ_ShowDropChanceTooltip(this, this.showAllSources)
+                this:SetScript("OnUpdate", IJ_UpdateDropChanceTooltip)
             end)
 
             chanceFrame:SetScript("OnLeave", function()
+                this:SetScript("OnUpdate", nil)
                 GameTooltip:Hide()
             end)
 
