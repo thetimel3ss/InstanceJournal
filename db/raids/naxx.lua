@@ -65,13 +65,20 @@ NAXX.Bosses = {
         MapId = IZI.NAXX1,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "28308",
                 Icon = "Ability_CriticalStrike",
                 Name = IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_NAME_28308,
                 Effect = IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_EFFECT_28308,
                 Flags = {IMAF.Tank, IMAF.Deadly}
             },
-            [2] = {
+            [3] = {
                 Id = "28131",
                 Icon = "Spell_Shadow_UnholyFrenzy",
                 Name = IJ_DB_RAID_NAXX_BOSS_16028_ABILITY_NAME_28131,
@@ -102,6 +109,13 @@ NAXX.Bosses = {
         MapId = IZI.NAXX1,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "28169",
                 Icon = "Spell_Shadow_CallofBone",
                 Name = IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28169,
@@ -116,14 +130,14 @@ NAXX.Bosses = {
                     }
                 }
             },
-            [2] = {
+            [3] = {
                 Id = "28240",
                 Icon = "Spell_Nature_AbolishMagic",
                 Name = IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28240,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_EFFECT_28240,
                 Flags = {IMAF.Important}
             },
-            [3] = {
+            [4] = {
                 Id = "28157",
                 Icon = "Spell_Nature_CorrosiveBreath",
                 Name = IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28157,
@@ -138,7 +152,7 @@ NAXX.Bosses = {
                     }
                 }
             },
-            [4] = {
+            [5] = {
                 Id = "28137",
                 Icon = "Spell_Nature_CorrosiveBreath",
                 Name = IJ_DB_RAID_NAXX_BOSS_15931_ABILITY_NAME_28137,
@@ -168,26 +182,33 @@ NAXX.Bosses = {
         MapId = IZI.NAXX1,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "25646",
                 Icon = "Ability_CriticalStrike",
                 Name = IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_25646,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_25646,
                 Flags = {IMAF.Tank}
             },
-            [2] = {
+            [3] = {
                 Id = "28371",
                 Icon = "Ability_Druid_ChallangingRoar",
                 Name = IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_28371,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_28371,
                 Flags = {IMAF.Enrage, IMAF.Important}
             },
-            [3] = {
+            [4] = {
                 Id = "29685",
                 Icon = "Ability_Devour",
                 Name = IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_29685,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_EFFECT_29685
             },
-            [4] = {
+            [5] = {
                 Id = "zombiechow",
                 Icon = "Spell_Shadow_AnimateDead",
                 Name = IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_zombiechow,
@@ -202,7 +223,7 @@ NAXX.Bosses = {
                     }
                 }
             },
-            [5] = {
+            [6] = {
                 Id = "28374",
                 Icon = "Ability_Warrior_Execute",
                 Name = IJ_DB_RAID_NAXX_BOSS_15932_ABILITY_NAME_28374,
@@ -341,13 +362,20 @@ NAXX.Bosses = {
         MapId = IZI.NAXX1,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "28783",
                 Icon = "Ability_BackStab",
                 Name = IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28783,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28783,
                 Flags = {IMAF.Important}
             },
-            [2] = {
+            [3] = {
                 Id = "cryptguards",
                 Icon = "INV_Misc_MonsterClaw_03",
                 Name = IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_cryptguards,
@@ -382,14 +410,14 @@ NAXX.Bosses = {
                     }
                 }
             },
-            [3] = {
+            [4] = {
                 Id = "28864",
                 Icon = "Spell_Shadow_AnimateDead",
                 Name = IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28864,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_EFFECT_28864,
                 Flags = {IMAF.DPS}
             },
-            [4] = {
+            [5] = {
                 Id = "28785",
                 Icon = "Spell_Nature_InsectSwarm",
                 Name = IJ_DB_RAID_NAXX_BOSS_15956_ABILITY_NAME_28785,
@@ -421,26 +449,33 @@ NAXX.Bosses = {
         MapId = IZI.NAXX1,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "28794",
                 Icon = "Spell_Shadow_RainOfFire",
                 Name = IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28794,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28794
             },
-            [2] = {
+            [3] = {
                 Id = "28796",
                 Icon = "Spell_Nature_CorrosiveBreath",
                 Name = IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28796,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28796,
                 Flags = {IMAF.Poison}
             },
-            [3] = {
+            [4] = {
                 Id = "28798",
                 Icon = "Spell_Shadow_UnholyFrenzy",
                 Name = IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_28798,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_EFFECT_28798,
                 Flags = {IMAF.Enrage, IMAF.Tank}
             },
-            [4] = {
+            [5] = {
                 Id = "followers",
                 Icon = "Spell_Shadow_AnimateDead",
                 Name = IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_followers,
@@ -460,7 +495,7 @@ NAXX.Bosses = {
                     }
                 }
             },
-            [5] = {
+            [6] = {
                 Id = "worshippers",
                 Icon = "Spell_Shadow_Charm",
                 Name = IJ_DB_RAID_NAXX_BOSS_15953_ABILITY_NAME_worshippers,
@@ -500,41 +535,48 @@ NAXX.Bosses = {
         MapId = IZI.NAXX1,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "28622",
                 Icon = "Spell_Nature_Web",
                 Name = IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28622,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28622,
                 Flags = {IMAF.DPS, IMAF.Important}
             },
-            [2] = {
+            [3] = {
                 Id = "29484",
                 Icon = "Spell_Nature_Web",
                 Name = IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_29484,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_29484,
                 Flags = {IMAF.Important}
             },
-            [3] = {
+            [4] = {
                 Id = "28741",
                 Icon = "Spell_Nature_CorrosiveBreath",
                 Name = IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28741,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28741,
                 Flags = {IMAF.Tank}
             },
-            [4] = {
+            [5] = {
                 Id = "28776",
                 Icon = "Ability_Creature_Poison_03",
                 Name = IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28776,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28776,
                 Flags = {IMAF.Tank, IMAF.Poison}
             },
-            [5] = {
+            [6] = {
                 Id = "28747",
                 Icon = "Spell_Shadow_UnholyFrenzy",
                 Name = IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_28747,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_EFFECT_28747,
                 Flags = {IMAF.Tank, IMAF.Enrage}
             },
-            [6] = {
+            [7] = {
                 Id = "29434",
                 Icon = "INV_Misc_MonsterClaw_03",
                 Name = IJ_DB_RAID_NAXX_BOSS_15952_ABILITY_NAME_29434,
@@ -566,6 +608,13 @@ NAXX.Bosses = {
         MapId = IZI.NAXX1,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "29213",
                 Icon = "Spell_Shadow_CurseOfTounges",
                 Name = IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29213,
@@ -581,20 +630,20 @@ NAXX.Bosses = {
                     }
                 }
             },
-            [2] = {
+            [3] = {
                 Id = "29208",
                 Icon = "Spell_Arcane_Blink",
                 Name = IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29208,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29208,
                 Flags = {IMAF.Tank}
             },
-            [3] = {
+            [4] = {
                 Id = "29212",
                 Icon = "Spell_Shadow_Cripple",
                 Name = IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29212,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_EFFECT_29212
             },
-            [4] = {
+            [5] = {
                 Id = "29247",
                 Icon = "Spell_Shadow_AnimateDead",
                 Name = IJ_DB_RAID_NAXX_BOSS_15954_ABILITY_NAME_29247,
@@ -635,26 +684,33 @@ NAXX.Bosses = {
         MapId = IZI.NAXX1,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "29371",
                 Icon = "Spell_Nature_Earthquake",
                 Name = IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29371,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29371,
                 Flags = {IMAF.Deadly, IMAF.Important}
             },
-            [2] = {
+            [3] = {
                 Id = "29998",
                 Icon = "Ability_Creature_Disease_03",
                 Name = IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29998,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29998,
                 Flags = {IMAF.Disease}
             },
-            [3] = {
+            [4] = {
                 Id = "29310",
                 Icon = "Spell_Shadow_ManaBurn",
                 Name = IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_29310,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_EFFECT_29310
             },
-            [4] = {
+            [5] = {
                 Id = "30211",
                 Icon = "Spell_Arcane_Blink",
                 Name = IJ_DB_RAID_NAXX_BOSS_15936_ABILITY_NAME_30211,
@@ -685,32 +741,39 @@ NAXX.Bosses = {
         MapId = IZI.NAXX1,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "29194",
                 Icon = "Spell_Shadow_CurseOfTounges",
                 Name = IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29194,
                 Effect = IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29194,
                 Flags = {IMAF.Heal, IMAF.Important}
             },
-            [2] = {
+            [3] = {
                 Id = "29204",
                 Icon = "Spell_Shadow_NightOfTheDead",
                 Name = IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29204,
                 Effect = IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29204,
                 Flags = {IMAF.Heal, IMAF.Important}
             },
-            [3] = {
+            [4] = {
                 Id = "29865",
                 Icon = "Spell_Nature_AbolishMagic",
                 Name = IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29865,
                 Effect = IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_29865
             },
-            [4] = {
+            [5] = {
                 Id = "30281",
                 Icon = "Spell_Holy_RemoveCurse",
                 Name = IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_30281,
                 Effect = IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_EFFECT_30281
             },
-            [5] = {
+            [6] = {
                 Id = "29232",
                 Icon = "Spell_Nature_StrangleVines",
                 Name = IJ_DB_RAID_NAXX_BOSS_16011_ABILITY_NAME_29232,
@@ -1013,6 +1076,13 @@ NAXX.Bosses = {
         MapId = IZI.NAXX2,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "stageone",
                 Icon = "Spell_Frost_FreezingBreath",
                 Name = IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_stageone,
@@ -1047,14 +1117,14 @@ NAXX.Bosses = {
                     }
                 }
             },
-            [2] = {
+            [3] = {
                 Id = "28531",
                 Icon = "Spell_Frost_FrostNova",
                 Name = IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_28531,
                 Effect = IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_EFFECT_28531,
                 Flags = {IMAF.Heal}
             },
-            [3] = {
+            [4] = {
                 Id = "stagetwo",
                 Icon = "Spell_Frost_FreezingBreath",
                 Name = IJ_DB_RAID_NAXX_BOSS_15989_ABILITY_NAME_stagetwo,
@@ -1106,6 +1176,13 @@ NAXX.Bosses = {
         MapId = IZI.NAXX2,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "stageone",
                 Icon = "Spell_Shadow_AnimateDead",
                 Name = IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stageone,
@@ -1136,7 +1213,7 @@ NAXX.Bosses = {
                     }
                 }
             },
-            [2] = {
+            [3] = {
                 Id = "stagetwo",
                 Icon = "Spell_Frost_FrostBolt02",
                 Name = IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stagetwo,
@@ -1187,7 +1264,7 @@ NAXX.Bosses = {
                     }
                 }
             },
-            [3] = {
+            [4] = {
                 Id = "stagethree",
                 Icon = "INV_Misc_MonsterClaw_03",
                 Name = IJ_DB_RAID_NAXX_BOSS_15990_ABILITY_NAME_stagethree,

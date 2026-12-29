@@ -413,25 +413,32 @@ AQ40.Bosses = {
         MapId = IZI.AQ401,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "25991",
                 Icon = "Spell_Nature_CorrosiveBreath",
                 Name = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25991,
                 Effect = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25991,
                 Flags = {IMAF.Poison}
             },
-            [2] = {
+            [3] = {
                 Id = "25993",
                 Icon = "Spell_Nature_Acid_01",
                 Name = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25993,
                 Effect = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25993
             },
-            [3] = {
+            [4] = {
                 Id = "25989",
                 Icon = "Spell_Nature_AbolishMagic",
                 Name = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25989,
                 Effect = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_EFFECT_25989
             },
-            [4] = {
+            [5] = {
                 Id = "25937",
                 Icon = "Spell_Frost_FreezingBreath",
                 Name = IJ_DB_RAID_AQ40_BOSS_15299_ABILITY_NAME_25937,
@@ -480,41 +487,48 @@ AQ40.Bosses = {
         MapId = IZI.AQ401,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "26050",
                 Icon = "Spell_Nature_CorrosiveBreath",
                 Name = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26050,
                 Effect = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26050,
                 Flags = {IMAF.Tank, IMAF.Poison}
             },
-            [2] = {
+            [3] = {
                 Id = "26051",
                 Icon = "Ability_Druid_ChallangingRoar",
                 Name = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26051,
                 Effect = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26051,
                 Flags = {IMAF.Enrage, IMAF.Important}
             },
-            [3] = {
+            [4] = {
                 Id = "26053",
                 Icon = "Spell_Nature_CorrosiveBreath",
                 Name = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26053,
                 Effect = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26053,
                 Flags = {IMAF.Poison}
             },
-            [4] = {
+            [5] = {
                 Id = "26180",
                 Icon = "INV_Spear_02",
                 Name = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26180,
                 Effect = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26180,
                 Flags = {IMAF.Poison}
             },
-            [5] = {
+            [6] = {
                 Id = "26052",
                 Icon = "Spell_Nature_CorrosiveBreath",
                 Name = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26052,
                 Effect = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26052,
                 Flags = {IMAF.Poison}
             },
-            [6] = {
+            [7] = {
                 Id = "26068",
                 Icon = "Ability_Druid_ChallangingRoar",
                 Name = IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_NAME_26068,
@@ -553,20 +567,27 @@ AQ40.Bosses = {
         MapId = IZI.AQ401,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_tauntimmunity,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "800",
                 Icon = "Spell_Arcane_Blink",
                 Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_800,
                 Effect = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_800,
                 Flags = {IMAF.Tank, IMAF.Important}
             },
-            [2] = {
+            [3] = {
                 Id = "7393",
                 Icon = "Spell_Nature_HealingWaveGreater",
                 Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_7393,
                 Effect = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_7393,
                 Flags = {IMAF.Heal, IMAF.Important}
             },
-            [3] = {
+            [4] = {
                 Id = "veknilash",
                 Icon = "INV_Sword_59",
                 Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_veknilash,
@@ -588,7 +609,7 @@ AQ40.Bosses = {
                     }
                 }
             },
-            [4] = {
+            [5] = {
                 Id = "veklor",
                 Icon = "Spell_Shadow_ShadowBolt",
                 Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_veklor,
@@ -616,7 +637,7 @@ AQ40.Bosses = {
                     }
                 }
             },
-            [5] = {
+            [6] = {
                 Id = "qirajibugs",
                 Icon = "INV_Misc_MonsterClaw_03",
                 Name = IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_qirajibugs,
@@ -677,20 +698,27 @@ AQ40.Bosses = {
         MapId = IZI.AQ401,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "26103",
                 Icon = "Ability_Warrior_Cleave",
                 Name = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26103,
                 Effect = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26103,
                 Flags = {IMAF.Tank}
             },
-            [2] = {
+            [3] = {
                 Id = "26102",
                 Icon = "Spell_Nature_Cyclone",
                 Name = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26102,
                 Effect = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26102,
                 Flags = {IMAF.Important}
             },
-            [3] = {
+            [4] = {
                 Id = "26063",
                 Icon = "Spell_Nature_Earthquake",
                 Name = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26063,
@@ -705,7 +733,7 @@ AQ40.Bosses = {
                     }
                 }
             },
-            [4] = {
+            [5] = {
                 Id = "26617",
                 Icon = "Spell_Nature_Earthquake",
                 Name = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26617,
@@ -719,13 +747,13 @@ AQ40.Bosses = {
                     }
                 }
             },
-            [5] = {
+            [6] = {
                 Id = "26616",
                 Icon = "Ability_Throw",
                 Name = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26616,
                 Effect = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_EFFECT_26616
             },
-            [6] = {
+            [7] = {
                 Id = "26615",
                 Icon = "Ability_Druid_ChallangingRoar",
                 Name = IJ_DB_RAID_AQ40_BOSS_15517_ABILITY_NAME_26615,
@@ -777,27 +805,34 @@ AQ40.Bosses = {
                 Flags = {IMAF.Important},
                 SubAbilities = {
                     [1] = {
+                        Id = "tauntimmunity",
+                        Icon = "Ability_Warrior_WarCry",
+                        Name = IJ_GUI_TAUNT_IMMUNE,
+                        Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                        Flags = {IMAF.Tank, IMAF.Important}
+                    },
+                    [2] = {
                         Id = "26134",
                         Icon = "Spell_Nature_CallStorm",
                         Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26134,
                         Effect = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26134,
                         Flags = {IMAF.Deadly}
                     },
-                    [2] = {
+                    [3] = {
                         Id = "26029",
                         Icon = "Spell_Shadow_ShadowBolt",
                         Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26029,
                         Effect = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26029,
                         Flags = {IMAF.Deadly}
                     },
-                    [3] = {
+                    [4] = {
                         Id = "26143",
                         Icon = "Spell_Shadow_SiphonMana",
                         Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26143,
                         Effect = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26143,
                         Flags = {IMAF.Interruptible}
                     },
-                    [4] = {
+                    [5] = {
                         Id = "26141",
                         Icon = "Ability_ShockWave",
                         Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26141,
@@ -813,19 +848,26 @@ AQ40.Bosses = {
                 Flags = {IMAF.Important},
                 SubAbilities = {
                     [1] = {
+                        Id = "stagetwotauntimmunity",
+                        Icon = "Ability_Warrior_WarCry",
+                        Name = IJ_GUI_TAUNT_IMMUNE,
+                        Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                        Flags = {IMAF.Tank, IMAF.Important}
+                    },
+                    [2] = {
                         Id = "26156",
                         Icon = "Spell_Nature_StoneClawTotem",
                         Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26156,
                         Effect = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_26156,
                         Flags = {IMAF.Important}
                     },
-                    [2] = {
+                    [3] = {
                         Id = "6524",
                         Icon = "Spell_Nature_Earthquake",
                         Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_6524,
                         Effect = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_EFFECT_6524
                     },
-                    [3] = {
+                    [4] = {
                         Id = "26332",
                         Icon = "INV_Misc_Eye_01",
                         Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26332,
@@ -839,7 +881,7 @@ AQ40.Bosses = {
                             }
                         }
                     },
-                    [4] = {
+                    [5] = {
                         Id = "26235",
                         Icon = "Spell_Shadow_MindSteal",
                         Name = IJ_DB_RAID_AQ40_BOSS_15727_ABILITY_NAME_26235,

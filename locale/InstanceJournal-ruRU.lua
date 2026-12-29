@@ -126,8 +126,6 @@ if GetLocale() == "ruRU" then
     IJ_GUI_SUMMONING_GUIDE = "Руководство по призыву"
     IJ_GUI_TAUNT_IMMUNE = "Иммунитет к провокациям"
     IJ_GUI_TAUNT_IMMUNE_DESCRIPTION = "Этот босс невосприимчив к провокациям."
-    IJ_GUI_TAUNTABLE = "Поддаётся провокации"
-    IJ_GUI_TAUNTABLE_DESCRIPTION = "На этого босса действуют провокации."
     IJ_GUI_REQUIREDCHALLENGE = "Требуемое испытание"
     IJ_GUI_NOTE = "Заметка"
     IJ_GUI_REQUIRESHARDMODE = "Только сложный режим"
@@ -4725,6 +4723,7 @@ if GetLocale() == "ruRU" then
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_avoiddispels = "Не рассеивать"
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_avoiddispels =
         "Не снимайте Лихорадку снов, Распад разума святилища, Погибель Эраникуса и Изумрудную гниль. Снятие этих эффектов усыпляет цель или накладывает новый отрицательный эффект."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_tauntimmunity = "Становится невосприимчивым к провокациям, когда принимает облик дракона примерно при 90% здоровья."
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_24839 = "Кислотное дыхание"
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_24839 =
         "Извергает кислоту конусом перед Сольнием и наносит разовый и периодический урон от сил природы. Разверните Сольния в сторону от рейда."
@@ -5661,6 +5660,7 @@ if GetLocale() == "ruRU" then
     IJ_DB_RAID_AQ40_BOSS_NAME_15276 = "Императоры-близнецы"
     IJ_DB_RAID_AQ40_BOSS_STORY_15276 =
         "Умные братья Век'лор и Век'нилаш известны как Императоры-близнецы. Они правят киражами из святилища своего храма."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_tauntimmunity = "Оба императора невосприимчивы к провокациям."
     IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_800 = "Телепортация близнецов"
     IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_800 =
         "Императоры меняются местами. Танкам следует оставаться на назначенных сторонах и набирать угрозу на императоре, который там появится."
@@ -9688,6 +9688,7 @@ if GetLocale() == "ruRU" then
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37087 = "Рёв ужаса"
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37087 =
         "Урсол обращает врагов в бегство и наносит периодический урон. В начале применения ненадолго коснитесь Лужи кошмаров и сразу выйдите."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_tauntimmunity = "В этой переходной фазе Урсол невосприимчив к провокациям."
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37088 = "Присутствие дикого бога"
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37088 =
         "Примерно на 30% здоровья Урсол становится неуязвимым и перестаёт атаковать. Переключитесь на появляющихся медведей ужаса. Разворачивайте их от рейда и добейте оставшихся, когда Урсол снова станет уязвим."

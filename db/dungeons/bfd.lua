@@ -275,13 +275,20 @@ BFD.Bosses = {
         MapCoordinateY = 91.1,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "3815",
                 Icon = "Spell_Nature_Regenerate",
                 Name = IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3815,
                 Effect = IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_EFFECT_3815,
                 Flags = {IMAF.Poison}
             },
-            [2] = {
+            [3] = {
                 Id = "3490",
                 Icon = "Spell_Shadow_UnholyFrenzy",
                 Name = IJ_DB_DUNGEON_BFD_BOSS_4829_ABILITY_NAME_3490,

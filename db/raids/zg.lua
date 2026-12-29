@@ -563,6 +563,13 @@ ZG.Bosses = {
                 Icon = "INV_Misc_Head_Troll_01",
                 SubAbilities = {
                     [1] = {
+                        Id = "tauntimmunity",
+                        Icon = "Ability_Warrior_WarCry",
+                        Name = IJ_GUI_TAUNT_IMMUNE,
+                        Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                        Flags = {IMAF.Tank, IMAF.Important}
+                    },
+                    [2] = {
                         Id = "24646",
                         Icon = "Ability_Creature_Cursed_05",
                         Name = IJ_DB_RAID_ZG_BOSS_15082_ABILITY_NAME_24646,
@@ -577,13 +584,13 @@ ZG.Bosses = {
                             }
                         }
                     },
-                    [2] = {
+                    [3] = {
                         Id = "6524", 
                         Icon = "Spell_Nature_Earthquake", 
                         Name = IJ_DB_RAID_ZG_BOSS_15082_ABILITY_NAME_6524, 
                         Effect = IJ_DB_RAID_ZG_BOSS_15082_ABILITY_EFFECT_6524
                     },
-                    [3] = {
+                    [4] = {
                         Id = "24648",
                         Icon = "Spell_Nature_StrangleVines",
                         Name = IJ_DB_RAID_ZG_BOSS_15082_ABILITY_NAME_24648,
@@ -1069,25 +1076,32 @@ ZG.Bosses = {
         MapCoordinateY = 24.9,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "24306", 
                 Icon = "Spell_Shadow_UnholyFrenzy", 
                 Name = IJ_DB_RAID_ZG_BOSS_11380_ABILITY_NAME_24306, 
                 Effect = IJ_DB_RAID_ZG_BOSS_11380_ABILITY_EFFECT_24306, 
                 Flags = {IMAF.Curse}
             },
-            [2] = {
+            [3] = {
                 Id = "17172", 
                 Icon = "Spell_Shaman_Hex", 
                 Name = IJ_DB_RAID_ZG_BOSS_11380_ABILITY_NAME_17172, 
                 Effect = IJ_DB_RAID_ZG_BOSS_11380_ABILITY_EFFECT_17172, 
                 Flags = {IMAF.Magic}
             },
-            [3] = {
+            [4] = {
                 Id = "24466", 
                 Name = IJ_DB_RAID_ZG_BOSS_11380_ABILITY_NAME_24466, 
                 Effect = IJ_DB_RAID_ZG_BOSS_11380_ABILITY_EFFECT_24466
             },
-            [4] = {
+            [5] = {
                 Id = "jindoadds",
                 Name = IJ_DB_RAID_ZG_BOSS_11380_ABILITY_NAME_jindoadds,
                 Effect = IJ_DB_RAID_ZG_BOSS_11380_ABILITY_EFFECT_jindoadds,
@@ -1172,6 +1186,13 @@ ZG.Bosses = {
         MapCoordinateY = 39.8,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "11357",
                 Icon = "Ability_Hunter_Pet_WindSerpent",
                 Name = IJ_DB_RAID_ZG_BOSS_14834_ABILITY_NAME_11357,
@@ -1199,13 +1220,13 @@ ZG.Bosses = {
                     }
                 }
             },
-            [2] = {
+            [3] = {
                 Id = "24324", 
                 Icon = "Spell_Shadow_LifeDrain", 
                 Name = IJ_DB_RAID_ZG_BOSS_14834_ABILITY_NAME_24324, 
                 Effect = IJ_DB_RAID_ZG_BOSS_14834_ABILITY_EFFECT_24324
             },
-            [3] = {
+            [4] = {
                 Id = "hakkaraspects",
                 Name = IJ_DB_RAID_ZG_BOSS_14834_ABILITY_NAME_hakkaraspects,
                 Effect = IJ_DB_RAID_ZG_BOSS_14834_ABILITY_EFFECT_hakkaraspects,
@@ -1243,19 +1264,19 @@ ZG.Bosses = {
                     }
                 }
             },
-            [4] = {
+            [5] = {
                 Id = "24327", 
                 Icon = "Spell_Shadow_ShadowWordDominate", 
                 Name = IJ_DB_RAID_ZG_BOSS_14834_ABILITY_NAME_24327, 
                 Effect = IJ_DB_RAID_ZG_BOSS_14834_ABILITY_EFFECT_24327
             },
-            [5] = {
+            [6] = {
                 Id = "24328", 
                 Icon = "Spell_Shadow_CorpseExplode", 
                 Name = IJ_DB_RAID_ZG_BOSS_14834_ABILITY_NAME_24328, 
                 Effect = IJ_DB_RAID_ZG_BOSS_14834_ABILITY_EFFECT_24328
             },
-            [6] = {
+            [7] = {
                 Id = "hakkarenrage",
                 Icon = "Ability_Warrior_BattleShout",
                 Name = IJ_DB_RAID_ZG_BOSS_14834_ABILITY_NAME_hakkarenrage,

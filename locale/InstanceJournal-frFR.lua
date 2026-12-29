@@ -126,8 +126,6 @@ if GetLocale() == "frFR" then
     IJ_GUI_SUMMONING_GUIDE = "Guide d’invocation"
     IJ_GUI_TAUNT_IMMUNE = "Insensible aux provocations"
     IJ_GUI_TAUNT_IMMUNE_DESCRIPTION = "Ce boss est insensible aux provocations."
-    IJ_GUI_TAUNTABLE = "Sensible aux provocations"
-    IJ_GUI_TAUNTABLE_DESCRIPTION = "Les provocations fonctionnent sur ce boss."
     IJ_GUI_REQUIREDCHALLENGE = "Défi requis"
     IJ_GUI_NOTE = "Note"
     IJ_GUI_REQUIRESHARDMODE = "Mode difficile uniquement"
@@ -4692,6 +4690,7 @@ if GetLocale() == "frFR" then
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_avoiddispels = "Ne pas dissiper"
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_avoiddispels =
         "Ne dissipez pas Fièvre onirique, Déclin mental du sanctuaire, Fléau d'Eranikus ni Pourriture d'émeraude. Leur retrait endort la cible ou applique un autre effet néfaste."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_tauntimmunity = "Devient insensible aux provocations lorsqu’il prend sa forme de dragon, vers 90 % de points de vie."
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_24839 = "Souffle acide"
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_24839 =
         "Projette de l'acide dans un cône frontal et inflige des dégâts de Nature à l'impact puis sur la durée. Orientez Solnius dos au raid."
@@ -5622,6 +5621,7 @@ if GetLocale() == "frFR" then
         "Vers 30 % de ses points de vie, Huhuran devient folle furieuse. Préparez-vous à des dégâts de Nature soutenus en fin de combat."
     IJ_DB_RAID_AQ40_BOSS_NAME_15276 = "Les empereurs jumeaux"
     IJ_DB_RAID_AQ40_BOSS_STORY_15276 = "Les frères intelligents Vek'lor et Vek'nilash sont connus sous le nom d'Empereurs Jumeaux. Ils règnent sur les qiraji depuis le sanctuaire de leur temple."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_tauntimmunity = "Les deux empereurs sont insensibles aux provocations."
     IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_800 = "Téléportation des jumeaux"
     IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_800 =
         "Les empereurs échangent leurs positions. Chaque tank reste du côté qui lui est assigné et prend l'aggro de l'empereur qui s'y présente."
@@ -9422,6 +9422,7 @@ if GetLocale() == "frFR" then
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37087 = "Rugissement de terreur"
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37087 =
         "Le rugissement d'Ursol terrifie les ennemis et inflige des dégâts sur la durée. Touchez brièvement une Flaque de cauchemars au début de l'incantation, puis ressortez."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_tauntimmunity = "Ursol est insensible aux provocations pendant cette transition."
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37088 = "Présence du dieu sauvage"
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37088 =
         "Vers 30 % de vie, Ursol devient insensible et cesse d'attaquer. Passez sur les horreurs ursines à leur arrivée. Orientez-les dos au raid et finissez les survivants lorsqu'Ursol redevient vulnérable."

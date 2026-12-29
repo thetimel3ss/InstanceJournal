@@ -129,8 +129,6 @@ if GetLocale() == "zhCN" then
     IJ_GUI_SUMMONING_GUIDE = "召唤指南"
     IJ_GUI_TAUNT_IMMUNE = "免疫嘲讽"
     IJ_GUI_TAUNT_IMMUNE_DESCRIPTION = "该首领免疫嘲讽效果。"
-    IJ_GUI_TAUNTABLE = "可被嘲讽"
-    IJ_GUI_TAUNTABLE_DESCRIPTION = "该首领可以被嘲讽。"
     IJ_GUI_REQUIREDCHALLENGE = "需要挑战"
     IJ_GUI_NOTE = "备注"
     IJ_GUI_REQUIRESHARDMODE = "仅限困难模式"
@@ -6712,6 +6710,7 @@ if GetLocale() == "zhCN" then
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_avoiddispels = "请勿驱散"
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_avoiddispels =
         "不要驱散梦热、圣殿心智衰退、伊兰尼库斯之灾或翡翠腐烂。移除这些减益会使目标沉睡或施加新的减益。"
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_tauntimmunity = "生命值降至约90%时变为巨龙形态，并免疫嘲讽。"
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_24839 = "酸液吐息"
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_24839 =
         "向正面锥形范围喷吐酸液，造成即时及持续自然伤害。让索尔纽斯背对团队。"
@@ -8129,6 +8128,7 @@ if GetLocale() == "zhCN" then
         "哈霍兰在生命值约为30%时进入狂暴。为战斗最后阶段的持续自然伤害做好准备。"
     IJ_DB_RAID_AQ40_BOSS_NAME_15276 = "双子皇帝"
     IJ_DB_RAID_AQ40_BOSS_STORY_15276 = "聪明的维克洛尔和维克尼拉斯兄弟被称为“双子皇帝”。他们在其神庙的圣殿中统治其拉人。"
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_tauntimmunity = "两位皇帝均免疫嘲讽。"
     IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_800 = "双子传送"
     IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_800 =
         "两位皇帝交换位置。坦克应留在各自负责的一侧，并对传送过来的皇帝建立仇恨。"
@@ -9755,6 +9755,7 @@ if GetLocale() == "zhCN" then
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37087 = "恐惧怒吼"
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37087 =
         "乌索尔的怒吼恐惧敌人并造成持续伤害。开始读条时短暂踏入梦魇之池，随后离开。"
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_tauntimmunity = "乌索尔在此过渡阶段免疫嘲讽。"
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37088 = "荒野之神降临"
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37088 =
         "乌索尔在约30%生命值时免疫并停止攻击。转火陆续出现的乌萨恐熊，让它们背对团队。乌索尔恢复可攻击后清掉剩余的恐熊。"

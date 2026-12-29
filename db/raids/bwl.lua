@@ -167,26 +167,33 @@ BWL.Bosses = {
                 Effect = IJ_DB_RAID_BWL_BOSS_12435_ABILITY_EFFECT_combat,
                 SubAbilities = {
                     [1] = {
+                        Id = "tauntimmunity",
+                        Icon = "Ability_Warrior_WarCry",
+                        Name = IJ_GUI_TAUNT_IMMUNE,
+                        Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                        Flags = {IMAF.Tank, IMAF.Important}
+                    },
+                    [2] = {
                         Id = "23040", 
                         Icon = "Spell_Fire_Fire", 
                         Name = IJ_DB_RAID_BWL_BOSS_12435_ABILITY_NAME_23040, 
                         Effect = IJ_DB_RAID_BWL_BOSS_12435_ABILITY_EFFECT_23040, 
                         Flags = {IMAF.Important}
                     },
-                    [2] = {
+                    [3] = {
                         Id = "19632", 
                         Icon = "Ability_Warrior_Cleave", 
                         Name = IJ_DB_RAID_BWL_BOSS_12435_ABILITY_NAME_19632, 
                         Effect = IJ_DB_RAID_BWL_BOSS_12435_ABILITY_EFFECT_19632, 
                         Flags = {IMAF.Tank}
                     },
-                    [3] = {
+                    [4] = {
                         Id = "22425", 
                         Icon = "Spell_Fire_FlameBolt", 
                         Name = IJ_DB_RAID_BWL_BOSS_12435_ABILITY_NAME_22425, 
                         Effect = IJ_DB_RAID_BWL_BOSS_12435_ABILITY_EFFECT_22425
                     },
-                    [4] = {
+                    [5] = {
                         Id = "23023",
                         Icon = "Spell_Fire_Incinerate",
                         Name = IJ_DB_RAID_BWL_BOSS_12435_ABILITY_NAME_23023,
@@ -201,7 +208,7 @@ BWL.Bosses = {
                             }
                         }
                     },
-                    [5] = {
+                    [6] = {
                         Id = "24375", 
                         Icon = "Ability_WarStomp", 
                         Name = IJ_DB_RAID_BWL_BOSS_12435_ABILITY_NAME_24375, 
@@ -240,20 +247,27 @@ BWL.Bosses = {
         MapIsBelow = true,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "23513", 
                 Icon = "Spell_Fire_LavaSpawn", 
                 Name = IJ_DB_RAID_BWL_BOSS_13020_ABILITY_NAME_23513, 
                 Effect = IJ_DB_RAID_BWL_BOSS_13020_ABILITY_EFFECT_23513, 
                 Flags = {IMAF.Important}
             },
-            [2] = {
+            [3] = {
                 Id = "52755", 
                 Icon = "Ability_Mage_Firestarter", 
                 Name = IJ_DB_RAID_BWL_BOSS_13020_ABILITY_NAME_52755, 
                 Effect = IJ_DB_RAID_BWL_BOSS_13020_ABILITY_EFFECT_52755, 
                 Flags = {IMAF.Heal}
             },
-            [3] = {
+            [4] = {
                 Id = "23620", 
                 Icon = "INV_Gauntlets_03", 
                 Name = IJ_DB_RAID_BWL_BOSS_13020_ABILITY_NAME_23620, 
@@ -269,28 +283,28 @@ BWL.Bosses = {
                     }
                 }
             },
-            [4] = {
+            [5] = {
                 Id = "23461", 
                 Icon = "Spell_Fire_Fire", 
                 Name = IJ_DB_RAID_BWL_BOSS_13020_ABILITY_NAME_23461, 
                 Effect = IJ_DB_RAID_BWL_BOSS_13020_ABILITY_EFFECT_23461, 
                 Flags = {IMAF.Tank, IMAF.Heal}
             },
-            [5] = {
+            [6] = {
                 Id = "23462", 
                 Icon = "Spell_Fire_SealOfFire", 
                 Name = IJ_DB_RAID_BWL_BOSS_13020_ABILITY_NAME_23462, 
                 Effect = IJ_DB_RAID_BWL_BOSS_13020_ABILITY_EFFECT_23462, 
                 Flags = {IMAF.Heal}
             },
-            [6] = {
+            [7] = {
                 Id = "19983", 
                 Icon = "Ability_Warrior_Cleave", 
                 Name = IJ_DB_RAID_BWL_BOSS_13020_ABILITY_NAME_19983, 
                 Effect = IJ_DB_RAID_BWL_BOSS_13020_ABILITY_EFFECT_19983, 
                 Flags = {IMAF.Tank}
             },
-            [7] = {
+            [8] = {
                 Id = "15847", 
                 Icon = "INV_Misc_MonsterScales_05", 
                 Name = IJ_DB_RAID_BWL_BOSS_13020_ABILITY_NAME_15847, 
@@ -325,33 +339,40 @@ BWL.Bosses = {
         MapCoordinateY = 66.3,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "15284", 
                 Icon = "Ability_Warrior_Cleave", 
                 Name = IJ_DB_RAID_BWL_BOSS_12017_ABILITY_NAME_15284, 
                 Effect = IJ_DB_RAID_BWL_BOSS_12017_ABILITY_EFFECT_15284, 
                 Flags = {IMAF.Tank}
             },
-            [2] = {
+            [3] = {
                 Id = "23331", 
                 Icon = "Spell_Holy_Excorcism_02", 
                 Name = IJ_DB_RAID_BWL_BOSS_12017_ABILITY_NAME_23331, 
                 Effect = IJ_DB_RAID_BWL_BOSS_12017_ABILITY_EFFECT_23331
             },
-            [3] = {
+            [4] = {
                 Id = "18670", 
                 Icon = "INV_Gauntlets_05", 
                 Name = IJ_DB_RAID_BWL_BOSS_12017_ABILITY_NAME_18670, 
                 Effect = IJ_DB_RAID_BWL_BOSS_12017_ABILITY_EFFECT_18670, 
                 Flags = {IMAF.Tank, IMAF.Important}
             },
-            [4] = {
+            [5] = {
                 Id = "24573", 
                 Icon = "Ability_Warrior_SavageBlow", 
                 Name = IJ_DB_RAID_BWL_BOSS_12017_ABILITY_NAME_24573, 
                 Effect = IJ_DB_RAID_BWL_BOSS_12017_ABILITY_EFFECT_24573, 
                 Flags = {IMAF.Tank, IMAF.Heal}
             },
-            [5] = {
+            [6] = {
                 Id = "52754", 
                 Icon = "Ability_Rogue_Rupture", 
                 Name = IJ_DB_RAID_BWL_BOSS_12017_ABILITY_NAME_52754, 
@@ -745,6 +766,13 @@ BWL.Bosses = {
         MapCoordinateY = 52.0,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "breaths",
                 Icon = "Spell_Fire_Incinerate",
                 Name = IJ_DB_RAID_BWL_BOSS_14020_ABILITY_NAME_breaths,
@@ -788,7 +816,7 @@ BWL.Bosses = {
                     }
                 }
             },
-            [2] = {
+            [3] = {
                 Id = "23173",
                 Icon = "Spell_Shadow_Metamorphosis",
                 Name = IJ_DB_RAID_BWL_BOSS_14020_ABILITY_NAME_23173,
@@ -839,21 +867,21 @@ BWL.Bosses = {
                     }
                 }
             },
-            [3] = {
+            [4] = {
                 Id = "22276",
                 Icon = "Spell_Nature_EnchantArmor",
                 Name = IJ_DB_RAID_BWL_BOSS_14020_ABILITY_NAME_22276,
                 Effect = IJ_DB_RAID_BWL_BOSS_14020_ABILITY_EFFECT_22276,
                 Flags = {IMAF.DPS}
             },
-            [4] = {
+            [5] = {
                 Id = "23128",
                 Icon = "Ability_Druid_ChallangingRoar",
                 Name = IJ_DB_RAID_BWL_BOSS_14020_ABILITY_NAME_23128,
                 Effect = IJ_DB_RAID_BWL_BOSS_14020_ABILITY_EFFECT_23128,
                 Flags = {IMAF.Enrage, IMAF.Tank}
             },
-            [5] = {
+            [6] = {
                 Id = "28747",
                 Icon = "Spell_Shadow_UnholyFrenzy",
                 Name = IJ_DB_RAID_BWL_BOSS_14020_ABILITY_NAME_28747,
@@ -999,6 +1027,13 @@ BWL.Bosses = {
                 Effect = IJ_DB_RAID_BWL_BOSS_11583_ABILITY_EFFECT_phasetwo,
                 SubAbilities = {
                     [1] = {
+                        Id = "tauntimmunity",
+                        Icon = "Ability_Warrior_WarCry",
+                        Name = IJ_GUI_TAUNT_IMMUNE,
+                        Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                        Flags = {IMAF.Tank, IMAF.Important}
+                    },
+                    [2] = {
                         Id = "22539",
                         Icon = "Spell_Fire_Incinerate",
                         Name = IJ_DB_RAID_BWL_BOSS_11583_ABILITY_NAME_22539,
@@ -1014,28 +1049,28 @@ BWL.Bosses = {
                             }
                         }
                     },
-                    [2] = {
+                    [3] = {
                         Id = "20691",
                         Icon = "Ability_Warrior_Cleave",
                         Name = IJ_DB_RAID_BWL_BOSS_11583_ABILITY_NAME_20691,
                         Effect = IJ_DB_RAID_BWL_BOSS_11583_ABILITY_EFFECT_20691,
                         Flags = {IMAF.Tank}
                     },
-                    [3] = {
+                    [4] = {
                         Id = "22686",
                         Icon = "Spell_Shadow_PsychicScream",
                         Name = IJ_DB_RAID_BWL_BOSS_11583_ABILITY_NAME_22686,
                         Effect = IJ_DB_RAID_BWL_BOSS_11583_ABILITY_EFFECT_22686,
                         Flags = {IMAF.Tank, IMAF.Important}
                     },
-                    [4] = {
+                    [5] = {
                         Id = "22687",
                         Icon = "Spell_Shadow_CurseOfTounges",
                         Name = IJ_DB_RAID_BWL_BOSS_11583_ABILITY_NAME_22687,
                         Effect = IJ_DB_RAID_BWL_BOSS_11583_ABILITY_EFFECT_22687,
                         Flags = {IMAF.Curse, IMAF.Tank}
                     },
-                    [5] = {
+                    [6] = {
                         Id = "23364",
                         Icon = "INV_Misc_MonsterScales_05",
                         Name = IJ_DB_RAID_BWL_BOSS_11583_ABILITY_NAME_23364,
@@ -1050,7 +1085,7 @@ BWL.Bosses = {
                             }
                         }
                     },
-                    [6] = {
+                    [7] = {
                         Id = "classcalls",
                         Icon = "Spell_Shadow_Charm",
                         Name = IJ_DB_RAID_BWL_BOSS_11583_ABILITY_NAME_classcalls,
@@ -1188,7 +1223,7 @@ BWL.Bosses = {
                             }
                         }
                     },
-                    [7] = {
+                    [8] = {
                         Id = "14605",
                         Icon = "Spell_Shadow_RaiseDead",
                         Name = IJ_DB_RAID_BWL_BOSS_11583_ABILITY_NAME_14605,

@@ -126,8 +126,6 @@ if GetLocale() == "esES" then
     IJ_GUI_SUMMONING_GUIDE = "Guía de invocación"
     IJ_GUI_TAUNT_IMMUNE = "Inmune a provocaciones"
     IJ_GUI_TAUNT_IMMUNE_DESCRIPTION = "Este jefe es inmune a las provocaciones."
-    IJ_GUI_TAUNTABLE = "Vulnerable a provocaciones"
-    IJ_GUI_TAUNTABLE_DESCRIPTION = "Las provocaciones funcionan contra este jefe."
     IJ_GUI_REQUIREDCHALLENGE = "Desafío requerido"
     IJ_GUI_NOTE = "Nota"
     IJ_GUI_REQUIRESHARDMODE = "Solo modo difícil"
@@ -4690,6 +4688,7 @@ if GetLocale() == "esES" then
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_avoiddispels = "No disipar"
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_avoiddispels =
         "No disipéis Fiebre onírica, Decadencia mental del sagrario, Perdición de Eranikus ni Podredumbre esmeralda. Al quitarlos, el objetivo se duerme o recibe otro perjuicio."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_tauntimmunity = "Se vuelve inmune a las provocaciones al adoptar su forma de dragón con alrededor del 90% de salud."
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_24839 = "Aliento ácido"
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_24839 =
         "Escupe ácido en un cono frontal e inflige daño de Naturaleza inicial y periódico. Orientad a Solnius en dirección contraria a la banda."
@@ -5620,6 +5619,7 @@ if GetLocale() == "esES" then
         "Alrededor del 30 % de salud, Huhuran entra en frenesí. Preparaos para daño de Naturaleza sostenido en el tramo final."
     IJ_DB_RAID_AQ40_BOSS_NAME_15276 = "Los emperadores gemelos"
     IJ_DB_RAID_AQ40_BOSS_STORY_15276 = "Los inteligentes hermanos Vek'lor y Vek'nilash son conocidos como los Emperadores Gemelos. Gobiernan a los qiraji desde el santuario de su templo."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_tauntimmunity = "Ambos emperadores son inmunes a las provocaciones."
     IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_800 = "Teletransporte gemelo"
     IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_800 =
         "Los emperadores intercambian posiciones. Los tanques deben permanecer en su lado asignado y generar amenaza sobre el emperador que llegue."
@@ -9404,6 +9404,7 @@ if GetLocale() == "esES" then
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37087 = "Rugido de terror"
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37087 =
         "El rugido de Ursol aterroriza a los enemigos e inflige daño en el tiempo. Pisa brevemente un Charco de pesadillas al comenzar el lanzamiento y sal enseguida."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_tauntimmunity = "Ursol es inmune a las provocaciones durante esta fase de transición."
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37088 = "Presencia del dios salvaje"
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37088 =
         "Cerca del 30 % de salud, Ursol se vuelve inmune y deja de atacar. Cambia a los horrores ursinos que aparezcan. Mantenlos de espaldas al grupo y acaba con los supervivientes cuando Ursol vuelva a ser vulnerable."

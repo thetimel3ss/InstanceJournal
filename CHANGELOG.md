@@ -6,7 +6,8 @@ All changes to this project will be documented in this file.
 
 ### Added
 
-- Added taunt indicators for `Onyxia` and `Broodcommander Axelus`
+- Added taunt immunity warnings for selected encounters in `Onyxia’s Lair`, `Zul’Gurub`, `Blackwing Lair`, both `Ahn’Qiraj` raids, `Naxxramas`, `Emerald Sanctum`, and `Timbermaw Hold`
+- Added taunt immunity warnings for `Aku'mai` and `Theldren`
 
 ### Changed
 

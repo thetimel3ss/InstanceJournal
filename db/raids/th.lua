@@ -873,12 +873,19 @@ TH.Bosses = {
                 Flags = {IMAF.Important},
                 SubAbilities = {
                     [1] = {
+                        Id = "tauntimmunity",
+                        Icon = "Ability_Warrior_WarCry",
+                        Name = IJ_GUI_TAUNT_IMMUNE,
+                        Effect = IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_tauntimmunity,
+                        Flags = {IMAF.Tank, IMAF.Important}
+                    },
+                    [2] = {
                         Id = "37089",
                         Icon = "Spell_Holy_PowerInfusion",
                         Name = IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37089,
                         Effect = IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37089
                     },
-                    [2] = {
+                    [3] = {
                         Id = "29481",
                         Icon = "Ability_Hunter_Pet_Bear",
                         Name = IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_29481,

@@ -126,8 +126,6 @@ if GetLocale() == "ptBR" then
     IJ_GUI_SUMMONING_GUIDE = "Guia de invocação"
     IJ_GUI_TAUNT_IMMUNE = "Imune a provocações"
     IJ_GUI_TAUNT_IMMUNE_DESCRIPTION = "Este chefe é imune a provocações."
-    IJ_GUI_TAUNTABLE = "Suscetível a provocações"
-    IJ_GUI_TAUNTABLE_DESCRIPTION = "Este chefe pode ser provocado."
     IJ_GUI_REQUIREDCHALLENGE = "Desafio Necessário"
     IJ_GUI_NOTE = "Nota"
     IJ_GUI_REQUIRESHARDMODE = "Apenas Modo Difícil"
@@ -4684,6 +4682,7 @@ if GetLocale() == "ptBR" then
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_avoiddispels = "Não faça dispel"
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_avoiddispels =
         "Não remova Febre Onírica, Degradação Mental do Santuário, Ruína de Eranikus ou Podridão Esmeralda. A remoção faz o alvo adormecer ou aplica outro debuff."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_tauntimmunity = "Torna-se imune a provocações ao assumir a forma de dragão por volta de 90% de vida."
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_24839 = "Sopro Ácido"
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_24839 =
         "Expele ácido em um cone frontal, causando dano de Natureza no impacto e ao longo do tempo. Mantenha Solnius virado para longe da raide."
@@ -5611,6 +5610,7 @@ if GetLocale() == "ptBR" then
         "Por volta de 30% de vida, Huhuran entra em fúria. Prepare-se para dano de Natureza contínuo na parte final."
     IJ_DB_RAID_AQ40_BOSS_NAME_15276 = "Os Imperadores Gêmeos"
     IJ_DB_RAID_AQ40_BOSS_STORY_15276 = "Os inteligentes irmãos Vek'lor e Vek'nilash são conhecidos como os Imperadores Gêmeos. Eles governam os qiraji do santuário de seu templo."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_tauntimmunity = "Os dois imperadores são imunes a provocações."
     IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_800 = "Teleporte dos Gêmeos"
     IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_800 =
         "Os imperadores trocam de lugar. Os tanks devem permanecer nos lados designados e gerar ameaça no imperador que chegar."
@@ -9392,6 +9392,7 @@ if GetLocale() == "ptBR" then
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37087 = "Rugido de Terror"
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37087 =
         "Ursol conjura um rugido que causa medo e dano periódico. Pise rapidamente em uma Poça de Pesadelos quando a conjuração começar e depois saia da poça."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_tauntimmunity = "Ursol é imune a provocações durante essa transição."
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37088 = "Presença do Deus Selvagem"
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37088 =
         "Perto de 30% de vida, Ursol fica imune e deixa de atacar. Troque o foco para os Horrores Ursinos conforme chegam. Mantenha-os de costas para a raid e finalize os sobreviventes quando Ursol voltar a ficar vulnerável."

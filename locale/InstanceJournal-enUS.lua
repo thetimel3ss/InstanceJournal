@@ -30,8 +30,6 @@ IJ_GUI_LOOT_SHOW_ALL_SOURCES = "Hold Shift to show all sources."
 IJ_GUI_SUMMONING_GUIDE = "Summoning Guide"
 IJ_GUI_TAUNT_IMMUNE = "Taunt Immune"
 IJ_GUI_TAUNT_IMMUNE_DESCRIPTION = "This boss is immune to taunts."
-IJ_GUI_TAUNTABLE = "Tauntable"
-IJ_GUI_TAUNTABLE_DESCRIPTION = "This boss can be taunted."
 IJ_GUI_REQUIREDCHALLENGE = "Required Challenge"
 IJ_GUI_NOTE = "Note"
 IJ_GUI_REQUIRESHARDMODE = "Hard Mode Only"
@@ -7030,6 +7028,7 @@ IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_hardmode =
 IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_avoiddispels = "Do Not Dispel"
 IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_avoiddispels =
     "Do not dispel Dreamfever, Sanctum Mind Decay, Bane of Eranikus, or Emerald Rot. Removing these debuffs puts the target to sleep or applies a replacement debuff."
+IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_tauntimmunity = "Becomes immune to taunts when he takes dragon form at around 90% health."
 IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_24839 = "Acid Breath"
 IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_24839 =
     "Breathes acid in a frontal cone, dealing Nature damage on impact and over time. Face Solnius away from the raid."
@@ -8451,6 +8450,7 @@ IJ_DB_RAID_AQ40_BOSS_15509_ABILITY_EFFECT_26068 =
     "At about 30% health, Huhuran goes berserk. Prepare for sustained Nature damage during the final stretch."
 IJ_DB_RAID_AQ40_BOSS_NAME_15276 = "The Twin Emperors"
 IJ_DB_RAID_AQ40_BOSS_STORY_15276 = "The clever brothers Vek'lor and Vek'nilash are known as the Twin Emperors. They rule over the qiraji from the sanctuary of their temple."
+IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_tauntimmunity = "Both emperors are immune to taunts."
 IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_800 = "Twin Teleport"
 IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_800 =
     "The emperors swap positions. Tanks should stay on their assigned sides and establish threat on the emperor who arrives."
@@ -10101,6 +10101,7 @@ IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37083 =
 IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37087 = "Roar of Terror"
 IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37087 =
     "Ursol casts a roar that fears enemies and deals damage over time. Briefly touch a Pool of Nightmares when he begins the cast, then step back out."
+IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_tauntimmunity = "Ursol is immune to taunts during this intermission."
 IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37088 = "Presence of the Wild God"
 IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37088 =
     "At about 30% health, Ursol becomes immune and stops attacking. Switch to the Ursan Horrors as they arrive. Tank them facing away from the raid and finish any survivors when Ursol becomes vulnerable again."

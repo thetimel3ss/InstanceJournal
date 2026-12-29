@@ -114,48 +114,55 @@ ES.Bosses = {
                 Flags = {IMAF.Important}
             },
             [4] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_tauntimmunity,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [5] = {
                 Id = "24839",
                 Icon = "Spell_Nature_Acid_01",
                 Name = IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_24839,
                 Effect = IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_24839,
                 Flags = {IMAF.Tank}
             },
-            [5] = {
+            [6] = {
                 Id = "56507",
                 Icon = "Spell_Nature_CorrosiveBreath",
                 Name = IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56507,
                 Effect = IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56507,
                 Flags = {IMAF.Poison}
             },
-            [6] = {
+            [7] = {
                 Id = "46079",
                 Icon = "Spell_Nature_Sleep",
                 Name = IJ_DB_RAID_ES_ABILITY_NAME_46079,
                 Effect = IJ_DB_RAID_ES_ABILITY_EFFECT_46079,
                 Flags = {IMAF.Important}
             },
-            [7] = {
+            [8] = {
                 Id = "56508",
                 Icon = "Spell_Nature_NatureTouchDecay",
                 Name = IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56508,
                 Effect = IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56508,
                 Flags = {IMAF.Disease, IMAF.Important}
             },
-            [8] = {
+            [9] = {
                 Id = "56510",
                 Icon = "INV_Misc_Head_Dragon_Green",
                 Name = IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56510,
                 Effect = IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56510,
                 Flags = {IMAF.Curse, IMAF.Important}
             },
-            [9] = {
+            [10] = {
                 Id = "56512",
                 Icon = "Spell_Shadow_MindRot",
                 Name = IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56512,
                 Effect = IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56512,
                 Flags = {IMAF.Disease, IMAF.Important}
             },
-            [10] = {
+            [11] = {
                 Id = "56514",
                 Icon = "Ability_Creature_Disease_03",
                 Name = IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56514,
@@ -171,21 +178,21 @@ ES.Bosses = {
                     }
                 }
             },
-            [11] = {
+            [12] = {
                 Id = "56516",
                 Icon = "Spell_Nature_Purge",
                 Name = IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_56516,
                 Effect = IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_56516,
                 Flags = {IMAF.Magic}
             },
-            [12] = {
+            [13] = {
                 Id = "25148",
                 Icon = "Ability_Hibernation",
                 Name = IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_25148,
                 Effect = IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_25148,
                 Flags = {IMAF.Important}
             },
-            [13] = {
+            [14] = {
                 Id = "46081",
                 Icon = "Spell_Nature_Acid_01",
                 Name = IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_46081,

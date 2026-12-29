@@ -126,8 +126,6 @@ if GetLocale() == "deDE" then
     IJ_GUI_SUMMONING_GUIDE = "Beschwörungsanleitung"
     IJ_GUI_TAUNT_IMMUNE = "Spottimmun"
     IJ_GUI_TAUNT_IMMUNE_DESCRIPTION = "Dieser Boss ist gegen Spott immun."
-    IJ_GUI_TAUNTABLE = "Spottbar"
-    IJ_GUI_TAUNTABLE_DESCRIPTION = "Dieser Boss kann verspottet werden."
     IJ_GUI_REQUIREDCHALLENGE = "Benötigte Herausforderung"
     IJ_GUI_NOTE = "Notiz"
     IJ_GUI_REQUIRESHARDMODE = "Nur schwerer Modus"
@@ -4693,6 +4691,7 @@ if GetLocale() == "deDE" then
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_avoiddispels = "Nicht bannen"
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_avoiddispels =
         "Entfernt Traumfieber, Geistesverfall des Sanktums, Bann von Eranikus und Smaragdfäule nicht. Beim Entfernen wird das Ziel in Schlaf versetzt oder erhält einen anderen Schwächungszauber."
+    IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_tauntimmunity = "Wird gegen Spott immun, wenn er bei etwa 90% Gesundheit Drachengestalt annimmt."
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_NAME_24839 = "Säureatem"
     IJ_DB_RAID_ES_BOSS_60748_ABILITY_EFFECT_24839 =
         "Speit Säure in einem kegelförmigen Bereich vor Solnius, die sofort und im Laufe der Zeit Naturschaden verursacht. Dreht Solnius vom Schlachtzug weg."
@@ -5622,6 +5621,7 @@ if GetLocale() == "deDE" then
         "Bei etwa 30 % Gesundheit gerät Huhuran in Berserkerwut. Bereitet euch auf anhaltenden Naturschaden im letzten Abschnitt vor."
     IJ_DB_RAID_AQ40_BOSS_NAME_15276 = "Die Zwillingskaiser"
     IJ_DB_RAID_AQ40_BOSS_STORY_15276 = "Die klugen Brüder Vek'lor und Vek'nilash sind als Zwillingskaiser bekannt. Sie regieren über die Qiraji vom Heiligtum ihres Tempels aus."
+    IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_tauntimmunity = "Beide Imperatoren sind gegen Spott immun."
     IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_NAME_800 = "Zwillingsteleport"
     IJ_DB_RAID_AQ40_BOSS_15276_ABILITY_EFFECT_800 =
         "Die Imperatoren tauschen ihre Positionen. Tanks bleiben auf ihrer zugewiesenen Seite und bauen Bedrohung auf den Imperator auf, der dort erscheint."
@@ -9424,6 +9424,7 @@ if GetLocale() == "deDE" then
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37087 = "Gebrüll des Schreckens"
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37087 =
         "Ursol versetzt Gegner in Furcht und verursacht Schaden über Zeit. Berührt beim Beginn des Zaubers kurz einen Teich der Albträume und tretet dann wieder heraus."
+    IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_tauntimmunity = "Ursol ist während dieser Zwischenphase gegen Spott immun."
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_NAME_37088 = "Gegenwart des Wilden Gottes"
     IJ_DB_RAID_TH_BOSS_ursol_ABILITY_EFFECT_37088 =
         "Bei etwa 30 % Gesundheit wird Ursol immun und greift nicht mehr an. Wechselt zu den ankommenden Ursaschrecken. Tankt sie mit dem Gesicht vom Schlachtzug weg und beseitigt Überlebende, sobald Ursol wieder verwundbar ist."

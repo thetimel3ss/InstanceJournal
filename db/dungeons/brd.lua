@@ -411,19 +411,26 @@ BRD.Bosses = {
                 Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_theldren,
                 SubAbilities = {
                     [1] = {
+                        Id = "tauntimmunity",
+                        Icon = "Ability_Warrior_WarCry",
+                        Name = IJ_GUI_TAUNT_IMMUNE,
+                        Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                        Flags = {IMAF.Tank, IMAF.Important}
+                    },
+                    [2] = {
                         Id = "17547",
                         Icon = "Ability_Warrior_SavageBlow",
                         Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_17547,
                         Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_17547,
                         Flags = {IMAF.Heal}
                     },
-                    [2] = {
+                    [3] = {
                         Id = "19134",
                         Icon = "Ability_GolemThunderClap",
                         Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_19134,
                         Effect = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_EFFECT_19134
                     },
-                    [3] = {
+                    [4] = {
                         Id = "22911",
                         Icon = "Ability_Warrior_Charge",
                         Name = IJ_DB_DUNGEON_BRD_BOSS_16059_ABILITY_NAME_22911,

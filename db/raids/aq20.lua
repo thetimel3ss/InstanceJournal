@@ -383,6 +383,13 @@ AQ20.Bosses = {
         MapCoordinateY = 62.4,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "burueggs",
                 Icon = "INV_Egg_03",
                 Name = IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_burueggs,
@@ -416,7 +423,7 @@ AQ20.Bosses = {
                     }
                 }
             },
-            [2] = {
+            [3] = {
                 Id = "24721",
                 Icon = "Spell_Shadow_Charm",
                 Name = IJ_DB_RAID_AQ20_BOSS_15370_ABILITY_NAME_24721,
@@ -493,6 +500,13 @@ AQ20.Bosses = {
         MapCoordinateY = 90.0,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "ayamissflight",
                 Icon = "Spell_Nature_FaerieFire",
                 Name = IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_ayamissflight,
@@ -507,33 +521,33 @@ AQ20.Bosses = {
                     }
                 }
             },
-            [2] = {
+            [3] = {
                 Id = "25749",
                 Icon = "INV_Misc_MonsterTail_03",
                 Name = IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25749,
                 Effect = IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25749
             },
-            [3] = {
+            [4] = {
                 Id = "25725",
                 Icon = "Ability_Creature_Poison_05",
                 Name = IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25725,
                 Effect = IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25725,
                 Flags = {IMAF.Important}
             },
-            [4] = {
+            [5] = {
                 Id = "25852",
                 Icon = "Ability_CriticalStrike",
                 Name = IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_25852,
                 Effect = IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_EFFECT_25852,
                 Flags = {IMAF.Tank}
             },
-            [5] = {
+            [6] = {
                 Id = "3391",
                 Icon = "Ability_GhoulFrenzy",
                 Name = IJ_DB_RAID_AQ20_ABILITY_NAME_3391,
                 Effect = IJ_DB_RAID_AQ20_ABILITY_EFFECT_3391
             },
-            [6] = {
+            [7] = {
                 Id = "8269",
                 Icon = "Spell_Shadow_UnholyFrenzy",
                 Name = IJ_DB_RAID_AQ20_BOSS_15369_ABILITY_NAME_8269,
@@ -602,34 +616,41 @@ AQ20.Bosses = {
         MapCoordinateY = 69.3,
         Abilities = {
             [1] = {
+                Id = "tauntimmunity",
+                Icon = "Ability_Warrior_WarCry",
+                Name = IJ_GUI_TAUNT_IMMUNE,
+                Effect = IJ_GUI_TAUNT_IMMUNE_DESCRIPTION,
+                Flags = {IMAF.Tank, IMAF.Important}
+            },
+            [2] = {
                 Id = "25176",
                 Icon = "Spell_Shadow_CurseOfTounges",
                 Name = IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25176,
                 Effect = IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25176,
                 Flags = {IMAF.Tank, IMAF.Important}
             },
-            [2] = {
+            [3] = {
                 Id = "25188",
                 Icon = "Ability_BullRush",
                 Name = IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25188,
                 Effect = IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25188,
                 Flags = {IMAF.Tank}
             },
-            [3] = {
+            [4] = {
                 Id = "25189",
                 Icon = "Spell_Nature_Cyclone",
                 Name = IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25189,
                 Effect = IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25189,
                 Flags = {IMAF.Important}
             },
-            [4] = {
+            [5] = {
                 Id = "25195",
                 Icon = "Spell_Shadow_CurseOfTounges",
                 Name = IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25195,
                 Effect = IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_EFFECT_25195,
                 Flags = {IMAF.Curse}
             },
-            [5] = {
+            [6] = {
                 Id = "25161",
                 Icon = "Spell_Nature_EarthBind",
                 Name = IJ_DB_RAID_AQ20_BOSS_15339_ABILITY_NAME_25161,
