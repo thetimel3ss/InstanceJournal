@@ -1323,10 +1323,31 @@ WORLD.Quests = {
     IJDB.SummoningGuides["abyssal_council_summoning"]
 }
 
+local guidePortraits = {
+    azuregos_summoning = "azuregos",
+    clackora_summoning = "clackora",
+    concavius_summoning = "concavius",
+    dark_reaver_summoning = "reaver",
+    kazzak_summoning = "kazzak",
+    nerubian_overseer_summoning = "overseer",
+    ostarius_summoning = "ostarius",
+    emeriss_summoning = "emeriss",
+    lethon_summoning = "lethon",
+    taerar_summoning = "taerar",
+    ysondre_summoning = "ysondre"
+}
+
+for guideId, portrait in pairs(guidePortraits) do
+    IJDB.SummoningGuides[guideId].ListIcon = IMP .. IMPR .. instanceMediaAcronym .. portrait .. IMPP
+end
+
+local councilIcon = IMP .. IMPR .. instanceMediaAcronym .. "abyssal-council-map"
+IJDB.SummoningGuides["abyssal_council_summoning"].ListIcon = councilIcon
+
 WORLD.BossMapGroups = {
     {
         Name = IJDB.SummoningGuides["abyssal_council_summoning"].Name,
-        Texture = IMP .. IMPR .. instanceMediaAcronym .. "abyssal-council-map",
+        Texture = councilIcon,
         Locations = IJDB.SummoningGuides["abyssal_council_summoning"].EndingPoints,
         BossIds = {"15205", "15204", "15203", "15305"}
     }

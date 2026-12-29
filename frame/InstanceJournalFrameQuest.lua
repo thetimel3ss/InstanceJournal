@@ -837,6 +837,7 @@ function IJ_PopulateQuestList(instance)
             title:SetNonSpaceWrap(false)
             title:SetHeight(16)
             btn.title = title
+            btn.titleFont, btn.titleSize, btn.titleFlags = title:GetFont()
 
             local sel = btn:CreateTexture(nil, "BACKGROUND")
             sel:SetTexture("Interface\\QuestFrame\\UI-QuestLogTitleHighlight")
@@ -926,8 +927,14 @@ function IJ_PopulateQuestList(instance)
             end)
         end
 
-        btn:SetHeight(22)
+        local guideHeader = isGuide and quest.ListIcon
+        if btnIndex > 1 and depth == 0 and (guideHeader or visibleQuests[btnIndex - 1].inGuide) then
+            yOffset = yOffset - 6
+        end
+
+        btn:SetHeight(guideHeader and 28 or 22)
         btn:SetWidth(IJ_BOSS_LIST_W - 35)
+        btn:ClearAllPoints()
         btn:SetPoint("TOPLEFT", IJ_QuestListChild, "TOPLEFT", 10, yOffset)
 
         local expandBtn = getglobal(btn:GetName() .. "Expand")
@@ -965,14 +972,22 @@ function IJ_PopulateQuestList(instance)
             IJ_ExpandedQuests[qNode.pathKey] = nil
         end
 
-        btn.statusIcon:SetPoint("LEFT", btn, "LEFT", indent + 21, -1)
-        btn.iconHover:SetPoint("LEFT", btn, "LEFT", indent + 21, 0)
+        local iconSize = guideHeader and 22 or 16
+        btn.statusIcon:SetWidth(iconSize)
+        btn.statusIcon:SetHeight(iconSize)
+        btn.iconHover:SetWidth(iconSize)
+        btn.iconHover:SetHeight(iconSize)
+        btn.statusIcon:SetPoint("LEFT", btn, "LEFT", indent + (guideHeader and 25 or 21), -1)
+        btn.iconHover:SetPoint("LEFT", btn, "LEFT", indent + (guideHeader and 25 or 21), 0)
 
-        local titleXOffset = indent + 39
+        btn.title:SetFont(btn.titleFont, btn.titleSize + (guideHeader and 2 or 0), btn.titleFlags)
+        btn.title:SetHeight(guideHeader and 22 or 16)
+        btn.sel:SetHeight(guideHeader and 24 or 16)
+        local titleXOffset = indent + (guideHeader and 51 or 39)
         btn.title:SetPoint("LEFT", btn, "LEFT", titleXOffset, 0)
         btn.title:SetWidth((IJ_BOSS_LIST_W - 35) - titleXOffset - 5)
 
-        local color = isGuide and IJLib.Colors.LightBlue or IJLib:GetQuestDifficultyColor(quest.Level)
+        local color = guideHeader and IJLib.Colors.White or (isGuide and IJLib.Colors.LightBlue or IJLib:GetQuestDifficultyColor(quest.Level))
         btn.title:SetText(isGuide and quest.Name or ("[" .. quest.Level .. "] " .. quest.Name))
 
         if status == "COMPLETE" then
@@ -1009,7 +1024,7 @@ function IJ_PopulateQuestList(instance)
         end
 
         if isGuide then
-            btn.statusIcon:SetTexture("Interface\\Icons\\INV_Misc_Book_09")
+            btn.statusIcon:SetTexture(quest.ListIcon or "Interface\\Icons\\INV_Misc_Book_09")
             statusText = IJ_GUI_SUMMONING_GUIDE
         elseif playerLevel < quest.RequiredLevel then
             btn.statusIcon:SetTexture("Interface\\Buttons\\UI-GroupLoot-Pass-Up")
@@ -1046,6 +1061,8 @@ function IJ_PopulateQuestList(instance)
                 expandBtn:SetPushedTexture("Interface\\Buttons\\UI-PlusButton-Down")
             end
 
+            expandBtn:SetWidth(guideHeader and 18 or 14)
+            expandBtn:SetHeight(guideHeader and 18 or 14)
             expandBtn:ClearAllPoints()
             expandBtn:SetPoint("LEFT", btn, "LEFT", indent + 5, 0)
             expandBtn:Show()
@@ -1053,7 +1070,7 @@ function IJ_PopulateQuestList(instance)
             expandBtn:Hide()
         end
 
-        yOffset = yOffset - 24
+        yOffset = yOffset - (guideHeader and 30 or 24)
     end
 
     IJ_QuestListChild:SetHeight(math.abs(yOffset))
