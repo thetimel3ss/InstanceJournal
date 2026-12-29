@@ -2,19 +2,6 @@
 
 All changes to this project will be documented in this file.
 
-## [Unreleased]
-
-### Added
-
-- Added taunt immunity warnings for selected encounters in `Onyxia’s Lair`, `Zul’Gurub`, `Blackwing Lair`, both `Ahn’Qiraj` raids, `Naxxramas`, `Emerald Sanctum`, and `Timbermaw Hold`
-- Added taunt immunity warnings for `Aku'mai` and `Theldren`
-
-### Changed
-
-- Rendered the `Abyssal High Council` map marker from the in-game Greater Wind Stone model and added a bronze ring
-- Displayed world boss summoning guides separately from quest completion tracking
-- Shortened long source lists in the `Other Drops` drop chance tooltip, with the full list available by holding Shift
-
 ## [1.4.13] - 2026-12-24
 
 ### Added
@@ -23,6 +10,14 @@ All changes to this project will be documented in this file.
 - Added encounter abilities for `Cla'ckora`, `Concavius`, `Dark Reaver of Karazhan`, and `Ostarius`, and summoning guides with map markers for additional world bosses
 - Added an `Other Drops` entry for dungeon and raid loot, with drop chances by creature or object
 - Added loot from creatures and objects outside boss encounters across the dungeon roster
+- Added taunt immunity warnings for selected encounters in `Onyxia’s Lair`, `Zul’Gurub`, `Blackwing Lair`, both `Ahn’Qiraj` raids, `Naxxramas`, `Emerald Sanctum`, and `Timbermaw Hold`
+- Added taunt immunity warnings for `Aku'mai` and `Theldren`
+
+### Changed
+
+- Rendered the `Abyssal High Council` map marker from the in-game Greater Wind Stone model and added a bronze ring
+- Displayed world boss summoning guides with portraits and clearer headers, and kept the guides available after the related quests are completed
+- Shortened long source lists in the `Other Drops` drop chance tooltip, with the full list available by holding Shift
 
 ### Fixed
 
